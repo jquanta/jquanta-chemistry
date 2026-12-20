@@ -46,4 +46,4 @@ Jacobus Henricus van 't Hoff (1852-1911) received the first Nobel Prize in Chemi
 
 ## Siblings
 
-This library has two siblings, [Stevin Physics](https://markhm.github.io/stevin-physics/) and [Van Leeuwenhoek Biology](https://markhm.github.io/van-leeuwenhoek-biology/). All three share DJUnits, Java 25 and the same way of teaching: questions first. `SimpleChart` comes from Stevin Physics.
+This library has three siblings, [Stevin Physics](https://markhm.github.io/stevin-physics/), [Van Leeuwenhoek Biology](https://markhm.github.io/van-leeuwenhoek-biology/) and [Huygens Maths](https://markhm.github.io/huygens-maths/). All of them use Java 25, and have the same way of teaching: questions first. `SimpleChart` comes from Stevin Physics.

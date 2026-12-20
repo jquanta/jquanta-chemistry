@@ -10,7 +10,7 @@ System.out.println(mass.format(Mass.Unit.g)); // how heavy two moles of water ar
 
 The formulas are easy to read, and you can try them in a few lines. They are made for learning.
 
-Part of [Learn and play with science, in Java](https://markhm.github.io/), together with [Stevin Physics](https://markhm.github.io/stevin-physics/) and [Van Leeuwenhoek Biology](https://markhm.github.io/van-leeuwenhoek-biology/). All three are built on DJUnits and Java 25.
+Part of [Learn and play with science, in Java](https://markhm.github.io/), together with [Stevin Physics](https://markhm.github.io/stevin-physics/), [Van Leeuwenhoek Biology](https://markhm.github.io/van-leeuwenhoek-biology/) and [Huygens Maths](https://markhm.github.io/huygens-maths/). All of them are strongly typed, and use Java 25.
 
 The code is at [github.com/markhm/vant-hoff-chemistry](https://github.com/markhm/vant-hoff-chemistry). The website is [markhm.github.io/vant-hoff-chemistry](https://markhm.github.io/vant-hoff-chemistry/).
 
