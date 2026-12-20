@@ -45,7 +45,7 @@ public class EverydayChemistry {
 
         SimpleChart chart = new SimpleChart("Melting point of the first 20 elements");
         chart.setXAxis("Atomic number");
-        chart.setYAxis("Melting point", Temperature.Unit.degC);
+        chart.setYAxis("Melting point", Temperature.Unit.K);
         for (int z = 1; z <= 20; z++) {
             Element element = Element.byAtomicNumber(z);
             if (element.hasMeltingPoint()) {

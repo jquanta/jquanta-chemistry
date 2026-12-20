@@ -182,7 +182,7 @@ it, and run it:</p>
 <span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    <span class="kw">public</span> <span class="dt">static</span> <span class="dt">void</span> <span class="fu">main</span><span class="op">(</span><span class="bu">String</span><span class="op">[]</span> args<span class="op">)</span> <span class="op">{</span></span>
 <span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>        SimpleChart chart <span class="op">=</span> <span class="kw">new</span> <span class="fu">SimpleChart</span><span class="op">(</span><span class="st">&quot;Melting points&quot;</span><span class="op">);</span></span>
 <span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>        chart<span class="op">.</span><span class="fu">setXAxis</span><span class="op">(</span><span class="st">&quot;Atomic number&quot;</span><span class="op">);</span></span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>        chart<span class="op">.</span><span class="fu">setYAxis</span><span class="op">(</span><span class="st">&quot;Melting point&quot;</span><span class="op">,</span> Temperature<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">degC</span><span class="op">);</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>        chart<span class="op">.</span><span class="fu">setYAxis</span><span class="op">(</span><span class="st">&quot;Melting point&quot;</span><span class="op">,</span> Temperature<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">K</span><span class="op">);</span></span>
 <span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> <span class="op">(</span><span class="dt">int</span> z <span class="op">=</span> <span class="dv">1</span><span class="op">;</span> z <span class="op">&lt;=</span> <span class="dv">20</span><span class="op">;</span> z<span class="op">++)</span> <span class="op">{</span></span>
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>            <span class="bu">Element</span> element <span class="op">=</span> <span class="bu">Element</span><span class="op">.</span><span class="fu">byAtomicNumber</span><span class="op">(</span>z<span class="op">);</span></span>
@@ -200,7 +200,10 @@ it, and run it:</p>
 really zero there. 20 degrees Celsius is not twice as warm as 10.
 <code>meltingPointAboveAbsoluteZero</code> gives a
 <code>TemperatureDifference</code>: how far the melting point is above
-absolute zero. Then 0 really is zero, and the chart can plot it.</p>
+absolute zero. Then 0 really is zero, and the chart can plot it. That is
+why the axis shows kelvin (K), and not degrees Celsius. Subtract 273 to
+get degrees Celsius: silicon, number 14, melts at 1687 K, and that is
+1414 °C.</p>
 <h2 id="a-titration-curve">A titration curve</h2>
 <p>In <a href="./level-2/2_drop_by_drop/drop_by_drop.html">Drop by
 drop</a> you plot pH against the volume of base. pH has no unit, so you

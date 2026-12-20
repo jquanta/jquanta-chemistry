@@ -24,7 +24,7 @@ public class ChartExample {
     public static void main(String[] args) {
         SimpleChart chart = new SimpleChart("Melting points");
         chart.setXAxis("Atomic number");
-        chart.setYAxis("Melting point", Temperature.Unit.degC);
+        chart.setYAxis("Melting point", Temperature.Unit.K);
 
         for (int z = 1; z <= 20; z++) {
             Element element = Element.byAtomicNumber(z);
@@ -41,7 +41,7 @@ public class ChartExample {
 
 The program stops when you close the window.
 
-A chart can't show a `Temperature`, because 0 is not really zero there. 20 degrees Celsius is not twice as warm as 10. `meltingPointAboveAbsoluteZero` gives a `TemperatureDifference`: how far the melting point is above absolute zero. Then 0 really is zero, and the chart can plot it.
+A chart can't show a `Temperature`, because 0 is not really zero there. 20 degrees Celsius is not twice as warm as 10. `meltingPointAboveAbsoluteZero` gives a `TemperatureDifference`: how far the melting point is above absolute zero. Then 0 really is zero, and the chart can plot it. That is why the axis shows kelvin (K), and not degrees Celsius. Subtract 273 to get degrees Celsius: silicon, number 14, melts at 1687 K, and that is 1414 °C.
 
 ## A titration curve
 
