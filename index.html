@@ -32,7 +32,7 @@
     .hero > *, .two > * { min-width: 0; }
     /* The title starts at the same height on all our sites */
     .hero > div { align-self: start; margin-top: 6rem; }
-    @media (min-width: 70rem) { .hero { min-height: 32.1rem; } .hero > div { margin-top: 8.3rem; } }
+    @media (min-width: 62rem) { .hero { min-height: 32.1rem; } .hero > div { margin-top: 8.3rem; } }
     .hero h1 { font-size: 3.1rem; letter-spacing: -.02em; margin-bottom: .75rem; }
     .lead { font-size: 1.25rem; line-height: 1.45; margin: 0 0 1.5rem; }
     .go { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; }
@@ -59,6 +59,7 @@
     .tabs button[aria-selected="true"] { color: var(--accent); background: var(--bg); border-color: var(--accent) var(--line) var(--bg); }
     details { border: 1px solid var(--line); border-radius: 10px; padding: .9rem 1.25rem; margin-top: 1.5rem; }
     summary { font-weight: 600; color: var(--accent); cursor: pointer; }
+    .chart { width: 100%; margin: 1rem 0; border: 1px solid var(--line); }
     dl { margin: 0; }
     dt { font-weight: 600; }
     dd { margin: 0 0 .9rem; color: var(--soft); }
@@ -111,13 +112,14 @@
   <div class="text">
     <p><strong>We want young people to discover chemistry and programming together, because each makes the other easier to understand.</strong></p>
     <p>If you can explain a formula to a computer, you understand it yourself. And a program is more fun to write if it answers a real question: how can 37 kg of petrol make 114 kg of exhaust, and which metals make the better lemon battery?</p>
+    <p>That is why we want:</p>
     <ul>
       <li><strong>Questions first.</strong> Every exercise starts with something that you want to know, not with a formula.</li>
       <li><strong>Mistakes that help you.</strong> Mix up a mass and a volume, and Java tells you right away.</li>
-      <li><strong>Code that you can read.</strong> The formulas look like the ones in your chemistry book.</li>
+      <li><strong>Code that you can read.</strong> The formulas look like the ones in your chemistry book, so you can see how they work.</li>
       <li><strong>Free for everybody.</strong> Use it at home or at school, change it, and share it.</li>
     </ul>
-    <p>It is made for learning, from about 13 years old. <a href="docs/for_teachers.html">For teachers</a> shows which exercise fits your lesson. Its siblings are <a href="https://markhm.github.io/stevin-physics/">Stevin Physics</a>, <a href="https://markhm.github.io/van-leeuwenhoek-biology/">Van Leeuwenhoek Biology</a> and <a href="https://markhm.github.io/huygens-maths/">Huygens Maths</a>.</p>
+    <p>It is made for learning, from about 13 years old, and for the parents and teachers who help. <a href="docs/for_teachers.html">For teachers</a> shows which exercise fits your lesson.</p>
   </div>
 
   <h2 id="types">Numbers that know what they are</h2>
@@ -128,12 +130,14 @@
       <p>This is the work of <a href="https://djunits.org/manual/">DJUnits</a>. Van 't Hoff Chemistry is built on it, and adds the periodic table, the formulas and the exercises.</p>
     </div>
     <pre><code>MolarMass water = Formula.of("H2O").molarMass();
-AmountOfSubstance twoMoles = new AmountOfSubstance(2, AmountOfSubstance.Unit.mol);
+AmountOfSubstance twoMoles = new AmountOfSubstance(
+        2, AmountOfSubstance.Unit.mol);
 
 Mass right = water.multiply(twoMoles);
-Mass wrong = water.multiply(new Volume(2, Volume.Unit.L));
+Volume wrong = water.multiply(twoMoles);
 
-error: incompatible types</code></pre>
+error: incompatible types:
+Mass cannot be converted to Volume</code></pre>
   </div>
 
   <h2 id="exercises">The exercises</h2>
@@ -171,9 +175,28 @@ error: incompatible types</code></pre>
   </ol>
   </section>
 
+  <h2 id="chart">Draw your own chart</h2>
+  <div class="two">
+    <div>
+      <p>Which elements are hard to melt? A chart shows it at once. You need three steps:</p>
+      <pre><code>// 1. Create the chart
+SimpleChart chart =
+        new SimpleChart("Melting points");
+
+// 2. Add points, as many as you like
+chart.addPoint("Elements", number, meltingPoint);
+
+// 3. Show the chart
+chart.show();</code></pre>
+      <p>The highest point is number 6: carbon. <a href="exercises/docs/drawing_a_chart.html">Read how to draw a chart</a>, with the complete program.</p>
+    </div>
+    <a href="exercises/docs/drawing_a_chart.html"><img class="chart" src="exercises/docs/chart_example.png" alt="A chart of the melting points of the first 20 elements, with a high peak at number 6 and a lower one at number 14"></a>
+  </div>
+
   <h2 id="start">Getting started</h2>
   <div class="text">
     <p>All you need is a computer, and everything is free. <a href="https://markhm.github.io/docs/getting_started.html">Getting started</a> shows you step by step how to install Java and run your first program.</p>
+    <p>Do you have Java 25 already? <a href="https://github.com/markhm/vant-hoff-chemistry/archive/refs/heads/master.zip">Download everything</a> and begin with <a href="exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.html">What are you made of?</a>.</p>
   </div>
 
   <h2 id="library">The library</h2>
@@ -181,8 +204,11 @@ error: incompatible types</code></pre>
     <div>
       <p>How heavy are two moles of water?</p>
       <pre><code>Formula water = Formula.of("H2O");
-Mass mass = water.molarMass().multiply(
-        new AmountOfSubstance(2, AmountOfSubstance.Unit.mol));
+AmountOfSubstance twoMoles = new AmountOfSubstance(
+        2, AmountOfSubstance.Unit.mol);
+
+Mass mass = water.molarMass().multiply(twoMoles);
+
 System.out.println(mass.format(Mass.Unit.g));</code></pre>
       <p>The answer is 36.03 grams. The molar mass knows that it must be multiplied by moles, and not by liters.</p>
     </div>
@@ -195,13 +221,17 @@ System.out.println(mass.format(Mass.Unit.g));</code></pre>
     </dl>
   </div>
 
+  <h2 id="architecture">The architecture</h2>
+  <p class="text">There are layers. Your program asks a question, the library knows the chemistry, and DJUnits knows what a mass is. A layer never uses the ones above it.</p>
+  <p class="text"><a href="docs/architecture.html">Read more about the architecture</a>: how the layers work together, and how Java checks the chemistry.</p>
+
   <h2 id="vantHoff">Who was Van 't Hoff?</h2>
   <div class="text">
     <p>Jacobus Henricus van 't Hoff (1852-1911) was a Dutch chemist. He showed how atoms sit in space, how reactions go faster when it gets warmer, and how dissolved particles pull on water. In 1901 he received the first Nobel Prize in Chemistry.</p>
     <p>He wanted chemistry to be something you can calculate. That is what this library is about as well.</p>
   </div>
 </main>
-<footer>Part of <a href="https://markhm.github.io/">Learn and play with science, in Java</a>, together with <a href="https://markhm.github.io/stevin-physics/">Stevin Physics</a>, <a href="https://markhm.github.io/van-leeuwenhoek-biology/">Van Leeuwenhoek Biology</a> and <a href="https://markhm.github.io/huygens-maths/">Huygens Maths</a>.<br> Built with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a>. <a href="docs/credits.html">Thanks and sources</a>.<br> Free to use, change and share under the BSD 3-Clause license.</footer>
+<footer>Part of <a href="https://markhm.github.io/">Learn and play with science, in Java</a>, together with <a href="https://markhm.github.io/stevin-physics/">Stevin Physics</a>, <a href="https://markhm.github.io/van-leeuwenhoek-biology/">Van Leeuwenhoek Biology</a> and <a href="https://markhm.github.io/huygens-maths/">Huygens Maths</a>.<br> Made by <a href="https://github.com/markhm">Mark Hissink Muller</a> and <a href="https://claude.com/claude-code">Claude Code</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors. <a href="docs/credits.html">Thanks and sources</a>.<br> Free to use, change and share under the <a href="https://github.com/markhm/vant-hoff-chemistry/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
 <script>
   const tabs = [...document.querySelectorAll('[role=tab]')];
   function show(tab) {
