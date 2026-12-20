@@ -57,4 +57,4 @@ chart.addPoint("Titration", volume, ph.asDimensionless());
 chart.addPoint("Name of the line", x, y);
 ```
 
-Points with the same name become a line. A name with only one point is a dot. The chart finds the units by itself. You can choose nicer units with `setXAxis` and `setYAxis`.
+Points with the same name become a line. A name with only one point is a dot. The chart finds the units by itself. You can choose nicer units with `setXAxis` and `setYAxis`. If both are plain numbers, you can add them just like that: `chart.addPoint("Name of the line", 1, 2.5)`.
