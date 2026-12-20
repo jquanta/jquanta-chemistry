@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="A kettle with limescale and a bottle of vinegar">
+  <rect width="800" height="260" rx="12" fill="#f4f7fb"/>
+  <path d="M120 90 H280 V200 H120 Z" fill="#fff" stroke="#1d3557" stroke-width="4"/>
+  <path d="M280 120 H330 V160 H280" fill="none" stroke="#1d3557" stroke-width="4"/>
+  <rect x="150" y="170" width="100" height="18" fill="#eceae4"/>
+  <text x="200" y="230" text-anchor="middle" fill="#222">5 g limescale</text>
+  <rect x="480" y="70" width="90" height="140" rx="10" fill="#f0d35a" stroke="#c4a227" stroke-width="4"/>
+  <rect x="505" y="48" width="40" height="28" fill="#c4a227"/>
+  <text x="525" y="230" text-anchor="middle" fill="#222">vinegar</text>
+  <text x="360" y="130" fill="#c8452f" font-weight="bold">CO2 bubbles out</text>
+</svg>

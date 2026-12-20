@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Breathing on Mars</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+* { box-sizing: border-box; }
+html { font-size: 18px; background: var(--bg); color: var(--text); }
+body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
+header { display: none; }
+.home { display: inline-block; padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 8px; background: var(--box); font-weight: 600; text-decoration: none; }
+.home:hover { border-color: var(--accent); }
+nav:first-of-type { margin-bottom: 1.75rem; }
+nav:last-of-type { margin-top: 3rem; }
+h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 1rem; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 2.75rem 0 .75rem; }
+a { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; margin: 1.5rem 0; border-radius: 10px; }
+table { border-collapse: collapse; margin: 1.25rem 0; width: 100%; display: table; }
+th, td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--soft); font-weight: 600; }
+code, pre { font-family: ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; font-size: .88em; }
+:not(pre) > code { background: var(--code); padding: .12em .35em; border-radius: 4px; }
+pre { background: var(--code); padding: 1rem; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+pre code { font-size: .95em; }
+li { margin: .3rem 0; }
+details { background: var(--box); border: 1px solid var(--line); border-radius: 8px; margin: 1rem 0; padding: 0 1rem; }
+details[open] { padding-bottom: .5rem; }
+summary { cursor: pointer; padding: .7rem 0; font-weight: 600; color: var(--accent); }
+summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+code span.fu, code span.va, code span.ot, code span.op, code span.cn, code span.pp, code span.ex { color: var(--text); }
+code span.kw, code span.cf { color: light-dark(#a3327c, #f08cc8); font-weight: 600; }
+code span.dt, code span.bu, code span.im { color: light-dark(#1f5fa8, #82b7f5); }
+code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
+code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
+code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
+@media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+</style>
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+  </script>
+</head>
+<body>
+<nav><a class="home" href="../../../../index.html">← Van &#39;t Hoff Chemistry</a></nav>
+<h1 id="breathing-on-mars">Breathing on Mars</h1>
+<p><strong>How much water must a Mars habitat split by electrolysis each
+day to keep four astronauts breathing, and how much electrical energy
+does it take?</strong></p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgMjYwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBIGhhYml0YXQgb24gTWFycyB3aXRoIGEgd2F0ZXIgc3BsaXR0ZXIiPgogIDxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iMjYwIiByeD0iMTIiIGZpbGw9IiNmNGY3ZmIiLz4KICA8ZWxsaXBzZSBjeD0iNDAwIiBjeT0iMjMwIiByeD0iMzQwIiByeT0iMjgiIGZpbGw9IiNjNDdhNWEiLz4KICA8cmVjdCB4PSIxODAiIHk9IjkwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjExMCIgcng9IjE2IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iNCIvPgogIDxjaXJjbGUgY3g9IjI1MCIgY3k9IjE0NSIgcj0iMTgiIGZpbGw9IiMxZDM1NTciLz4KICA8Y2lyY2xlIGN4PSIzMzAiIGN5PSIxNDUiIHI9IjE4IiBmaWxsPSIjMWQzNTU3Ii8+CiAgPHJlY3QgeD0iNDcwIiB5PSI4MCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxMjAiIHJ4PSIxMiIgZmlsbD0iI2Q2ZTZmNSIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjQiLz4KICA8dGV4dCB4PSI1NTAiIHk9IjEzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+SDJPPC90ZXh0PgogIDx0ZXh0IHg9IjU1MCIgeT0iMTY1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYzg0NTJmIiBmb250LXdlaWdodD0iYm9sZCI+TzIgKyBIMjwvdGV4dD4KICA8dGV4dCB4PSIyOTAiIHk9IjcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5mb3VyIGFzdHJvbmF1dHM8L3RleHQ+Cjwvc3ZnPgo=" alt="A habitat on Mars with a water splitter" /></p>
+<p>On Mars there is almost no oxygen in the air. A habitat has to make
+it. One way is to split water: the oxygen is for breathing, and the
+hydrogen can be stored or used as fuel.</p>
+<ul>
+<li><strong>Level:</strong> 3, from about 17 years old</li>
+<li><strong>Chemistry:</strong> stoichiometry, electrolysis, Faraday&#39;s
+law</li>
+<li><strong>Java:</strong> design the whole program</li>
+<li><strong>You get:</strong> an empty file. You design the program
+yourself.</li>
+</ul>
+<p>No single formula gives the answer. Split the question into small
+steps, and write a method for each step.</p>
+<h2 id="the-numbers">The numbers</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td>Astronauts</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>Oxygen per person per day</td>
+<td>0.84 kg</td>
+</tr>
+<tr class="odd">
+<td>Electrolysis</td>
+<td>2 H2O → 2 H2 + O2</td>
+</tr>
+<tr class="even">
+<td>Electrons per O2 molecule</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>Voltage for splitting water</td>
+<td>1.23 V</td>
+</tr>
+</tbody>
+</table>
+<p>A person uses about 0.84 kg of oxygen a day. That is a rounded
+resting value. Real astronauts use more when they work hard.</p>
+<h2 id="step-1-how-much-oxygen">Step 1: how much oxygen?</h2>
+<p>Four astronauts need four times 0.84 kg. Turn that mass into moles
+with the molar mass of O2.</p>
+<h2 id="step-2-how-much-water">Step 2: how much water?</h2>
+<p>The balanced equation says that two moles of water make one mole of
+oxygen. So you need twice as many moles of water as of oxygen. Then turn
+those moles into a mass.</p>
+<details>
+<summary>The answer</summary>
+
+<p>About 3.8 kg of water a day.</p>
+</details>
+
+<h2 id="step-3-how-much-energy">Step 3: how much energy?</h2>
+<p>Making one oxygen molecule takes 4 electrons.
+<code>Electrochemistry.energyForElectrons</code> gives the energy of
+that many moles of electrons at 1.23 V.</p>
+<details>
+<summary>The answer</summary>
+
+<p>Several megajoules. That is the electrical energy of the splitting
+itself. A real machine needs more, because it is not 100% efficient, and
+because the habitat also has to keep the water liquid and the air
+moving.</p>
+</details>
+
+<h2 id="extra-challenges">Extra challenges</h2>
+<ul>
+<li>How much hydrogen comes out of the same electrolysis? Could that be
+useful on Mars?</li>
+<li>If the habitat has solar panels that give 2 kW, how many hours a day
+must they run just for the oxygen?</li>
+</ul>
+<p>Finished, or really stuck? There is a solution as well. Ask your
+parent or teacher: <a href="https://github.com/markhm/vant-hoff-chemistry#for-parents-and-teachers">this
+is where they find it</a>.</p>
+<p><strong>Next:</strong> <a href="../2_descaling_the_kettle/descaling_the_kettle.html">Descaling the
+kettle</a>.</p>
+<nav><a class="home" href="../../../../index.html">← Van &#39;t Hoff Chemistry</a></nav>
+</body>
+</html>

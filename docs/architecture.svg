@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 980" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">How Van 't Hoff Chemistry is built</title>
+<desc id="d">Layers. At the top the exercises and examples. In the middle the chemistry library and SimpleChart. At the bottom DJUnits.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#444"/></marker></defs>
+<rect width="1200" height="980" rx="12" fill="#f4f7fb"/>
+<text x="40" y="44" font-size="16" font-weight="bold" fill="#57606a">PROGRAMS: ask a question and show the answer</text>
+<rect x="40" y="58" width="540" height="110" rx="10" fill="#fdeee6" stroke="#c8452f" stroke-width="2"/>
+<text x="58" y="92" font-size="20" font-weight="bold" fill="#222">The exercises</text>
+<text x="58" y="121" font-size="16" fill="#222">What are you made of?, Drop by drop, Breathing on Mars</text>
+<text x="58" y="148" font-size="15" fill="#57606a" font-family="Menlo, Consolas, monospace">vanthoff.exercises</text>
+<rect x="620" y="58" width="540" height="110" rx="10" fill="#fdeee6" stroke="#c8452f" stroke-width="2"/>
+<text x="638" y="92" font-size="20" font-weight="bold" fill="#222">The examples</text>
+<text x="638" y="121" font-size="16" fill="#222">EverydayChemistry</text>
+<text x="638" y="148" font-size="15" fill="#57606a" font-family="Menlo, Consolas, monospace">vanthoff.exercises.examples</text>
+<text x="40" y="220" font-size="16" font-weight="bold" fill="#57606a">BUILDING BLOCKS: know how it works</text>
+<rect x="40" y="240" width="820" height="500" rx="10" fill="#e8f1fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="60" y="274" font-size="22" font-weight="bold" fill="#222">The library</text>
+<rect x="196" y="253" width="250" height="28" rx="14" fill="#1f5fa8"/>
+<text x="321" y="272" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">lib: the chemistry formulas</text>
+<text x="840" y="274" font-size="15" fill="#57606a" text-anchor="end" font-family="Menlo, Consolas, monospace">vanthoff.chemistry</text>
+<text x="60" y="310" font-size="15" font-weight="bold" fill="#57606a" font-family="Menlo, Consolas, monospace">formula modules</text>
+<rect x="60" y="322" width="150" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="71" y="351" font-size="16" font-weight="bold" fill="#222">Stoichiometry</text>
+<text x="71" y="374" font-size="14" fill="#222">moles, yield</text>
+<rect x="220" y="322" width="150" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="231" y="351" font-size="16" font-weight="bold" fill="#222">GasLaws</text>
+<text x="231" y="374" font-size="14" fill="#222">pV = nRT</text>
+<rect x="380" y="322" width="150" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="391" y="351" font-size="16" font-weight="bold" fill="#222">Solutions</text>
+<text x="391" y="374" font-size="14" fill="#222">pH, titration</text>
+<rect x="540" y="322" width="150" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="551" y="351" font-size="15" font-weight="bold" fill="#222">Thermochemistry</text>
+<text x="551" y="374" font-size="14" fill="#222">heat, enthalpy</text>
+<rect x="700" y="322" width="140" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="711" y="351" font-size="14" font-weight="bold" fill="#222">Electrochemistry</text>
+<text x="711" y="374" font-size="14" fill="#222">cells, Faraday</text>
+<text x="60" y="420" font-size="15" font-weight="bold" fill="#57606a" font-family="Menlo, Consolas, monospace">chemical model</text>
+<rect x="60" y="432" width="150" height="68" rx="10" fill="#dce8f7" stroke="#1f5fa8" stroke-width="2"/>
+<text x="71" y="461" font-size="17" font-weight="bold" fill="#222">Element</text>
+<text x="71" y="484" font-size="14" fill="#222">all 118 elements</text>
+<rect x="220" y="432" width="150" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="231" y="461" font-size="17" font-weight="bold" fill="#222">Formula</text>
+<text x="231" y="484" font-size="14" fill="#222">H2O, Ca(OH)2</text>
+<rect x="380" y="432" width="150" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="391" y="461" font-size="17" font-weight="bold" fill="#222">Reaction</text>
+<text x="391" y="484" font-size="14" fill="#222">balance, check</text>
+<rect x="540" y="432" width="150" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="551" y="461" font-size="17" font-weight="bold" fill="#222">Sample</text>
+<text x="551" y="484" font-size="14" fill="#222">mass and moles</text>
+<rect x="700" y="432" width="140" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="711" y="461" font-size="17" font-weight="bold" fill="#222">Solution</text>
+<text x="711" y="484" font-size="14" fill="#222">mol per liter</text>
+<text x="60" y="530" font-size="15" font-weight="bold" fill="#57606a" font-family="Menlo, Consolas, monospace">quantities</text>
+<rect x="60" y="542" width="150" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="71" y="571" font-size="17" font-weight="bold" fill="#222">MolarMass</text>
+<text x="71" y="594" font-size="14" fill="#222">g/mol</text>
+<rect x="220" y="542" width="150" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="231" y="571" font-size="16" font-weight="bold" fill="#222">Concentration</text>
+<text x="231" y="594" font-size="14" fill="#222">mol/L</text>
+<rect x="380" y="542" width="150" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="391" y="571" font-size="17" font-weight="bold" fill="#222">MolarEnergy</text>
+<text x="391" y="594" font-size="14" fill="#222">kJ/mol</text>
+<rect x="540" y="542" width="150" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="551" y="571" font-size="17" font-weight="bold" fill="#222">Ph</text>
+<text x="551" y="594" font-size="14" fill="#222">acid and base</text>
+<text x="60" y="650" font-size="16" font-weight="bold" fill="#222">ChemicalConstants</text>
+<text x="250" y="650" font-size="15" fill="#222">has Faraday and the gas constant.</text>
+<text x="60" y="680" font-size="15" fill="#222">internal has fractions, balancing and temperatures.</text>
+<rect x="900" y="300" width="260" height="120" rx="10" fill="#e8f1fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="918" y="344" font-size="20" font-weight="bold" fill="#222">SimpleChart</text>
+<text x="918" y="376" font-size="16" fill="#222">Show it in three steps</text>
+<text x="918" y="400" font-size="15" fill="#57606a" font-family="Menlo, Consolas, monospace">vanthoff.charts</text>
+<rect x="900" y="480" width="260" height="110" rx="10" fill="#eceef1" stroke="#6b7280" stroke-width="2"/>
+<text x="918" y="524" font-size="20" font-weight="bold" fill="#222">JFreeChart</text>
+<text x="918" y="556" font-size="16" fill="#222">Knows all about charts</text>
+<path d="M450 168V238" fill="none" stroke="#444" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M890 168V198H1030V298" fill="none" stroke="#444" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M1030 420V478" fill="none" stroke="#444" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M450 740V800" fill="none" stroke="#444" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="40" y="790" font-size="16" font-weight="bold" fill="#57606a">FOUNDATION: knows quantities and units</text>
+<rect x="40" y="810" width="1120" height="140" rx="10" fill="#eceef1" stroke="#6b7280" stroke-width="2"/>
+<text x="58" y="848" font-size="22" font-weight="bold" fill="#222">DJUnits</text>
+<rect x="262" y="838" width="212" height="90" rx="10" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+<text x="276" y="874" font-size="18" font-weight="bold" fill="#222">Quantities</text>
+<text x="276" y="904" font-size="15" fill="#222">Mass, mol, Volume</text>
+<rect x="486" y="838" width="212" height="90" rx="10" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+<text x="500" y="874" font-size="18" font-weight="bold" fill="#222">Units</text>
+<text x="500" y="904" font-size="15" fill="#222">gram, liter, joule</text>
+<rect x="710" y="838" width="212" height="90" rx="10" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+<text x="724" y="874" font-size="18" font-weight="bold" fill="#222">Calculations</text>
+<text x="724" y="904" font-size="15" fill="#222">mass ÷ molar mass</text>
+<rect x="934" y="838" width="200" height="90" rx="10" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+<text x="948" y="874" font-size="18" font-weight="bold" fill="#222">Constants</text>
+<text x="948" y="904" font-size="15" fill="#222">Avogadro</text>
+</svg>
