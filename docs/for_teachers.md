@@ -1,25 +1,15 @@
-# For teachers
+# For teachers: choose a chemistry exercise
 
 **Ten exercises in which students discover chemistry by programming it. This page helps you choose one, prepare it and discuss it.**
 
-They work for chemistry lessons in which students can program a little, and for programming lessons that need a real question. If you help somebody at home, this page is for you as well.
+**Read first:** [For teachers](https://markhm.github.io/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
 ## Where to start
 
 - **They are new to Java:** begin with [What are you made of?](../exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.md), and do the first four exercises in order.
 - **They know some Java:** do the first exercise to learn how quantities work, then choose what fits your lesson.
 
-Every exercise begins with a question. Hints and answers are folded, so students decide for themselves when they need one. Let them write down a guess before they calculate anything.
-
-## Why Java checks the units
-
-In these exercises, a mass is not just a number. Every quantity has its own type, such as `Mass`, `AmountOfSubstance` and `Volume`. Students who multiply a mass by a volume get an error right away. That is the same check as working out the units on paper, but nobody can skip it.
-
-The types come from [DJUnits](https://djunits.org/manual/). The chemistry wrappers `MolarMass` and `Concentration` keep `g/mol` and `mol/L` just as strict.
-
 ## Choose an exercise
-
-The ages are a hint, not a rule.
 
 ### Level 1: from about 13 years old
 
@@ -64,14 +54,10 @@ The ages are a hint, not a rule.
 - **The better lemon battery:** lithium gives a high voltage. Why is a lithium battery still small and light?
 - **Mystery white powder:** two powders can have similar percentages. How sure is the program?
 
-## Answers and solutions
+## Solutions and tests
 
-**The answers are on the exercise pages**, folded. Better ask students to explain their program.
-
-**The complete programs** are in `exercises/src/main/java/vanthoff/exercises/solutions`. They show one way to do it. A program that looks very different can be just as good.
+The complete programs are in the project itself, in `exercises/src/main/java/vanthoff/exercises/solutions`. So students who download it have them as well.
 
 The starter tests of the first exercises are switched off, so students can switch them on themselves.
 
-## Use and change it
-
-Everything is free under the BSD 3-Clause license. The formulas are simple models, and the exercises say what they leave out.
+[What it cannot do](https://github.com/markhm/vant-hoff-chemistry#what-it-cannot-do) lists the most important limits of the formulas.

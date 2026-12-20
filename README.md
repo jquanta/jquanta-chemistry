@@ -30,7 +30,7 @@ Jacobus Henricus van 't Hoff (1852-1911) was a Dutch chemist. He explained how a
 
 ## Getting started
 
-**New to Java?** [Getting started](./docs/getting_started.md) shows you step by step how to install everything and run your first program.
+**New to Java?** [Getting started](https://markhm.github.io/docs/getting_started.html) shows you step by step how to install everything and run your first program.
 
 You need Java 25 or newer, and [Maven](https://maven.apache.org/). For the exercises, download this repository and open it in your IDE, for example IntelliJ IDEA. There are two parts:
 

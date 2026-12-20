@@ -2,14 +2,24 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
+  <meta name="generator" content="pandoc 3.14" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>Getting started</title>
   <style>
-code{white-space: pre-wrap;}
+
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 
 ul.task-list[class]{list-style: none;}
@@ -19,8 +29,27 @@ width: 0.8em;
 margin: 0 0.8em 0.2em -1.6em;
 vertical-align: middle;
 }
-.display.math{display: block; text-align: center; margin: 0.5rem auto;}
-</style>
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
   <style type="text/css">
 :root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
 :root[data-theme="light"] { color-scheme: light; }
@@ -64,96 +93,9 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 <body>
 <nav><a class="home" href="../index.html">← Van &#39;t Hoff Chemistry</a></nav>
 <h1 id="getting-started">Getting started</h1>
-<p><strong>You have a computer, but no Java yet. After this page, your
-first program runs.</strong></p>
-<p>Most of the time you are waiting for downloads. You do this only
-once. Are you not allowed to install programs on your computer? Then ask
-somebody who is.</p>
-<h2 id="step-1-install-intellij-idea">Step 1: install IntelliJ IDEA</h2>
-<p>IntelliJ IDEA is the program in which you write and run Java. It is
-free, and works on Windows, Mac and Linux.</p>
-<ol type="1">
-<li>Go to the <a href="https://www.jetbrains.com/idea/download/">download page of
-IntelliJ IDEA</a> and download it.</li>
-<li>Install it and start it.</li>
-</ol>
-<p>It may offer you a trial of <em>Ultimate</em>. You don&#39;t need that:
-everything on this website works with the free part.</p>
-<h2 id="step-2-download-van-t-hoff-chemistry">Step 2: download Van &#39;t
-Hoff Chemistry</h2>
-<ol type="1">
-<li>Download <a href="https://github.com/markhm/vant-hoff-chemistry">this repository</a>
-as a zip file, or clone it with Git.</li>
-<li>Unzip it. On Windows, click it with the right mouse button and
-choose <strong>Extract All</strong>. On a Mac, double-click it.</li>
-<li>Put the folder in a place where you can find it again, such as your
-documents.</li>
-</ol>
-<h2 id="step-3-open-it">Step 3: open it</h2>
-<ol type="1">
-<li>In IntelliJ IDEA, click <strong>Open</strong>. Is there already a
-project on your screen? Then use the menu: <strong>File &gt;
-Open</strong>.</li>
-<li>Choose the whole folder: the one with <code>exercises</code>,
-<code>lib</code> and <code>pom.xml</code> in it. Don&#39;t open only
-<code>exercises</code>, because it needs the library in
-<code>lib</code>.</li>
-<li>IntelliJ asks if you trust this project. Choose <strong>Trust
-Project</strong>. Otherwise, you can only read it.</li>
-<li>Wait. IntelliJ now downloads DJUnits and JFreeChart, which we
-need.</li>
-</ol>
-<h2 id="step-4-get-java">Step 4: get Java</h2>
-<p>You need Java 25 or newer. IntelliJ can download it for you.</p>
-<ol type="1">
-<li>Go to <strong>File &gt; Project Structure</strong>, and click
-<strong>Project</strong> on the left.</li>
-<li>Look at <strong>SDK</strong>. Does it say 25 or higher? Then you are
-finished with this step.</li>
-<li>Otherwise, open that list and choose <strong>Download
-JDK</strong>.</li>
-<li>Choose version 25. If you can&#39;t choose, take Eclipse Temurin.</li>
-<li>Click <strong>Download</strong>, and then <strong>OK</strong>.</li>
-</ol>
-<h2 id="step-5-run-your-first-program">Step 5: run your first
-program</h2>
-<ol type="1">
-<li>Press the <strong>Shift</strong> key twice, quickly.</li>
-<li>Type <code>EverydayChemistry</code> and press Enter.</li>
-<li>Click the green triangle next to <code>main</code>, and choose
-<strong>Run</strong>.</li>
-</ol>
-<p>You see lines such as the mass of water, the carbon dioxide from
-burning petrol, and the voltage of a zinc-copper cell. A window with a
-chart opens as well. Close it when you have seen it.</p>
-<p>It works! Now change something. Use 2 liters of gas instead of 1, and
-run it again.</p>
-<h2 id="it-doesnt-work">It doesn&#39;t work</h2>
-<details>
-<summary>There is no green triangle</summary>
-
-<p>Probably, IntelliJ doesn&#39;t see that this is a Java project. Close it
-with <strong>File &gt; Close Project</strong>, and do step 3 again. Take
-care that you choose the whole folder, with <code>exercises</code>,
-<code>lib</code> and <code>pom.xml</code> in it.</p>
-</details>
-
-<details>
-<summary>It says: release version 25 not supported</summary>
-
-<p>Your Java is too old. Do step 4 again.</p>
-</details>
-
-<details>
-<summary>Many words are red, such as Mass and Formula</summary>
-
-<p>DJUnits or the library is not there yet. Check that you are online,
-then click with the right mouse button on <code>pom.xml</code> and
-choose <strong>Maven &gt; Reload Project</strong>.</p>
-</details>
-
-<p><strong>Next:</strong> <a href="../exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.html">What
-are you made of?</a>, the first exercise.</p>
+<p>This page has moved. There is now one page for physics, chemistry and
+biology: <strong><a href="https://markhm.github.io/docs/getting_started.html">Getting
+started</a></strong>.</p>
 <nav><a class="home" href="../index.html">← Van &#39;t Hoff Chemistry</a></nav>
 </body>
 </html>

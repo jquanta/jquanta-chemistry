@@ -37,7 +37,7 @@ A molar mass times an amount of substance is a mass. If you mix up a mass and a 
 
 ## Before you start
 
-Is Java not on your computer yet? Then do [Getting started](../../../../docs/getting_started.md) first.
+Is Java not on your computer yet? Then do [Getting started](https://markhm.github.io/docs/getting_started.html) first.
 
 1. Open `exercises/src/main/java/vanthoff/exercises/level1/WhatAreYouMadeOf.java` in IntelliJ.
 2. Click the green triangle next to `main` to run it.

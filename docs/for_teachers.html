@@ -2,14 +2,24 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
+  <meta name="generator" content="pandoc 3.14" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
-  <title>For teachers</title>
+  <title>For teachers: choose a chemistry exercise</title>
   <style>
-code{white-space: pre-wrap;}
+
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 
 ul.task-list[class]{list-style: none;}
@@ -19,8 +29,27 @@ width: 0.8em;
 margin: 0 0.8em 0.2em -1.6em;
 vertical-align: middle;
 }
-.display.math{display: block; text-align: center; margin: 0.5rem auto;}
-</style>
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
   <style type="text/css">
 :root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
 :root[data-theme="light"] { color-scheme: light; }
@@ -63,13 +92,14 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </head>
 <body>
 <nav><a class="home" href="../index.html">← Van &#39;t Hoff Chemistry</a></nav>
-<h1 id="for-teachers">For teachers</h1>
+<h1 id="for-teachers-choose-a-chemistry-exercise">For teachers: choose a
+chemistry exercise</h1>
 <p><strong>Ten exercises in which students discover chemistry by
 programming it. This page helps you choose one, prepare it and discuss
 it.</strong></p>
-<p>They work for chemistry lessons in which students can program a
-little, and for programming lessons that need a real question. If you
-help somebody at home, this page is for you as well.</p>
+<p><strong>Read first:</strong> <a href="https://markhm.github.io/docs/for_teachers.html">For teachers</a>
+tells you what is the same for every subject: how an exercise works, why
+Java checks the units, and what your school computers need.</p>
 <h2 id="where-to-start">Where to start</h2>
 <ul>
 <li><strong>They are new to Java:</strong> begin with <a href="../exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.html">What
@@ -77,25 +107,12 @@ are you made of?</a>, and do the first four exercises in order.</li>
 <li><strong>They know some Java:</strong> do the first exercise to learn
 how quantities work, then choose what fits your lesson.</li>
 </ul>
-<p>Every exercise begins with a question. Hints and answers are folded,
-so students decide for themselves when they need one. Let them write
-down a guess before they calculate anything.</p>
-<h2 id="why-java-checks-the-units">Why Java checks the units</h2>
-<p>In these exercises, a mass is not just a number. Every quantity has
-its own type, such as <code>Mass</code>, <code>AmountOfSubstance</code>
-and <code>Volume</code>. Students who multiply a mass by a volume get an
-error right away. That is the same check as working out the units on
-paper, but nobody can skip it.</p>
-<p>The types come from <a href="https://djunits.org/manual/">DJUnits</a>. The chemistry wrappers
-<code>MolarMass</code> and <code>Concentration</code> keep
-<code>g/mol</code> and <code>mol/L</code> just as strict.</p>
 <h2 id="choose-an-exercise">Choose an exercise</h2>
-<p>The ages are a hint, not a rule.</p>
 <h3 id="level-1-from-about-13-years-old">Level 1: from about 13 years
 old</h3>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Exercise</th>
 <th>Chemistry</th>
 <th>Java</th>
@@ -103,28 +120,28 @@ old</h3>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><a href="../exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.html">1.
 What are you made of?</a></td>
 <td>Mass fraction, mole, Avogadro</td>
 <td>Variables, methods</td>
 <td>Step 2</td>
 </tr>
-<tr class="even">
+<tr>
 <td><a href="../exercises/docs/level-1/2_search_the_periodic_table/search_the_periodic_table.html">2.
 Search the periodic table</a></td>
 <td>Periodic trends, density</td>
 <td>Loops, lists</td>
 <td>Step 3</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><a href="../exercises/docs/level-1/3_petrol_and_exhaust/petrol_and_exhaust.html">3.
 Petrol and exhaust</a></td>
 <td>Balancing, conservation of mass</td>
 <td>Using the library</td>
 <td>Step 2</td>
 </tr>
-<tr class="even">
+<tr>
 <td><a href="../exercises/docs/level-1/4_baking_soda_balloon/baking_soda_balloon.html">4.
 Baking soda balloon</a></td>
 <td>Limiting reagent, gas law</td>
@@ -137,7 +154,7 @@ Baking soda balloon</a></td>
 old</h3>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Exercise</th>
 <th>Chemistry</th>
 <th>Java</th>
@@ -145,28 +162,28 @@ old</h3>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><a href="../exercises/docs/level-2/1_the_better_lemon_battery/the_better_lemon_battery.html">5.
 The better lemon battery</a></td>
 <td>Electrode potentials</td>
 <td>A loop in a loop</td>
 <td>Step 2</td>
 </tr>
-<tr class="even">
+<tr>
 <td><a href="../exercises/docs/level-2/2_drop_by_drop/drop_by_drop.html">6.
 Drop by drop</a></td>
 <td>Titration, pH</td>
 <td>Charts</td>
 <td>Step 2</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><a href="../exercises/docs/level-2/3_mystery_white_powder/mystery_white_powder.html">7.
 Mystery white powder</a></td>
 <td>Mass percent, formulas</td>
 <td>Best-match search</td>
 <td>Step 2</td>
 </tr>
-<tr class="even">
+<tr>
 <td><a href="../exercises/docs/level-2/4_instant_cold_pack/instant_cold_pack.html">8.
 Instant cold pack</a></td>
 <td>Enthalpy, <code>q = mcΔT</code></td>
@@ -179,7 +196,7 @@ Instant cold pack</a></td>
 old</h3>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Exercise</th>
 <th>Chemistry</th>
 <th>Java</th>
@@ -187,14 +204,14 @@ old</h3>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><a href="../exercises/docs/level-3/1_breathing_on_mars/breathing_on_mars.html">9.
 Breathing on Mars</a></td>
 <td>Electrolysis, Faraday</td>
 <td>Designing a program</td>
 <td>Step 2</td>
 </tr>
-<tr class="even">
+<tr>
 <td><a href="../exercises/docs/level-3/2_descaling_the_kettle/descaling_the_kettle.html">10.
 Descaling the kettle</a></td>
 <td>Acid-carbonate reaction</td>
@@ -206,29 +223,29 @@ Descaling the kettle</a></td>
 <h2 id="do-it-for-real">Do it for real</h2>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Exercise</th>
 <th>What you do</th>
 <th>What you need</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>Baking soda balloon</td>
 <td>Inflate a balloon on a bottle</td>
 <td>Baking soda, vinegar, bottle, balloon</td>
 </tr>
-<tr class="even">
+<tr>
 <td>Drop by drop</td>
 <td>Titrate if your school has a burette, or follow the chart</td>
 <td>Acid, base, indicator</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>Instant cold pack</td>
 <td>Dissolve ammonium nitrate in water</td>
 <td>Thermometer, scales</td>
 </tr>
-<tr class="even">
+<tr>
 <td>Descaling the kettle</td>
 <td>Look at limescale, don&#39;t drink the vinegar afterwards</td>
 <td>Kettle, vinegar</td>
@@ -250,18 +267,14 @@ voltage. Why is a lithium battery still small and light?</li>
 <li><strong>Mystery white powder:</strong> two powders can have similar
 percentages. How sure is the program?</li>
 </ul>
-<h2 id="answers-and-solutions">Answers and solutions</h2>
-<p><strong>The answers are on the exercise pages</strong>, folded.
-Better ask students to explain their program.</p>
-<p><strong>The complete programs</strong> are in
-<code>exercises/src/main/java/vanthoff/exercises/solutions</code>. They
-show one way to do it. A program that looks very different can be just
-as good.</p>
+<h2 id="solutions-and-tests">Solutions and tests</h2>
+<p>The complete programs are in the project itself, in
+<code>exercises/src/main/java/vanthoff/exercises/solutions</code>. So
+students who download it have them as well.</p>
 <p>The starter tests of the first exercises are switched off, so
 students can switch them on themselves.</p>
-<h2 id="use-and-change-it">Use and change it</h2>
-<p>Everything is free under the BSD 3-Clause license. The formulas are
-simple models, and the exercises say what they leave out.</p>
+<p><a href="https://github.com/markhm/vant-hoff-chemistry#what-it-cannot-do">What
+it cannot do</a> lists the most important limits of the formulas.</p>
 <nav><a class="home" href="../index.html">← Van &#39;t Hoff Chemistry</a></nav>
 </body>
 </html>
