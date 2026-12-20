@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="A bottle with vinegar and baking soda, and a balloon on top">
+  <rect width="800" height="260" rx="12" fill="#f4f7fb"/>
+  <ellipse cx="250" cy="70" rx="55" ry="48" fill="#c8452f"/>
+  <path d="M250 118V145" stroke="#c8452f" stroke-width="6"/>
+  <rect x="210" y="145" width="80" height="80" rx="10" fill="#fff" stroke="#1d3557" stroke-width="4"/>
+  <rect x="222" y="175" width="56" height="40" fill="#d6e6f5"/>
+  <text x="360" y="90" fill="#222">1 litre balloon</text>
+  <text x="360" y="140" fill="#222">baking soda + vinegar</text>
+  <text x="360" y="190" fill="#c8452f" font-weight="bold">carbon dioxide fills the balloon</text>
+</svg>

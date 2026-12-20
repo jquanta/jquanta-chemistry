@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="A person with labels for oxygen, carbon and hydrogen">
+  <rect width="800" height="260" rx="12" fill="#f4f7fb"/>
+  <circle cx="170" cy="72" r="32" fill="#1d3557"/>
+  <rect x="138" y="112" width="64" height="100" rx="22" fill="#1d3557"/>
+  <rect x="118" y="128" width="22" height="70" rx="10" fill="#1d3557"/>
+  <rect x="200" y="128" width="22" height="70" rx="10" fill="#1d3557"/>
+  <text x="280" y="78" fill="#222">oxygen about 65%</text>
+  <text x="280" y="118" fill="#222">carbon about 18%</text>
+  <text x="280" y="158" fill="#222">hydrogen about 10%</text>
+  <text x="280" y="210" fill="#c8452f" font-weight="bold">and the rest is nitrogen, calcium, ...</text>
+</svg>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Van 't Hoff Chemistry</title>
+  <meta name="description" content="Learn and play with chemistry, in Java. Exercises to discover chemistry and programming, and a library of formulas and the periodic table.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://markhm.github.io/vant-hoff-chemistry/">
+  <meta property="og:site_name" content="Van 't Hoff Chemistry">
+  <meta property="og:title" content="Van 't Hoff Chemistry: learn and play with chemistry, in Java">
+  <meta property="og:description" content="Exercises to discover chemistry and programming, and a library of formulas. Free for everybody.">
+  <meta property="og:image" content="https://markhm.github.io/vant-hoff-chemistry/docs/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="Van 't Hoff Chemistry, with a small periodic table">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="exercises/docs/exercise.css">
+  <style>
+    body { max-width: 62rem; padding-top: 4rem; position: relative; }
+    .theme { position: absolute; top: 1rem; right: 1.25rem; font: inherit; font-size: .88rem; font-weight: 600; color: var(--accent); background: var(--box); border: 1px solid var(--line); border-radius: 8px; padding: .3rem .8rem; cursor: pointer; }
+    .theme:hover { border-color: var(--accent); }
+    .theme:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .theme[hidden] { display: none; }
+    .name { position: relative; width: fit-content; }
+    .stamp { position: absolute; bottom: calc(100% - .5rem); right: -5.5rem; transform: rotate(12deg); white-space: nowrap; padding: .3rem .8rem; border: 2px solid var(--accent); border-radius: 8px; outline: 1px solid var(--accent); outline-offset: 2px; color: var(--accent); text-align: center; text-decoration: none; font-size: .68rem; line-height: 1.35; }
+    .stamp strong { display: block; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; }
+    .stamp:hover { background: var(--box); }
+    .hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 3rem; align-items: center; }
+    .hero > *, .two > * { min-width: 0; }
+    .hero h1 { font-size: 3.1rem; letter-spacing: -.02em; margin-bottom: .75rem; }
+    .lead { font-size: 1.25rem; line-height: 1.45; margin: 0 0 1.5rem; }
+    .go { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; }
+    .go .main { background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 600; padding: .6rem 1.1rem; border-radius: 8px; }
+    figure { margin: 0; }
+    figure svg { display: block; width: 100%; height: auto; }
+    figcaption, .about { color: var(--soft); font-size: .88rem; line-height: 1.5; }
+    h2 { font-size: 1.7rem; margin-top: 4.5rem; }
+    .text { max-width: 42rem; }
+    .cards { list-style: none; padding: 0; margin: 1.5rem 0 2.5rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: 2rem 1.5rem; }
+    .cards li { margin: 0; }
+    .cards a { text-decoration: none; display: block; }
+    .cards a:hover h3 { text-decoration: underline; }
+    .cards img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #f4f7fb; border: 1px solid var(--line); margin: 0 0 .75rem; }
+    .cards h3 { margin: 0 0 .25rem; font-size: 1.1rem; }
+    .cards p { margin: 0 0 .25rem; line-height: 1.45; }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 3rem; }
+    .tabs { display: flex; gap: .25rem; margin: 1.25rem 0 1.75rem; border-bottom: 1px solid var(--line); }
+    .level { scroll-margin-top: 9rem; }
+    .tabs[hidden], .level[hidden] { display: none; }
+    .tabs button { font: inherit; font-weight: 600; color: var(--soft); background: none; border: 1px solid transparent; border-top-width: 3px; border-radius: 8px 8px 0 0; padding: .5rem 1.25rem .6rem; margin-bottom: -1px; cursor: pointer; }
+    .tabs span { font-weight: 400; font-size: .85rem; margin-left: .3rem; }
+    .tabs button:hover { color: var(--accent); }
+    .tabs button[aria-selected="true"] { color: var(--accent); background: var(--bg); border-color: var(--accent) var(--line) var(--bg); }
+    details { border: 1px solid var(--line); border-radius: 10px; padding: .9rem 1.25rem; margin-top: 1.5rem; }
+    summary { font-weight: 600; color: var(--accent); cursor: pointer; }
+    dl { margin: 0; }
+    dt { font-weight: 600; }
+    dd { margin: 0 0 .9rem; color: var(--soft); }
+    footer { margin-top: 5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .88rem; }
+    .cell { fill: var(--box); stroke: var(--line); }
+    .hot { fill: var(--accent); }
+    @media (max-width: 56rem) { .hero h1 { font-size: 2.4rem; } }
+    @media (max-width: 48rem) { body { padding-top: 9rem; } .hero, .two { grid-template-columns: 1fr; } .hero figure { max-width: 24rem; } }
+  </style>
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+  </script>
+</head>
+<body>
+<button class="theme" type="button" hidden></button>
+<main>
+  <div class="hero">
+    <div>
+      <div class="name">
+        <h1>Van 't Hoff Chemistry</h1>
+        <a class="stamp" href="#types"><strong>Strongly typed</strong> built on DJUnits</a>
+      </div>
+      <p class="lead"><strong>Learn and play with chemistry, in Java.</strong> Exercises to discover chemistry and programming, and a library of formulas that know a mole from a gram.</p>
+      <p class="go"><a class="main" href="exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.html">Start with exercise 1</a> <a href="https://github.com/markhm/vant-hoff-chemistry">See the code on GitHub</a></p>
+    </div>
+    <figure>
+      <svg viewBox="0 0 320 220" role="img" aria-labelledby="p"><title id="p">A small periodic table with hydrogen, carbon, oxygen and iron highlighted</title>
+        <rect class="cell" x="10" y="10" width="36" height="36" rx="4"/><text x="28" y="34" text-anchor="middle" font-size="14">H</text>
+        <rect class="cell" x="274" y="10" width="36" height="36" rx="4"/><text x="292" y="34" text-anchor="middle" font-size="14">He</text>
+        <rect class="cell" x="10" y="52" width="36" height="36" rx="4"/><text x="28" y="76" text-anchor="middle" font-size="14">Li</text>
+        <rect class="hot" x="142" y="52" width="36" height="36" rx="4"/><text x="160" y="76" text-anchor="middle" font-size="14" fill="#fff">C</text>
+        <rect class="cell" x="186" y="52" width="36" height="36" rx="4"/><text x="204" y="76" text-anchor="middle" font-size="14">N</text>
+        <rect class="hot" x="230" y="52" width="36" height="36" rx="4"/><text x="248" y="76" text-anchor="middle" font-size="14" fill="#fff">O</text>
+        <rect class="cell" x="10" y="94" width="36" height="36" rx="4"/><text x="28" y="118" text-anchor="middle" font-size="14">Na</text>
+        <rect class="cell" x="54" y="94" width="36" height="36" rx="4"/><text x="72" y="118" text-anchor="middle" font-size="14">Mg</text>
+        <rect class="hot" x="142" y="136" width="36" height="36" rx="4"/><text x="160" y="160" text-anchor="middle" font-size="14" fill="#fff">Fe</text>
+        <rect class="cell" x="186" y="136" width="36" height="36" rx="4"/><text x="204" y="160" text-anchor="middle" font-size="14">Cu</text>
+        <text x="10" y="205" font-size="13" fill="#57606a">118 elements, each with its own type</text>
+      </svg>
+      <figcaption><strong>The periodic table is a map of chemistry.</strong> Elements in one column behave alike. In the exercises you search the whole table with a loop, instead of memorising it cell by cell.</figcaption>
+    </figure>
+  </div>
+
+  <h2 id="goal">Our goal</h2>
+  <div class="text">
+    <p><strong>We want young people to discover chemistry and programming together, because each makes the other easier to understand.</strong></p>
+    <p>If you can explain a formula to a computer, you understand it yourself. And a program is more fun to write if it answers a real question: how can 37 kg of petrol make 114 kg of exhaust, and which metals make the better lemon battery?</p>
+    <ul>
+      <li><strong>Questions first.</strong> Every exercise starts with something that you want to know, not with a formula.</li>
+      <li><strong>Mistakes that help you.</strong> Mix up a mass and a volume, and Java tells you right away.</li>
+      <li><strong>Code that you can read.</strong> The formulas look like the ones in your chemistry book.</li>
+      <li><strong>Free for everybody.</strong> Use it at home or at school, change it, and share it.</li>
+    </ul>
+    <p>It is made for learning, from about 13 years old. <a href="docs/for_teachers.html">For teachers</a> shows which exercise fits your lesson. It is the chemistry sibling of <a href="https://markhm.github.io/stevin-physics/">Stevin Physics</a>.</p>
+  </div>
+
+  <h2 id="types">Numbers that know what they are</h2>
+  <div class="two">
+    <div>
+      <p>In most programs, a mass is just a number. If you add 5 grams to 3 liters, the computer says 8, and doesn’t complain.</p>
+      <p>Here, <strong>every quantity has its own type</strong>, such as <code>Mass</code>, <code>AmountOfSubstance</code> and <code>Volume</code>. If you mix them up, your program doesn’t start.</p>
+      <p>This is the work of <a href="https://djunits.org/manual/">DJUnits</a>. Van 't Hoff Chemistry is built on it, and adds the periodic table, the formulas and the exercises.</p>
+    </div>
+    <pre><code>MolarMass water = Formula.of("H2O").molarMass();
+AmountOfSubstance twoMoles = new AmountOfSubstance(2, AmountOfSubstance.Unit.mol);
+
+Mass right = water.multiply(twoMoles);
+Mass wrong = water.multiply(new Volume(2, Volume.Unit.L));
+
+error: incompatible types</code></pre>
+  </div>
+
+  <h2 id="exercises">The exercises</h2>
+  <div class="tabs" role="tablist" aria-label="Levels" hidden>
+    <button role="tab" id="tab-1" aria-controls="level-1">Level 1 <span>age 13+</span></button>
+    <button role="tab" id="tab-2" aria-controls="level-2">Level 2 <span>age 15+</span></button>
+    <button role="tab" id="tab-3" aria-controls="level-3">Level 3 <span>age 17+</span></button>
+  </div>
+
+  <section class="level" id="level-1" role="tabpanel" aria-labelledby="tab-1">
+  <p class="text"><strong>Level 1.</strong> You need to know what a mole is, and a little bit of Java, or somebody who can help you start.</p>
+  <ol class="cards">
+    <li><a href="exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.html"><img src="exercises/docs/level-1/1_what_are_you_made_of/body.svg" alt=""><h3>1. What are you made of?</h3></a><p>How many kilograms of carbon, oxygen and hydrogen are you?</p><p class="about">About mass fractions, moles and atoms</p></li>
+    <li><a href="exercises/docs/level-1/2_search_the_periodic_table/search_the_periodic_table.html"><img src="exercises/docs/level-1/2_search_the_periodic_table/table.svg" alt=""><h3>2. Search the periodic table</h3></a><p>Which elements are liquid, and which metal is densest?</p><p class="about">About loops and the periodic table</p></li>
+    <li><a href="exercises/docs/level-1/3_petrol_and_exhaust/petrol_and_exhaust.html"><img src="exercises/docs/level-1/3_petrol_and_exhaust/petrol.svg" alt=""><h3>3. Petrol and exhaust</h3></a><p>How can 37 kg of petrol make more than 110 kg of carbon dioxide?</p><p class="about">About balancing and conservation of mass</p></li>
+    <li><a href="exercises/docs/level-1/4_baking_soda_balloon/baking_soda_balloon.html"><img src="exercises/docs/level-1/4_baking_soda_balloon/balloon.svg" alt=""><h3>4. Baking soda balloon</h3></a><p>How much baking soda fills a 1-liter balloon?</p><p class="about">About limiting reagents and gas laws</p></li>
+  </ol>
+  </section>
+
+  <section class="level" id="level-2" role="tabpanel" aria-labelledby="tab-2">
+  <p class="text"><strong>Level 2.</strong> You combine several formulas from the library, and you get fewer hints.</p>
+  <ol class="cards">
+    <li><a href="exercises/docs/level-2/1_the_better_lemon_battery/the_better_lemon_battery.html"><img src="exercises/docs/level-2/1_the_better_lemon_battery/lemon.svg" alt=""><h3>5. The better lemon battery</h3></a><p>Which pair of metals gives the highest voltage?</p><p class="about">About electrode potentials and nested loops</p></li>
+    <li><a href="exercises/docs/level-2/2_drop_by_drop/drop_by_drop.html"><img src="exercises/docs/level-2/2_drop_by_drop/titration.svg" alt=""><h3>6. Drop by drop</h3></a><p>Why does pH barely move, and then cliff-jump?</p><p class="about">About titration and charts</p></li>
+    <li><a href="exercises/docs/level-2/3_mystery_white_powder/mystery_white_powder.html"><img src="exercises/docs/level-2/3_mystery_white_powder/powder.svg" alt=""><h3>7. Mystery white powder</h3></a><p>Is it salt, sugar, baking soda or chalk?</p><p class="about">About mass percentages</p></li>
+    <li><a href="exercises/docs/level-2/4_instant_cold_pack/instant_cold_pack.html"><img src="exercises/docs/level-2/4_instant_cold_pack/cold.svg" alt=""><h3>8. Instant cold pack</h3></a><p>How many grams of salt chill a pack by 15 °C?</p><p class="about">About enthalpy and heat</p></li>
+  </ol>
+  </section>
+
+  <section class="level" id="level-3" role="tabpanel" aria-labelledby="tab-3">
+  <p class="text"><strong>Level 3.</strong> No single formula gives the answer. You design the whole program yourself.</p>
+  <ol class="cards">
+    <li><a href="exercises/docs/level-3/1_breathing_on_mars/breathing_on_mars.html"><img src="exercises/docs/level-3/1_breathing_on_mars/mars.svg" alt=""><h3>9. Breathing on Mars</h3></a><p>How much water must a habitat split each day?</p><p class="about">About electrolysis and energy</p></li>
+    <li><a href="exercises/docs/level-3/2_descaling_the_kettle/descaling_the_kettle.html"><img src="exercises/docs/level-3/2_descaling_the_kettle/kettle.svg" alt=""><h3>10. Descaling the kettle</h3></a><p>How much vinegar dissolves the limescale?</p><p class="about">About reactions, molarity and gas volume</p></li>
+  </ol>
+  </section>
+
+  <h2 id="start">Getting started</h2>
+  <div class="text">
+    <p>All you need is a computer, and everything is free. <a href="docs/getting_started.html">Getting started</a> shows you step by step how to install Java and run your first program.</p>
+  </div>
+
+  <h2 id="library">The library</h2>
+  <div class="two">
+    <div>
+      <p>How heavy are two moles of water?</p>
+      <pre><code>Formula water = Formula.of("H2O");
+Mass mass = water.molarMass().multiply(
+        new AmountOfSubstance(2, AmountOfSubstance.Unit.mol));
+System.out.println(mass.format(Mass.Unit.g));</code></pre>
+      <p>The answer is 36.03 grams. The molar mass knows that it must be multiplied by moles, and not by liters.</p>
+    </div>
+    <dl>
+      <dt>The periodic table</dt><dd>All 118 elements, isotopes, densities and melting points</dd>
+      <dt>Formulas and reactions</dt><dd>Parse Ca(OH)2, balance equations, check conservation</dd>
+      <dt>Stoichiometry and gases</dt><dd>Limiting reagents, yield, and pV = nRT</dd>
+      <dt>Solutions and pH</dt><dd>Dilution, strong acids, and titration curves</dd>
+      <dt>Heat and batteries</dt><dd>Cold packs, enthalpy, and electrode potentials</dd>
+    </dl>
+  </div>
+
+  <h2 id="vantHoff">Who was Van 't Hoff?</h2>
+  <div class="text">
+    <p>Jacobus Henricus van 't Hoff (1852-1911) was a Dutch chemist. He showed how atoms sit in space, how reactions go faster when it gets warmer, and how dissolved particles pull on water. In 1901 he received the first Nobel Prize in Chemistry.</p>
+    <p>He wanted chemistry to be something you can calculate. That is what this library is about as well.</p>
+  </div>
+</main>
+<footer>A chemistry sibling of <a href="https://github.com/markhm/stevin-physics">Stevin Physics</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a>. <a href="docs/credits.html">Thanks and sources</a>.<br> Free to use, change and share under the BSD 3-Clause license.</footer>
+<script>
+  const tabs = [...document.querySelectorAll('[role=tab]')];
+  function show(tab) {
+    for (const other of tabs) {
+      const chosen = other === tab;
+      other.setAttribute('aria-selected', chosen);
+      other.tabIndex = chosen ? 0 : -1;
+      document.getElementById(other.getAttribute('aria-controls')).hidden = !chosen;
+    }
+  }
+  function showFromAddress() {
+    const tab = tabs.find(t => '#' + t.getAttribute('aria-controls') === location.hash);
+    if (tab) { show(tab); document.querySelector(location.hash).scrollIntoView(); }
+  }
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => show(tab));
+    tab.addEventListener('keydown', event => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+      if (step) { const next = tabs[(i + step + tabs.length) % tabs.length]; show(next); next.focus(); }
+    });
+  });
+  document.querySelector('.tabs').hidden = false;
+  show(tabs[0]);
+  showFromAddress();
+  addEventListener('hashchange', showFromAddress);
+
+  const themeButton = document.querySelector('.theme');
+  const computerIsDark = matchMedia('(prefers-color-scheme: dark)');
+  function isDark() {
+    const chosen = document.documentElement.dataset.theme;
+    return chosen ? chosen === 'dark' : computerIsDark.matches;
+  }
+  function showThemeButton() {
+    themeButton.textContent = isDark() ? '☀ Light' : '☾ Dark';
+    themeButton.setAttribute('aria-label', 'Switch to ' + (isDark() ? 'light' : 'dark') + ' colors');
+  }
+  themeButton.addEventListener('click', () => {
+    const dark = !isDark();
+    const theme = dark === computerIsDark.matches ? '' : dark ? 'dark' : 'light';
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem('theme', theme); } catch { /* then only this page changes */ }
+    showThemeButton();
+  });
+  computerIsDark.addEventListener('change', showThemeButton);
+  themeButton.hidden = false;
+  showThemeButton();
+</script>
+</body>
+</html>

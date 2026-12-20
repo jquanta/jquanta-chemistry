@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>A tank of petrol vs. its exhaust</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+</style>
+  <style type="text/css">
+:root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+* { box-sizing: border-box; }
+html { font-size: 18px; background: var(--bg); color: var(--text); }
+body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
+header { display: none; }
+.home { display: inline-block; padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 8px; background: var(--box); font-weight: 600; text-decoration: none; }
+.home:hover { border-color: var(--accent); }
+nav:first-of-type { margin-bottom: 1.75rem; }
+nav:last-of-type { margin-top: 3rem; }
+h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 1rem; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 2.75rem 0 .75rem; }
+a { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; margin: 1.5rem 0; border-radius: 10px; }
+table { border-collapse: collapse; margin: 1.25rem 0; width: 100%; display: table; }
+th, td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--soft); font-weight: 600; }
+code, pre { font-family: ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; font-size: .88em; }
+:not(pre) > code { background: var(--code); padding: .12em .35em; border-radius: 4px; }
+pre { background: var(--code); padding: 1rem; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+pre code { font-size: .95em; }
+li { margin: .3rem 0; }
+details { background: var(--box); border: 1px solid var(--line); border-radius: 8px; margin: 1rem 0; padding: 0 1rem; }
+details[open] { padding-bottom: .5rem; }
+summary { cursor: pointer; padding: .7rem 0; font-weight: 600; color: var(--accent); }
+summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+code span.fu, code span.va, code span.ot, code span.op, code span.cn, code span.pp, code span.ex { color: var(--text); }
+code span.kw, code span.cf { color: light-dark(#a3327c, #f08cc8); font-weight: 600; }
+code span.dt, code span.bu, code span.im { color: light-dark(#1f5fa8, #82b7f5); }
+code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
+code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
+code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
+@media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+</style>
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+  </script>
+</head>
+<body>
+<nav><a class="home" href="../../../../index.html">← Van &#39;t Hoff Chemistry</a></nav>
+<h1 id="a-tank-of-petrol-vs-its-exhaust">A tank of petrol vs. its
+exhaust</h1>
+<p><strong>50 litres of petrol weighs about 37 kg. How can burning it
+produce more than 110 kg of carbon dioxide?</strong></p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgMjYwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBIGZ1ZWwgdGFuayBvZiAzNyBrZyBhbmQgYSBoZWF2aWVyIGNsb3VkIG9mIGV4aGF1c3QiPgogIDxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iMjYwIiByeD0iMTIiIGZpbGw9IiNmNGY3ZmIiLz4KICA8cmVjdCB4PSI3MCIgeT0iNzAiIHdpZHRoPSIxODAiIGhlaWdodD0iMTIwIiByeD0iMTYiIGZpbGw9IiMxZDM1NTciLz4KICA8cmVjdCB4PSIxMTAiIHk9IjQ4IiB3aWR0aD0iNDAiIGhlaWdodD0iMjgiIHJ4PSI2IiBmaWxsPSIjMWQzNTU3Ii8+CiAgPHRleHQgeD0iMTYwIiB5PSIxNDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZvbnQtd2VpZ2h0PSJib2xkIj4zNyBrZzwvdGV4dD4KICA8dGV4dCB4PSIxNjAiIHk9IjIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+cGV0cm9sPC90ZXh0PgogIDxwYXRoIGQ9Ik0yODAgMTMwSDM2MCIgc3Ryb2tlPSIjYzg0NTJmIiBzdHJva2Utd2lkdGg9IjYiIG1hcmtlci1lbmQ9InVybCgjYSkiLz4KICA8ZGVmcz48bWFya2VyIGlkPSJhIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjkiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjgiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMEwxMCA1TDAgMTBaIiBmaWxsPSIjYzg0NTJmIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxlbGxpcHNlIGN4PSI1MjAiIGN5PSIxMTAiIHJ4PSIxMjAiIHJ5PSI1NSIgZmlsbD0iI2Q5ZDZjZiIvPgogIDxlbGxpcHNlIGN4PSI2MDAiIGN5PSIxMzAiIHJ4PSI5MCIgcnk9IjQ4IiBmaWxsPSIjY2ZjOWJlIi8+CiAgPHRleHQgeD0iNTYwIiB5PSIxMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIGZvbnQtd2VpZ2h0PSJib2xkIj5hYm91dCAxMTQga2cgQ08yPC90ZXh0PgogIDx0ZXh0IHg9IjU2MCIgeT0iMjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5leGhhdXN0LCBwbHVzIHdhdGVyPC90ZXh0Pgo8L3N2Zz4K" alt="A fuel tank of 37 kg and a heavier cloud of exhaust" /></p>
+<p>Petrol seems to disappear in the engine. The tank gets lighter, and a
+cloud comes out of the exhaust. But the cloud is heavier than the petrol
+that you burned. Where does the extra mass come from?</p>
+<ul>
+<li><strong>Level:</strong> 1, from about 13 years old</li>
+<li><strong>Chemistry:</strong> balancing equations, conservation of
+mass, stoichiometry</li>
+<li><strong>Java:</strong> using the library</li>
+<li><strong>You get:</strong> a program with two empty methods.</li>
+</ul>
+<h2 id="the-chemistry-nothing-disappears">The chemistry: nothing
+disappears</h2>
+<p>Petrol does not vanish. It reacts with oxygen from the air. The
+carbon and hydrogen stay, and oxygen atoms join them. That is why the
+exhaust is heavier than the fuel.</p>
+<p>We model petrol as octane, C8H18. Burning it is:</p>
+<p><strong>C8H18 + O2 → CO2 + H2O</strong></p>
+<p>That equation is not balanced yet. Count the atoms on both sides, and
+you will see why.</p>
+<p>Mass is conserved. If 37 kg of octane burns, the carbon dioxide plus
+the water weigh 37 kg <em>plus</em> the oxygen that came from the
+air.</p>
+<h2 id="before-you-start">Before you start</h2>
+<ol type="1">
+<li>Open
+<code>exercises/src/main/java/vanthoff/exercises/level1/PetrolAndExhaust.java</code>.</li>
+<li>Run it. Both answers are still <code>null</code>.</li>
+</ol>
+<h2 id="step-1-balance-the-reaction">Step 1: balance the reaction</h2>
+<p>Finish <code>balancedBurning</code>. The library can balance the
+equation for you:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> Reaction<span class="op">.</span><span class="fu">unbalanced</span><span class="op">(</span><span class="st">&quot;C8H18 + O2&quot;</span><span class="op">,</span> <span class="st">&quot;CO2 + H2O&quot;</span><span class="op">).</span><span class="fu">balance</span><span class="op">();</span></span></code></pre></div>
+<p>You should get <strong>2 C8H18 + 25 O2 → 16 CO2 + 18
+H2O</strong>.</p>
+<p>Why 25 oxygen molecules? Because 16 CO2 and 18 H2O together need 50
+oxygen atoms, and each O2 has two.</p>
+<h2 id="step-2-from-37-kg-to-carbon-dioxide">Step 2: from 37 kg to
+carbon dioxide</h2>
+<p>Finish <code>carbonDioxideFrom</code>. Use
+<code>Stoichiometry.massOfProduct</code>. First the petrol becomes
+moles, then the equation says how many moles of CO2 you get, then those
+moles become a mass.</p>
+<details>
+<summary>Hint</summary>
+
+<div class="sourceCode" id="cb2"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> Stoichiometry<span class="op">.</span><span class="fu">massOfProduct</span><span class="op">(</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>        <span class="fu">balancedBurning</span><span class="op">(),</span> Formula<span class="op">.</span><span class="fu">of</span><span class="op">(</span><span class="st">&quot;C8H18&quot;</span><span class="op">),</span> petrol<span class="op">,</span> Formula<span class="op">.</span><span class="fu">of</span><span class="op">(</span><span class="st">&quot;CO2&quot;</span><span class="op">));</span></span></code></pre></div>
+</details>
+
+<p>The answer is about 114 kg. The extra 77 kg is oxygen from the air.
+The water in the exhaust weighs extra as well.</p>
+<h2 id="extra-challenges">Extra challenges</h2>
+<ul>
+<li>How many kilograms of oxygen does the engine take from the air to
+burn 37 kg of octane?</li>
+<li>How many kilograms of water come out of the exhaust?</li>
+</ul>
+<p>Finished, or really stuck? There is a solution as well. Ask your
+parent or teacher: <a href="https://github.com/markhm/vant-hoff-chemistry#for-parents-and-teachers">this
+is where they find it</a>.</p>
+<p>Next exercise: <a href="../4_baking_soda_balloon/baking_soda_balloon.html">Inflate a
+balloon with baking soda</a></p>
+<nav><a class="home" href="../../../../index.html">← Van &#39;t Hoff Chemistry</a></nav>
+</body>
+</html>

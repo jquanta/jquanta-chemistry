@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Helvetica, Arial, sans-serif" font-size="16" role="img" aria-label="A small periodic table with mercury and bromine marked">
+  <rect width="800" height="260" rx="12" fill="#f4f7fb"/>
+  <g stroke="#1d3557" stroke-width="2">
+    <rect x="40" y="40" width="48" height="48" rx="6" fill="#fff"/><text x="64" y="70" text-anchor="middle" fill="#222" stroke="none">H</text>
+    <rect x="712" y="40" width="48" height="48" rx="6" fill="#fff"/><text x="736" y="70" text-anchor="middle" fill="#222" stroke="none">He</text>
+    <rect x="40" y="96" width="48" height="48" rx="6" fill="#fff"/><text x="64" y="126" text-anchor="middle" fill="#222" stroke="none">Li</text>
+    <rect x="376" y="96" width="48" height="48" rx="6" fill="#fff"/><text x="400" y="126" text-anchor="middle" fill="#222" stroke="none">C</text>
+    <rect x="488" y="96" width="48" height="48" rx="6" fill="#fff"/><text x="512" y="126" text-anchor="middle" fill="#222" stroke="none">O</text>
+    <rect x="376" y="152" width="48" height="48" rx="6" fill="#fff"/><text x="400" y="182" text-anchor="middle" fill="#222" stroke="none">Fe</text>
+    <rect x="544" y="152" width="48" height="48" rx="6" fill="#c8452f"/><text x="568" y="182" text-anchor="middle" fill="#fff" stroke="none">Br</text>
+    <rect x="488" y="208" width="48" height="40" rx="6" fill="#c8452f"/><text x="512" y="234" text-anchor="middle" fill="#fff" stroke="none">Hg</text>
+  </g>
+  <text x="40" y="248" fill="#57606a">mercury and bromine are liquid at room temperature</text>
+</svg>

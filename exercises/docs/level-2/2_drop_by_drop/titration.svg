@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Helvetica, Arial, sans-serif" font-size="16" role="img" aria-label="A titration curve with a sharp jump around 25 mL">
+  <rect width="800" height="260" rx="12" fill="#f4f7fb"/>
+  <path d="M80 210H740M80 210V40" stroke="#222" stroke-width="2"/>
+  <path d="M80 190 C 200 188, 320 180, 400 160 S 430 50, 500 48 S 700 46, 740 46" fill="none" stroke="#c8452f" stroke-width="4"/>
+  <path d="M430 210V40" stroke="#1d3557" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="430" y="232" text-anchor="middle" fill="#222">25 mL</text>
+  <text x="50" y="50" fill="#222">pH</text>
+  <text x="700" y="232" fill="#222">base</text>
+  <text x="500" y="90" fill="#c8452f" font-weight="bold">the cliff</text>
+</svg>

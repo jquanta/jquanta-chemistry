@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="A cold pack with a thermometer going down">
+  <rect width="800" height="260" rx="12" fill="#f4f7fb"/>
+  <rect x="80" y="70" width="260" height="130" rx="20" fill="#d6e6f5" stroke="#1d3557" stroke-width="4"/>
+  <text x="210" y="145" text-anchor="middle" fill="#1d3557" font-weight="bold">250 mL pack</text>
+  <rect x="430" y="40" width="28" height="160" rx="14" fill="#fff" stroke="#1d3557" stroke-width="3"/>
+  <rect x="436" y="120" width="16" height="70" fill="#c8452f"/>
+  <circle cx="444" cy="200" r="18" fill="#c8452f"/>
+  <text x="500" y="120" fill="#222">15 °C colder</text>
+  <text x="500" y="165" fill="#c8452f" font-weight="bold">how many grams of salt?</text>
+</svg>
