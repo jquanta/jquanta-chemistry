@@ -1,10 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="A bottle with vinegar and baking soda, and a balloon on top">
-  <rect width="800" height="260" rx="12" fill="#f4f7fb"/>
-  <ellipse cx="250" cy="70" rx="55" ry="48" fill="#c8452f"/>
-  <path d="M250 118V145" stroke="#c8452f" stroke-width="6"/>
-  <rect x="210" y="145" width="80" height="80" rx="10" fill="#fff" stroke="#1d3557" stroke-width="4"/>
-  <rect x="222" y="175" width="56" height="40" fill="#d6e6f5"/>
-  <text x="360" y="90" fill="#222">1 litre balloon</text>
-  <text x="360" y="140" fill="#222">baking soda + vinegar</text>
-  <text x="360" y="190" fill="#c8452f" font-weight="bold">carbon dioxide fills the balloon</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Baking soda and vinegar, and a bottle in which they foam and inflate a balloon of 1 liter">
+  <rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+  <clipPath id="card"><rect width="800" height="420" rx="12"/></clipPath>
+  <g clip-path="url(#card)">
+  <rect x="0" y="360" width="800" height="60" rx="0" fill="#e4e7ec"/>
+  <rect x="90" y="220" width="110" height="140" rx="8" fill="#fff" stroke="#1d3557" stroke-width="4"/>
+  <rect x="90" y="220" width="110" height="44" rx="8" fill="#6fa8dc" stroke="#1d3557" stroke-width="4"/>
+  <text x="145" y="306" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">baking</text>
+  <text x="145" y="328" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">soda</text>
+  <text x="238" y="310" text-anchor="middle" font-size="40" fill="#c8452f" font-weight="bold">+</text>
+  <path d="M290 360V262Q290 244 306 236V204H346V236Q362 244 362 262V360Z" fill="#f4e3a1" stroke="#1d3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="302" y="190" width="48" height="18" rx="5" fill="#c8452f"/>
+  <text x="326" y="316" text-anchor="middle" font-size="17" fill="#222" font-weight="bold">vinegar</text>
+  <path d="M396 304H446" fill="none" stroke="#c8452f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M440 292L460 304L440 316Z" fill="#c8452f"/>
+  <path d="M520 360V270Q520 246 548 236V208H592V236Q620 246 620 270V360Z" fill="#fff" stroke="#1d3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M524 356V312Q540 300 556 310Q572 298 588 310Q604 300 616 312V356Z" fill="#f4e3a1"/>
+  <circle cx="540" cy="306" r="9" fill="#fff" stroke="#9aa3ad" stroke-width="2"/><circle cx="560" cy="298" r="11" fill="#fff" stroke="#9aa3ad" stroke-width="2"/><circle cx="582" cy="302" r="9" fill="#fff" stroke="#9aa3ad" stroke-width="2"/><circle cx="602" cy="306" r="8" fill="#fff" stroke="#9aa3ad" stroke-width="2"/><circle cx="570" cy="276" r="7" fill="#fff" stroke="#9aa3ad" stroke-width="2"/><circle cx="562" cy="252" r="5" fill="#fff" stroke="#9aa3ad" stroke-width="2"/><circle cx="576" cy="232" r="5" fill="#fff" stroke="#9aa3ad" stroke-width="2"/>
+  <path d="M552 210Q548 196 558 188Q492 160 500 118Q510 70 570 70Q630 70 640 118Q648 160 582 188Q592 196 588 210Z" fill="#c8452f"/>
+  <path d="M524 112Q530 92 550 86" fill="none" stroke="#e8a090" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="570" y="140" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">1 liter</text>
+  </g>
+  <text x="400" y="46" text-anchor="middle" font-size="24" fill="#222" font-weight="bold">How much do you need for one balloon?</text>
 </svg>

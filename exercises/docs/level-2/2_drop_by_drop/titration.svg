@@ -1,10 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Helvetica, Arial, sans-serif" font-size="16" role="img" aria-label="A titration curve with a sharp jump around 25 mL">
-  <rect width="800" height="260" rx="12" fill="#f4f7fb"/>
-  <path d="M80 210H740M80 210V40" stroke="#222" stroke-width="2"/>
-  <path d="M80 190 C 200 188, 320 180, 400 160 S 430 50, 500 48 S 700 46, 740 46" fill="none" stroke="#c8452f" stroke-width="4"/>
-  <path d="M430 210V40" stroke="#1d3557" stroke-width="2" stroke-dasharray="6 6"/>
-  <text x="430" y="232" text-anchor="middle" fill="#222">25 mL</text>
-  <text x="50" y="50" fill="#222">pH</text>
-  <text x="700" y="232" fill="#222">base</text>
-  <text x="500" y="90" fill="#c8452f" font-weight="bold">the cliff</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Base drips into acid. The pH stays low for a long time, and jumps at 25 milliliters">
+  <rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+  <clipPath id="card"><rect width="800" height="420" rx="12"/></clipPath>
+  <g clip-path="url(#card)">
+  <rect x="60" y="372" width="230" height="10" rx="4" fill="#57606a"/>
+  <rect x="76" y="74" width="8" height="300" rx="3" fill="#57606a"/>
+  <rect x="80" y="120" width="86" height="8" rx="3" fill="#57606a"/>
+  <rect x="158" y="76" width="24" height="170" rx="4" fill="#fff" stroke="#1d3557" stroke-width="3"/>
+  <rect x="160" y="124" width="20" height="120" rx="0" fill="#8fc1ea"/>
+  <path d="M170 246V266" fill="none" stroke="#1d3557" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="152" y="248" width="36" height="8" rx="3" fill="#1d3557"/>
+  <path d="M170 276Q162 288 170 292Q178 288 170 276Z" fill="#3a86c8"/>
+  <path d="M156 296V312L112 366H228L184 312V296" fill="#fff" stroke="#1d3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M132 344L116 364H224L208 344Z" fill="#f3b8c6"/>
+  <text x="200" y="150" text-anchor="start" font-size="18" fill="#222">base</text>
+  <text x="236" y="352" text-anchor="start" font-size="18" fill="#222">acid</text>
+  <path d="M380.0 80V350H752" fill="none" stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M560.0 84V350" fill="none" stroke="#1d3557" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+  <path d="M380.0 331.0L383.6 330.7L387.2 330.3L390.8 330.0L394.4 329.7L398.0 329.3L401.6 329.0L405.2 328.7L408.8 328.3L412.4 328.0L416.0 327.7L419.6 327.3L423.2 327.0L426.8 326.6L430.4 326.3L434.0 325.9L437.6 325.5L441.2 325.2L444.8 324.8L448.4 324.4L452.0 324.0L455.6 323.6L459.2 323.2L462.8 322.8L466.4 322.4L470.0 321.9L473.6 321.5L477.2 321.0L480.8 320.6L484.4 320.1L488.0 319.6L491.6 319.0L495.2 318.5L498.8 317.9L502.4 317.3L506.0 316.7L509.6 316.0L513.2 315.3L516.8 314.6L520.4 313.7L524.0 312.9L527.6 311.9L531.2 310.8L534.8 309.7L538.4 308.3L542.0 306.7L545.6 304.8L549.2 302.3L552.8 298.9L556.4 293.1L558.6 285.5L559.6 274.0L559.9 260.7L560.0 241.7L560.0 217.0L560.0 192.3L560.1 173.3L560.4 160.0L561.4 148.6L563.6 141.1L567.2 135.4L570.8 132.2L574.4 129.9L578.0 128.1L581.6 126.7L585.2 125.5L588.8 124.5L592.4 123.6L596.0 122.8L599.6 122.1L603.2 121.4L606.8 120.8L610.4 120.3L614.0 119.8L617.6 119.3L621.2 118.9L624.8 118.5L628.4 118.1L632.0 117.8L635.6 117.5L639.2 117.1L642.8 116.8L646.4 116.6L650.0 116.3L653.6 116.0L657.2 115.8L660.8 115.5L664.4 115.3L668.0 115.1L671.6 114.9L675.2 114.7L678.8 114.5L682.4 114.3L686.0 114.1L689.6 114.0L693.2 113.8L696.8 113.6L700.4 113.5L704.0 113.3L707.6 113.2L711.2 113.1L714.8 112.9L718.4 112.8L722.0 112.7L725.6 112.5L729.2 112.4L732.8 112.3L736.4 112.2L740.0 112.1" fill="none" stroke="#c8452f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M374.0 331H380.0" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="368.0" y="337" text-anchor="end" font-size="17" fill="#222">1</text><path d="M374.0 217H380.0" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="368.0" y="223" text-anchor="end" font-size="17" fill="#222">7</text><path d="M374.0 103H380.0" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="368.0" y="109" text-anchor="end" font-size="17" fill="#222">13</text>
+  <text x="404.0" y="98" text-anchor="middle" font-size="20" fill="#222" font-weight="bold">pH</text>
+  <text x="380.0" y="374" text-anchor="middle" font-size="17" fill="#222">0</text>
+  <text x="560.0" y="374" text-anchor="middle" font-size="17" fill="#222">25</text>
+  <text x="740.0" y="374" text-anchor="middle" font-size="17" fill="#222">50</text>
+  <text x="560.0" y="400" text-anchor="middle" font-size="18" fill="#222">mL of base</text>
+  </g>
+  <text x="400" y="46" text-anchor="middle" font-size="24" fill="#222" font-weight="bold">Nothing happens for a long time. And then…</text>
 </svg>

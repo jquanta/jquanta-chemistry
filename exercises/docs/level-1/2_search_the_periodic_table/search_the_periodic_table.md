@@ -2,7 +2,7 @@
 
 **Which elements are liquid at room temperature, which metal is densest, and which metals float on water?**
 
-![A small periodic table with mercury and bromine marked](table.svg)
+![The periodic table with mercury and bromine marked](table.svg)
 
 The periodic table has 118 elements. You could look them up one by one. Or you could let a program search all of them, and keep only the ones that match.
 

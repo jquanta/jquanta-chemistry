@@ -1,11 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="A habitat on Mars with a water splitter">
-  <rect width="800" height="260" rx="12" fill="#f4f7fb"/>
-  <ellipse cx="400" cy="230" rx="340" ry="28" fill="#c47a5a"/>
-  <rect x="180" y="90" width="220" height="110" rx="16" fill="#fff" stroke="#1d3557" stroke-width="4"/>
-  <circle cx="250" cy="145" r="18" fill="#1d3557"/>
-  <circle cx="330" cy="145" r="18" fill="#1d3557"/>
-  <rect x="470" y="80" width="160" height="120" rx="12" fill="#d6e6f5" stroke="#1d3557" stroke-width="4"/>
-  <text x="550" y="135" text-anchor="middle" fill="#222">H2O</text>
-  <text x="550" y="165" text-anchor="middle" fill="#c8452f" font-weight="bold">O2 + H2</text>
-  <text x="290" y="70" text-anchor="middle" fill="#222">four astronauts</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="A dome on Mars with four astronauts. A tank splits water into oxygen for them, and hydrogen">
+  <rect width="800" height="420" rx="12" fill="#e3a57f"/>
+  <clipPath id="card"><rect width="800" height="420" rx="12"/></clipPath>
+  <g clip-path="url(#card)">
+  <circle cx="690" cy="104" r="22" fill="#fff6dd"/>
+  <path d="M0 300Q110 250 230 296T470 290T800 280V420H0Z" fill="#b5533a"/>
+  <path d="M0 356Q200 326 420 354T800 340V420H0Z" fill="#9c4330"/>
+  <path d="M70 348A165 165 0 0 1 400 348Z" fill="#f4f7fb" stroke="#1d3557" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M235 183V214M112 238L136 254M358 238L334 254" fill="none" stroke="#9aa3ad" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="115" y="284" width="30" height="44" rx="11" fill="#fff" stroke="#1d3557" stroke-width="3"/><circle cx="130" cy="270" r="18" fill="#fff" stroke="#1d3557" stroke-width="3"/><rect x="119" y="261" width="22" height="16" rx="7" fill="#e9a23b"/><rect x="185" y="284" width="30" height="44" rx="11" fill="#fff" stroke="#1d3557" stroke-width="3"/><circle cx="200" cy="270" r="18" fill="#fff" stroke="#1d3557" stroke-width="3"/><rect x="189" y="261" width="22" height="16" rx="7" fill="#e9a23b"/><rect x="255" y="284" width="30" height="44" rx="11" fill="#fff" stroke="#1d3557" stroke-width="3"/><circle cx="270" cy="270" r="18" fill="#fff" stroke="#1d3557" stroke-width="3"/><rect x="259" y="261" width="22" height="16" rx="7" fill="#e9a23b"/><rect x="325" y="284" width="30" height="44" rx="11" fill="#fff" stroke="#1d3557" stroke-width="3"/><circle cx="340" cy="270" r="18" fill="#fff" stroke="#1d3557" stroke-width="3"/><rect x="329" y="261" width="22" height="16" rx="7" fill="#e9a23b"/>
+  <rect x="500" y="206" width="130" height="142" rx="12" fill="#cfe5f7" stroke="#1d3557" stroke-width="5"/>
+  <text x="565" y="290" text-anchor="middle" font-size="34" fill="#1d3557" font-weight="bold">H<tspan dy="5" font-size="70%">2</tspan><tspan dy="-5">O</tspan></text>
+  <path d="M500 250H372" fill="none" stroke="#1d3557" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M444 228L416 250L444 272Z" fill="#f4f7fb" stroke="#1d3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="470" y="234" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">O<tspan dy="5" font-size="70%">2</tspan></text>
+  <path d="M630 250H700V214" fill="none" stroke="#1d3557" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="672" y="150" width="56" height="66" rx="14" fill="#f4f7fb" stroke="#1d3557" stroke-width="4"/>
+  <text x="700" y="192" text-anchor="middle" font-size="24" fill="#1d3557" font-weight="bold">H<tspan dy="5" font-size="70%">2</tspan></text>
+  </g>
+  <text x="400" y="46" text-anchor="middle" font-size="24" fill="#222" font-weight="bold">How much water keeps four astronauts breathing?</text>
 </svg>

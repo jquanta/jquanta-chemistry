@@ -2,14 +2,24 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
+  <meta name="generator" content="pandoc 3.14" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>Inflate a balloon with baking soda</title>
   <style>
-code{white-space: pre-wrap;}
+
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 
 ul.task-list[class]{list-style: none;}
@@ -19,10 +29,10 @@ width: 0.8em;
 margin: 0 0.8em 0.2em -1.6em;
 vertical-align: middle;
 }
-.display.math{display: block; text-align: center; margin: 0.5rem auto;}
 
+html { -webkit-text-size-adjust: 100%; }
 pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
 code.sourceCode > span { color: inherit; text-decoration: inherit; }
@@ -84,7 +94,27 @@ code span.st { color: #4070a0; }
 code span.va { color: #19177c; } 
 code span.vs { color: #4070a0; } 
 code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
-</style>
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
   <style type="text/css">
 :root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
 :root[data-theme="light"] { color-scheme: light; }
@@ -130,11 +160,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 <h1 id="inflate-a-balloon-with-baking-soda">Inflate a balloon with
 baking soda</h1>
 <p><strong>How many grams of baking soda and how much vinegar do you
-need to fill a 1-litre balloon?</strong></p>
-<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgMjYwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBIGJvdHRsZSB3aXRoIHZpbmVnYXIgYW5kIGJha2luZyBzb2RhLCBhbmQgYSBiYWxsb29uIG9uIHRvcCI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSIyNjAiIHJ4PSIxMiIgZmlsbD0iI2Y0ZjdmYiIvPgogIDxlbGxpcHNlIGN4PSIyNTAiIGN5PSI3MCIgcng9IjU1IiByeT0iNDgiIGZpbGw9IiNjODQ1MmYiLz4KICA8cGF0aCBkPSJNMjUwIDExOFYxNDUiIHN0cm9rZT0iI2M4NDUyZiIgc3Ryb2tlLXdpZHRoPSI2Ii8+CiAgPHJlY3QgeD0iMjEwIiB5PSIxNDUiIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iNCIvPgogIDxyZWN0IHg9IjIyMiIgeT0iMTc1IiB3aWR0aD0iNTYiIGhlaWdodD0iNDAiIGZpbGw9IiNkNmU2ZjUiLz4KICA8dGV4dCB4PSIzNjAiIHk9IjkwIiBmaWxsPSIjMjIyIj4xIGxpdHJlIGJhbGxvb248L3RleHQ+CiAgPHRleHQgeD0iMzYwIiB5PSIxNDAiIGZpbGw9IiMyMjIiPmJha2luZyBzb2RhICsgdmluZWdhcjwvdGV4dD4KICA8dGV4dCB4PSIzNjAiIHk9IjE5MCIgZmlsbD0iI2M4NDUyZiIgZm9udC13ZWlnaHQ9ImJvbGQiPmNhcmJvbiBkaW94aWRlIGZpbGxzIHRoZSBiYWxsb29uPC90ZXh0Pgo8L3N2Zz4K" alt="A bottle with vinegar and baking soda, and a balloon on top" /></p>
+need to fill a 1-liter balloon?</strong></p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJCYWtpbmcgc29kYSBhbmQgdmluZWdhciwgYW5kIGEgYm90dGxlIGluIHdoaWNoIHRoZXkgZm9hbSBhbmQgaW5mbGF0ZSBhIGJhbGxvb24gb2YgMSBsaXRlciI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0MjAiIHJ4PSIxMiIgZmlsbD0iI2Y0ZjdmYiIvPgogIDxjbGlwUGF0aCBpZD0iY2FyZCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0MjAiIHJ4PSIxMiIvPjwvY2xpcFBhdGg+CiAgPGcgY2xpcC1wYXRoPSJ1cmwoI2NhcmQpIj4KICA8cmVjdCB4PSIwIiB5PSIzNjAiIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAiIHJ4PSIwIiBmaWxsPSIjZTRlN2VjIi8+CiAgPHJlY3QgeD0iOTAiIHk9IjIyMCIgd2lkdGg9IjExMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iNCIvPgogIDxyZWN0IHg9IjkwIiB5PSIyMjAiIHdpZHRoPSIxMTAiIGhlaWdodD0iNDQiIHJ4PSI4IiBmaWxsPSIjNmZhOGRjIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iNCIvPgogIDx0ZXh0IHg9IjE0NSIgeT0iMzA2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+YmFraW5nPC90ZXh0PgogIDx0ZXh0IHg9IjE0NSIgeT0iMzI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+c29kYTwvdGV4dD4KICA8dGV4dCB4PSIyMzgiIHk9IjMxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI0MCIgZmlsbD0iI2M4NDUyZiIgZm9udC13ZWlnaHQ9ImJvbGQiPis8L3RleHQ+CiAgPHBhdGggZD0iTTI5MCAzNjBWMjYyUTI5MCAyNDQgMzA2IDIzNlYyMDRIMzQ2VjIzNlEzNjIgMjQ0IDM2MiAyNjJWMzYwWiIgZmlsbD0iI2Y0ZTNhMSIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxyZWN0IHg9IjMwMiIgeT0iMTkwIiB3aWR0aD0iNDgiIGhlaWdodD0iMTgiIHJ4PSI1IiBmaWxsPSIjYzg0NTJmIi8+CiAgPHRleHQgeD0iMzI2IiB5PSIzMTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMyMjIiIGZvbnQtd2VpZ2h0PSJib2xkIj52aW5lZ2FyPC90ZXh0PgogIDxwYXRoIGQ9Ik0zOTYgMzA0SDQ0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzg0NTJmIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik00NDAgMjkyTDQ2MCAzMDRMNDQwIDMxNloiIGZpbGw9IiNjODQ1MmYiLz4KICA8cGF0aCBkPSJNNTIwIDM2MFYyNzBRNTIwIDI0NiA1NDggMjM2VjIwOEg1OTJWMjM2UTYyMCAyNDYgNjIwIDI3MFYzNjBaIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTUyNCAzNTZWMzEyUTU0MCAzMDAgNTU2IDMxMFE1NzIgMjk4IDU4OCAzMTBRNjA0IDMwMCA2MTYgMzEyVjM1NloiIGZpbGw9IiNmNGUzYTEiLz4KICA8Y2lyY2xlIGN4PSI1NDAiIGN5PSIzMDYiIHI9IjkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzlhYTNhZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iNTYwIiBjeT0iMjk4IiByPSIxMSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOWFhM2FkIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSI1ODIiIGN5PSIzMDIiIHI9IjkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzlhYTNhZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iNjAyIiBjeT0iMzA2IiByPSI4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM5YWEzYWQiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjU3MCIgY3k9IjI3NiIgcj0iNyIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOWFhM2FkIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSI1NjIiIGN5PSIyNTIiIHI9IjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzlhYTNhZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iNTc2IiBjeT0iMjMyIiByPSI1IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM5YWEzYWQiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwYXRoIGQ9Ik01NTIgMjEwUTU0OCAxOTYgNTU4IDE4OFE0OTIgMTYwIDUwMCAxMThRNTEwIDcwIDU3MCA3MFE2MzAgNzAgNjQwIDExOFE2NDggMTYwIDU4MiAxODhRNTkyIDE5NiA1ODggMjEwWiIgZmlsbD0iI2M4NDUyZiIvPgogIDxwYXRoIGQ9Ik01MjQgMTEyUTUzMCA5MiA1NTAgODYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U4YTA5MCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8dGV4dCB4PSI1NzAiIHk9IjE0MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyNiIgZmlsbD0iI2ZmZiIgZm9udC13ZWlnaHQ9ImJvbGQiPjEgbGl0ZXI8L3RleHQ+CiAgPC9nPgogIDx0ZXh0IHg9IjQwMCIgeT0iNDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiMyMjIiIGZvbnQtd2VpZ2h0PSJib2xkIj5Ib3cgbXVjaCBkbyB5b3UgbmVlZCBmb3Igb25lIGJhbGxvb24/PC90ZXh0Pgo8L3N2Zz4K" alt="A bottle with vinegar and baking soda, and a balloon on top" /></p>
 <p>If you pour vinegar on baking soda, it foams. The foam is carbon
 dioxide. Put a balloon on the bottle, and the gas inflates it. But how
-much of each do you need for a balloon of 1 litre?</p>
+much of each do you need for a balloon of 1 liter?</p>
 <ul>
 <li><strong>Level:</strong> 1, from about 13 years old</li>
 <li><strong>Chemistry:</strong> limiting reagent, ideal gas law</li>
@@ -160,9 +190,9 @@ temperature. The ideal gas law says:</p>
 <code>exercises/src/main/java/vanthoff/exercises/level1/BakingSodaBalloon.java</code>.</li>
 <li>Run it. Both answers are still <code>null</code>.</li>
 </ol>
-<h2 id="step-1-how-much-gas-is-1-litre">Step 1: how much gas is 1
-litre?</h2>
-<p>A balloon of 1 litre at 1 atmosphere and 20 °C holds a certain number
+<h2 id="step-1-how-much-gas-is-1-liter">Step 1: how much gas is 1
+liter?</h2>
+<p>A balloon of 1 liter at 1 atmosphere and 20 °C holds a certain number
 of moles. Use <code>GasLaws.amount</code>.</p>
 <details>
 <summary>Hint</summary>
@@ -173,8 +203,8 @@ of moles. Use <code>GasLaws.amount</code>.</p>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>        <span class="kw">new</span> <span class="fu">Temperature</span><span class="op">(</span><span class="dv">20</span><span class="op">,</span> Temperature<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">degC</span><span class="op">));</span></span></code></pre></div>
 </details>
 
-<p>One mole of gas at 0 °C and 1 atmosphere fills 22.4 litres. At 20 °C
-it fills a bit more, so 1 litre is a bit less than 1/22 of a mole.</p>
+<p>One mole of gas at 0 °C and 1 atmosphere fills 22.4 liters. At 20 °C
+it fills a bit more, so 1 liter is a bit less than 1/22 of a mole.</p>
 <h2 id="step-2-baking-soda-and-vinegar">Step 2: baking soda and
 vinegar</h2>
 <p>The moles of gas are also the moles of baking soda. The mass of
@@ -190,7 +220,7 @@ the moles that you need.</p>
 
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
-<li>How much baking soda do you need for a balloon of 2 litres?</li>
+<li>How much baking soda do you need for a balloon of 2 liters?</li>
 <li>If you use only 20 mL of vinegar, how large can the balloon
 become?</li>
 </ul>

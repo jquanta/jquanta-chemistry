@@ -17,7 +17,7 @@ Hard water leaves a white crust in the kettle. Vinegar dissolves it, and the ket
 
 Limescale is calcium carbonate. Vinegar is acetic acid in water:
 
-**CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2**
+**CaCO3 + CH3COOH → Ca(CH3COO)2 + H2O + CO2**
 
 The equation is not balanced yet. Count the atoms, or let `Reaction.balance` do it.
 
@@ -45,7 +45,7 @@ The equation says that one mole of chalk makes one mole of carbon dioxide. `GasL
 <details>
 <summary>The answer</summary>
 
-More than a litre of gas. That is why a kettle foams when you descale it.
+More than a liter of gas. That is why a kettle foams when you descale it.
 
 </details>
 

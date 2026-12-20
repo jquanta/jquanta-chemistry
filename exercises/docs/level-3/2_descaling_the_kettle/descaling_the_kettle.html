@@ -2,14 +2,24 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
+  <meta name="generator" content="pandoc 3.14" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>Descaling the kettle</title>
   <style>
-code{white-space: pre-wrap;}
+
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 
 ul.task-list[class]{list-style: none;}
@@ -19,8 +29,27 @@ width: 0.8em;
 margin: 0 0.8em 0.2em -1.6em;
 vertical-align: middle;
 }
-.display.math{display: block; text-align: center; margin: 0.5rem auto;}
-</style>
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
   <style type="text/css">
 :root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
 :root[data-theme="light"] { color-scheme: light; }
@@ -66,7 +95,7 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 <h1 id="descaling-the-kettle">Descaling the kettle</h1>
 <p><strong>How much vinegar dissolves the limescale in a kettle, and how
 much carbon dioxide bubbles out?</strong></p>
-<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgMjYwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBIGtldHRsZSB3aXRoIGxpbWVzY2FsZSBhbmQgYSBib3R0bGUgb2YgdmluZWdhciI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSIyNjAiIHJ4PSIxMiIgZmlsbD0iI2Y0ZjdmYiIvPgogIDxwYXRoIGQ9Ik0xMjAgOTAgSDI4MCBWMjAwIEgxMjAgWiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjQiLz4KICA8cGF0aCBkPSJNMjgwIDEyMCBIMzMwIFYxNjAgSDI4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjQiLz4KICA8cmVjdCB4PSIxNTAiIHk9IjE3MCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxOCIgZmlsbD0iI2VjZWFlNCIvPgogIDx0ZXh0IHg9IjIwMCIgeT0iMjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj41IGcgbGltZXNjYWxlPC90ZXh0PgogIDxyZWN0IHg9IjQ4MCIgeT0iNzAiIHdpZHRoPSI5MCIgaGVpZ2h0PSIxNDAiIHJ4PSIxMCIgZmlsbD0iI2YwZDM1YSIgc3Ryb2tlPSIjYzRhMjI3IiBzdHJva2Utd2lkdGg9IjQiLz4KICA8cmVjdCB4PSI1MDUiIHk9IjQ4IiB3aWR0aD0iNDAiIGhlaWdodD0iMjgiIGZpbGw9IiNjNGEyMjciLz4KICA8dGV4dCB4PSI1MjUiIHk9IjIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+dmluZWdhcjwvdGV4dD4KICA8dGV4dCB4PSIzNjAiIHk9IjEzMCIgZmlsbD0iI2M4NDUyZiIgZm9udC13ZWlnaHQ9ImJvbGQiPkNPMiBidWJibGVzIG91dDwvdGV4dD4KPC9zdmc+Cg==" alt="A kettle with limescale and a bottle of vinegar" /></p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBIGtldHRsZSB3aXRoIDUgZ3JhbXMgb2YgbGltZXNjYWxlIGFuZCBidWJibGVzIG9mIGNhcmJvbiBkaW94aWRlLCBhbmQgYSBib3R0bGUgb2YgdmluZWdhciI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0MjAiIHJ4PSIxMiIgZmlsbD0iI2Y0ZjdmYiIvPgogIDxjbGlwUGF0aCBpZD0iY2FyZCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0MjAiIHJ4PSIxMiIvPjwvY2xpcFBhdGg+CiAgPGcgY2xpcC1wYXRoPSJ1cmwoI2NhcmQpIj4KICA8cmVjdCB4PSIwIiB5PSIzNTAiIHdpZHRoPSI4MDAiIGhlaWdodD0iNzAiIHJ4PSIwIiBmaWxsPSIjZTRlN2VjIi8+CiAgPHBhdGggZD0iTTE2MCAzNTBMMTgyIDE4MEgzNzJMMzk0IDM1MFoiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFkMzU1NyIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMzg2IDI5MFE0NTAgMjYyIDQ0OCAyMDBMNDcwIDE5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTc4IDIyMFE5NiAxOTYgMTA0IDI1OFExMDggMzA2IDE2NiAzMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFkMzU1NyIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHJlY3QgeD0iMTc2IiB5PSIxNjQiIHdpZHRoPSIyMDIiIGhlaWdodD0iMTgiIHJ4PSI4IiBmaWxsPSIjMWQzNTU3Ii8+CiAgPHJlY3QgeD0iMjU2IiB5PSIxNDIiIHdpZHRoPSI0MiIgaGVpZ2h0PSIyNCIgcng9IjEwIiBmaWxsPSIjMWQzNTU3Ii8+CiAgPHBhdGggZD0iTTE4MCAyMjJIMzc0TDM5MSAzNDZIMTYzWiIgZmlsbD0iI2RjZWJmNyIvPgogIDxwYXRoIGQ9Ik0xNjMgMzQ2TDE2NiAzMjZRMTkwIDMxNiAyMTQgMzI4UTI0MCAzMTQgMjcwIDMyOFEzMDAgMzE2IDMyNiAzMjhRMzU2IDMxNiAzODggMzI2TDM5MSAzNDZaIiBmaWxsPSIjZDhkMmM0Ii8+CiAgPHRleHQgeD0iMjc3IiB5PSIzNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiMyMjIiIGZvbnQtd2VpZ2h0PSJib2xkIj41IGcgb2YgbGltZXNjYWxlPC90ZXh0PgogIDxjaXJjbGUgY3g9IjIwNiIgY3k9IjMwNCIgcj0iOCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOGZiNmQ2IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxjaXJjbGUgY3g9IjIzNiIgY3k9IjI4NiIgcj0iMTEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzhmYjZkNiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSIyNzAiIGN5PSIzMDAiIHI9IjciIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzhmYjZkNiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSIzMDAiIGN5PSIyNzIiIHI9IjEyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM4ZmI2ZDYiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGNpcmNsZSBjeD0iMzM4IiBjeT0iMjk2IiByPSI5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM4ZmI2ZDYiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGNpcmNsZSBjeD0iMzIyIiBjeT0iMjQ0IiByPSI4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM4ZmI2ZDYiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGNpcmNsZSBjeD0iMjE0IiBjeT0iMjU2IiByPSI2IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM4ZmI2ZDYiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGNpcmNsZSBjeD0iMzUyIiBjeT0iMjYyIiByPSI2IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM4ZmI2ZDYiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPHRleHQgeD0iMjc4IiB5PSIyNTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiNjODQ1MmYiIGZvbnQtd2VpZ2h0PSJib2xkIj5DTzx0c3BhbiBkeT0iNSIgZm9udC1zaXplPSI3MCUiPjI8L3RzcGFuPjwvdGV4dD4KICA8cGF0aCBkPSJNNTkwIDM1MFYyMTZRNTkwIDE5MiA2MTYgMTgwVjEzNEg2NjZWMTgwUTY5MiAxOTIgNjkyIDIxNlYzNTBaIiBmaWxsPSIjZjRlM2ExIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHJlY3QgeD0iNjEwIiB5PSIxMTIiIHdpZHRoPSI2MiIgaGVpZ2h0PSIyNiIgcng9IjYiIGZpbGw9IiNjODQ1MmYiLz4KICA8cmVjdCB4PSI1OTQiIHk9IjIzNiIgd2lkdGg9Ijk0IiBoZWlnaHQ9IjYyIiByeD0iMCIgZmlsbD0iI2ZmZiIvPgogIDx0ZXh0IHg9IjY0MSIgeT0iMjc0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+dmluZWdhcjwvdGV4dD4KICA8dGV4dCB4PSI1MzAiIHk9IjI4MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI2NCIgZmlsbD0iI2M4NDUyZiIgZm9udC13ZWlnaHQ9ImJvbGQiPj88L3RleHQ+CiAgPC9nPgogIDx0ZXh0IHg9IjQwMCIgeT0iNDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiMyMjIiIGZvbnQtd2VpZ2h0PSJib2xkIj5Ib3cgbXVjaCB2aW5lZ2FyIGNsZWFucyB0aGUga2V0dGxlPzwvdGV4dD4KPC9zdmc+Cg==" alt="A kettle with limescale and a bottle of vinegar" /></p>
 <p>Hard water leaves a white crust in the kettle. Vinegar dissolves it,
 and the kettle foams. How much vinegar do you need, and how much gas is
 that foam?</p>
@@ -82,7 +111,7 @@ yourself.</li>
 Rinse the kettle well.</p>
 <h2 id="the-chemistry">The chemistry</h2>
 <p>Limescale is calcium carbonate. Vinegar is acetic acid in water:</p>
-<p><strong>CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2</strong></p>
+<p><strong>CaCO3 + CH3COOH → Ca(CH3COO)2 + H2O + CO2</strong></p>
 <p>The equation is not balanced yet. Count the atoms, or let
 <code>Reaction.balance</code> do it.</p>
 <p>The kettle has 5.0 g of scale. Vinegar is 0.83 mol/L acetic acid. The
@@ -108,7 +137,7 @@ dioxide. <code>GasLaws.volume</code> turns those moles into a volume at
 <details>
 <summary>The answer</summary>
 
-<p>More than a litre of gas. That is why a kettle foams when you descale
+<p>More than a liter of gas. That is why a kettle foams when you descale
 it.</p>
 </details>
 

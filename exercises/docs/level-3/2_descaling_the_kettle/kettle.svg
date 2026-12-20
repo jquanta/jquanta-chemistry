@@ -1,11 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="A kettle with limescale and a bottle of vinegar">
-  <rect width="800" height="260" rx="12" fill="#f4f7fb"/>
-  <path d="M120 90 H280 V200 H120 Z" fill="#fff" stroke="#1d3557" stroke-width="4"/>
-  <path d="M280 120 H330 V160 H280" fill="none" stroke="#1d3557" stroke-width="4"/>
-  <rect x="150" y="170" width="100" height="18" fill="#eceae4"/>
-  <text x="200" y="230" text-anchor="middle" fill="#222">5 g limescale</text>
-  <rect x="480" y="70" width="90" height="140" rx="10" fill="#f0d35a" stroke="#c4a227" stroke-width="4"/>
-  <rect x="505" y="48" width="40" height="28" fill="#c4a227"/>
-  <text x="525" y="230" text-anchor="middle" fill="#222">vinegar</text>
-  <text x="360" y="130" fill="#c8452f" font-weight="bold">CO2 bubbles out</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="A kettle with 5 grams of limescale and bubbles of carbon dioxide, and a bottle of vinegar">
+  <rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+  <clipPath id="card"><rect width="800" height="420" rx="12"/></clipPath>
+  <g clip-path="url(#card)">
+  <rect x="0" y="350" width="800" height="70" rx="0" fill="#e4e7ec"/>
+  <path d="M160 350L182 180H372L394 350Z" fill="#fff" stroke="#1d3557" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M386 290Q450 262 448 200L470 190" fill="none" stroke="#1d3557" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M178 220Q96 196 104 258Q108 306 166 310" fill="none" stroke="#1d3557" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="176" y="164" width="202" height="18" rx="8" fill="#1d3557"/>
+  <rect x="256" y="142" width="42" height="24" rx="10" fill="#1d3557"/>
+  <path d="M180 222H374L391 346H163Z" fill="#dcebf7"/>
+  <path d="M163 346L166 326Q190 316 214 328Q240 314 270 328Q300 316 326 328Q356 316 388 326L391 346Z" fill="#d8d2c4"/>
+  <text x="277" y="344" text-anchor="middle" font-size="16" fill="#222" font-weight="bold">5 g of limescale</text>
+  <circle cx="206" cy="304" r="8" fill="#fff" stroke="#8fb6d6" stroke-width="2.5"/><circle cx="236" cy="286" r="11" fill="#fff" stroke="#8fb6d6" stroke-width="2.5"/><circle cx="270" cy="300" r="7" fill="#fff" stroke="#8fb6d6" stroke-width="2.5"/><circle cx="300" cy="272" r="12" fill="#fff" stroke="#8fb6d6" stroke-width="2.5"/><circle cx="338" cy="296" r="9" fill="#fff" stroke="#8fb6d6" stroke-width="2.5"/><circle cx="322" cy="244" r="8" fill="#fff" stroke="#8fb6d6" stroke-width="2.5"/><circle cx="214" cy="256" r="6" fill="#fff" stroke="#8fb6d6" stroke-width="2.5"/><circle cx="352" cy="262" r="6" fill="#fff" stroke="#8fb6d6" stroke-width="2.5"/>
+  <text x="278" y="256" text-anchor="middle" font-size="22" fill="#c8452f" font-weight="bold">CO<tspan dy="5" font-size="70%">2</tspan></text>
+  <path d="M590 350V216Q590 192 616 180V134H666V180Q692 192 692 216V350Z" fill="#f4e3a1" stroke="#1d3557" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="610" y="112" width="62" height="26" rx="6" fill="#c8452f"/>
+  <rect x="594" y="236" width="94" height="62" rx="0" fill="#fff"/>
+  <text x="641" y="274" text-anchor="middle" font-size="20" fill="#222" font-weight="bold">vinegar</text>
+  <text x="530" y="282" text-anchor="middle" font-size="64" fill="#c8452f" font-weight="bold">?</text>
+  </g>
+  <text x="400" y="46" text-anchor="middle" font-size="24" fill="#222" font-weight="bold">How much vinegar cleans the kettle?</text>
 </svg>

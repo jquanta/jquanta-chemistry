@@ -1,6 +1,6 @@
 # A tank of petrol vs. its exhaust
 
-**50 litres of petrol weighs about 37 kg. How can burning it produce more than 110 kg of carbon dioxide?**
+**50 liters of petrol weighs about 37 kg. How can burning it produce more than 110 kg of carbon dioxide?**
 
 ![A fuel tank of 37 kg and a heavier cloud of exhaust](petrol.svg)
 

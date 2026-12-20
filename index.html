@@ -22,9 +22,8 @@
     /* The colors of the picture. All other styling is shared with our other sites */
     .cell { fill: var(--box); stroke: var(--line); }
     .hot { fill: var(--accent); }
-    figure text { fill: currentColor; }
+    figure text { fill: currentColor; font-size: 13px; text-anchor: middle; }
     .hot + text { fill: var(--bg); }
-    figure .soft { fill: var(--soft); }
   </style>
   <script>
     try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
@@ -44,27 +43,15 @@
       <p class="go"><a class="main" href="exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.html">Start with exercise 1</a> <a href="https://github.com/markhm/vant-hoff-chemistry">See the code on GitHub</a></p>
     </div>
     <figure>
-      <svg viewBox="0 0 320 220" role="img" aria-labelledby="p"><title id="p">A small periodic table with hydrogen, carbon, oxygen and iron highlighted</title>
-        <rect class="cell" x="10" y="10" width="36" height="36" rx="4"/><text x="28" y="34" text-anchor="middle" font-size="14">H</text>
-        <rect class="cell" x="274" y="10" width="36" height="36" rx="4"/><text x="292" y="34" text-anchor="middle" font-size="14">He</text>
-        <rect class="cell" x="10" y="52" width="36" height="36" rx="4"/><text x="28" y="76" text-anchor="middle" font-size="14">Li</text>
-        <rect class="hot" x="142" y="52" width="36" height="36" rx="4"/><text x="160" y="76" text-anchor="middle" font-size="14">C</text>
-        <rect class="cell" x="186" y="52" width="36" height="36" rx="4"/><text x="204" y="76" text-anchor="middle" font-size="14">N</text>
-        <rect class="hot" x="230" y="52" width="36" height="36" rx="4"/><text x="248" y="76" text-anchor="middle" font-size="14">O</text>
-        <rect class="cell" x="10" y="94" width="36" height="36" rx="4"/><text x="28" y="118" text-anchor="middle" font-size="14">Na</text>
-        <rect class="cell" x="54" y="94" width="36" height="36" rx="4"/><text x="72" y="118" text-anchor="middle" font-size="14">Mg</text>
-        <rect class="hot" x="142" y="136" width="36" height="36" rx="4"/><text x="160" y="160" text-anchor="middle" font-size="14">Fe</text>
-        <rect class="cell" x="186" y="136" width="36" height="36" rx="4"/><text x="204" y="160" text-anchor="middle" font-size="14">Cu</text>
-        <text class="soft" x="10" y="205" font-size="13">118 elements, each with its own type</text>
-      </svg>
-      <figcaption><strong>The periodic table is a map of chemistry.</strong> Elements in one column behave alike. In the exercises you search the whole table with a loop, instead of memorising it cell by cell.</figcaption>
+      <svg viewBox="0 0 286 292" role="img" aria-labelledby="p"><title id="p">A part of the periodic table, with one column in color: helium, neon, argon, krypton, xenon and radon</title><rect class="cell" x="12.5" y="47" width="29" height="29" rx="4"/><text x="27.0" y="66">H</text><rect class="hot" x="244.5" y="47" width="29" height="29" rx="4"/><text x="259.0" y="66">He</text><rect class="cell" x="12.5" y="79" width="29" height="29" rx="4"/><text x="27.0" y="98">Li</text><rect class="cell" x="44.5" y="79" width="29" height="29" rx="4"/><text x="59.0" y="98">Be</text><rect class="cell" x="84.5" y="79" width="29" height="29" rx="4"/><text x="99.0" y="98">B</text><rect class="cell" x="116.5" y="79" width="29" height="29" rx="4"/><text x="131.0" y="98">C</text><rect class="cell" x="148.5" y="79" width="29" height="29" rx="4"/><text x="163.0" y="98">N</text><rect class="cell" x="180.5" y="79" width="29" height="29" rx="4"/><text x="195.0" y="98">O</text><rect class="cell" x="212.5" y="79" width="29" height="29" rx="4"/><text x="227.0" y="98">F</text><rect class="hot" x="244.5" y="79" width="29" height="29" rx="4"/><text x="259.0" y="98">Ne</text><rect class="cell" x="12.5" y="111" width="29" height="29" rx="4"/><text x="27.0" y="130">Na</text><rect class="cell" x="44.5" y="111" width="29" height="29" rx="4"/><text x="59.0" y="130">Mg</text><rect class="cell" x="84.5" y="111" width="29" height="29" rx="4"/><text x="99.0" y="130">Al</text><rect class="cell" x="116.5" y="111" width="29" height="29" rx="4"/><text x="131.0" y="130">Si</text><rect class="cell" x="148.5" y="111" width="29" height="29" rx="4"/><text x="163.0" y="130">P</text><rect class="cell" x="180.5" y="111" width="29" height="29" rx="4"/><text x="195.0" y="130">S</text><rect class="cell" x="212.5" y="111" width="29" height="29" rx="4"/><text x="227.0" y="130">Cl</text><rect class="hot" x="244.5" y="111" width="29" height="29" rx="4"/><text x="259.0" y="130">Ar</text><rect class="cell" x="12.5" y="143" width="29" height="29" rx="4"/><text x="27.0" y="162">K</text><rect class="cell" x="44.5" y="143" width="29" height="29" rx="4"/><text x="59.0" y="162">Ca</text><rect class="cell" x="84.5" y="143" width="29" height="29" rx="4"/><text x="99.0" y="162">Ga</text><rect class="cell" x="116.5" y="143" width="29" height="29" rx="4"/><text x="131.0" y="162">Ge</text><rect class="cell" x="148.5" y="143" width="29" height="29" rx="4"/><text x="163.0" y="162">As</text><rect class="cell" x="180.5" y="143" width="29" height="29" rx="4"/><text x="195.0" y="162">Se</text><rect class="cell" x="212.5" y="143" width="29" height="29" rx="4"/><text x="227.0" y="162">Br</text><rect class="hot" x="244.5" y="143" width="29" height="29" rx="4"/><text x="259.0" y="162">Kr</text><rect class="cell" x="12.5" y="175" width="29" height="29" rx="4"/><text x="27.0" y="194">Rb</text><rect class="cell" x="44.5" y="175" width="29" height="29" rx="4"/><text x="59.0" y="194">Sr</text><rect class="cell" x="84.5" y="175" width="29" height="29" rx="4"/><text x="99.0" y="194">In</text><rect class="cell" x="116.5" y="175" width="29" height="29" rx="4"/><text x="131.0" y="194">Sn</text><rect class="cell" x="148.5" y="175" width="29" height="29" rx="4"/><text x="163.0" y="194">Sb</text><rect class="cell" x="180.5" y="175" width="29" height="29" rx="4"/><text x="195.0" y="194">Te</text><rect class="cell" x="212.5" y="175" width="29" height="29" rx="4"/><text x="227.0" y="194">I</text><rect class="hot" x="244.5" y="175" width="29" height="29" rx="4"/><text x="259.0" y="194">Xe</text><rect class="cell" x="12.5" y="207" width="29" height="29" rx="4"/><text x="27.0" y="226">Cs</text><rect class="cell" x="44.5" y="207" width="29" height="29" rx="4"/><text x="59.0" y="226">Ba</text><rect class="cell" x="84.5" y="207" width="29" height="29" rx="4"/><text x="99.0" y="226">Tl</text><rect class="cell" x="116.5" y="207" width="29" height="29" rx="4"/><text x="131.0" y="226">Pb</text><rect class="cell" x="148.5" y="207" width="29" height="29" rx="4"/><text x="163.0" y="226">Bi</text><rect class="cell" x="180.5" y="207" width="29" height="29" rx="4"/><text x="195.0" y="226">Po</text><rect class="cell" x="212.5" y="207" width="29" height="29" rx="4"/><text x="227.0" y="226">At</text><rect class="hot" x="244.5" y="207" width="29" height="29" rx="4"/><text x="259.0" y="226">Rn</text><rect class="cell" x="12.5" y="239" width="29" height="29" rx="4"/><text x="27.0" y="258">Fr</text><rect class="cell" x="44.5" y="239" width="29" height="29" rx="4"/><text x="59.0" y="258">Ra</text><rect class="cell" x="84.5" y="239" width="29" height="29" rx="4"/><text x="99.0" y="258">Nh</text><rect class="cell" x="116.5" y="239" width="29" height="29" rx="4"/><text x="131.0" y="258">Fl</text><rect class="cell" x="148.5" y="239" width="29" height="29" rx="4"/><text x="163.0" y="258">Mc</text><rect class="cell" x="180.5" y="239" width="29" height="29" rx="4"/><text x="195.0" y="258">Lv</text><rect class="cell" x="212.5" y="239" width="29" height="29" rx="4"/><text x="227.0" y="258">Ts</text><rect class="cell" x="244.5" y="239" width="29" height="29" rx="4"/><text x="259.0" y="258">Og</text></svg>
+      <figcaption><strong>The periodic table is a map of chemistry.</strong> Elements in one column behave alike: the colored gases hardly react with anything. In the exercises you search the whole table with a loop, instead of memorizing it cell by cell.</figcaption>
     </figure>
   </div>
 
   <h2 id="goal">Our goal</h2>
   <div class="text">
     <p><strong>We want young people to discover chemistry and programming together, because each makes the other easier to understand.</strong></p>
-    <p>If you can explain a formula to a computer, you understand it yourself. And a program is more fun to write if it answers a real question: how can 37 kg of petrol make 114 kg of exhaust, and which metals make the better lemon battery?</p>
+    <p>If you can explain a formula to a computer, you understand it yourself. And a program is more fun to write if it answers a real question: how can 37 kg of petrol make 114 kg of carbon dioxide, and which metals make the better lemon battery?</p>
     <p>That is why we want:</p>
     <ul>
       <li><strong>Questions first.</strong> Every exercise starts with something that you want to know, not with a formula.</li>
@@ -113,18 +100,18 @@ Mass cannot be converted to Volume</code></pre>
   <section class="level" id="level-2" role="tabpanel" aria-labelledby="tab-2">
   <p class="text"><strong>Level 2.</strong> You combine several formulas from the library, and you get fewer hints.</p>
   <ol class="cards">
-    <li><a href="exercises/docs/level-2/1_the_better_lemon_battery/the_better_lemon_battery.html"><img src="exercises/docs/level-2/1_the_better_lemon_battery/lemon.svg" alt=""><h3>5. The better lemon battery</h3></a><p>Which pair of metals gives the highest voltage?</p><p class="about">About electrode potentials and nested loops</p></li>
-    <li><a href="exercises/docs/level-2/2_drop_by_drop/drop_by_drop.html"><img src="exercises/docs/level-2/2_drop_by_drop/titration.svg" alt=""><h3>6. Drop by drop</h3></a><p>Why does pH barely move, and then cliff-jump?</p><p class="about">About titration and charts</p></li>
-    <li><a href="exercises/docs/level-2/3_mystery_white_powder/mystery_white_powder.html"><img src="exercises/docs/level-2/3_mystery_white_powder/powder.svg" alt=""><h3>7. Mystery white powder</h3></a><p>Is it salt, sugar, baking soda or chalk?</p><p class="about">About mass percentages</p></li>
-    <li><a href="exercises/docs/level-2/4_instant_cold_pack/instant_cold_pack.html"><img src="exercises/docs/level-2/4_instant_cold_pack/cold.svg" alt=""><h3>8. Instant cold pack</h3></a><p>How many grams of salt chill a pack by 15 °C?</p><p class="about">About enthalpy and heat</p></li>
+    <li><a href="exercises/docs/level-2/1_the_better_lemon_battery/the_better_lemon_battery.html"><img src="exercises/docs/level-2/1_the_better_lemon_battery/lemon.svg" alt=""><h3>1. The better lemon battery</h3></a><p>Which pair of metals gives the highest voltage?</p><p class="about">About electrode potentials and nested loops</p></li>
+    <li><a href="exercises/docs/level-2/2_drop_by_drop/drop_by_drop.html"><img src="exercises/docs/level-2/2_drop_by_drop/titration.svg" alt=""><h3>2. Drop by drop</h3></a><p>Why does pH barely move, and then cliff-jump?</p><p class="about">About titration and charts</p></li>
+    <li><a href="exercises/docs/level-2/3_mystery_white_powder/mystery_white_powder.html"><img src="exercises/docs/level-2/3_mystery_white_powder/powder.svg" alt=""><h3>3. Mystery white powder</h3></a><p>Is it salt, sugar, baking soda or chalk?</p><p class="about">About mass percentages</p></li>
+    <li><a href="exercises/docs/level-2/4_instant_cold_pack/instant_cold_pack.html"><img src="exercises/docs/level-2/4_instant_cold_pack/cold.svg" alt=""><h3>4. Instant cold pack</h3></a><p>How many grams of salt chill a pack by 15 °C?</p><p class="about">About enthalpy and heat</p></li>
   </ol>
   </section>
 
   <section class="level" id="level-3" role="tabpanel" aria-labelledby="tab-3">
   <p class="text"><strong>Level 3.</strong> No single formula gives the answer. You design the whole program yourself.</p>
   <ol class="cards">
-    <li><a href="exercises/docs/level-3/1_breathing_on_mars/breathing_on_mars.html"><img src="exercises/docs/level-3/1_breathing_on_mars/mars.svg" alt=""><h3>9. Breathing on Mars</h3></a><p>How much water must a habitat split each day?</p><p class="about">About electrolysis and energy</p></li>
-    <li><a href="exercises/docs/level-3/2_descaling_the_kettle/descaling_the_kettle.html"><img src="exercises/docs/level-3/2_descaling_the_kettle/kettle.svg" alt=""><h3>10. Descaling the kettle</h3></a><p>How much vinegar dissolves the limescale?</p><p class="about">About reactions, molarity and gas volume</p></li>
+    <li><a href="exercises/docs/level-3/1_breathing_on_mars/breathing_on_mars.html"><img src="exercises/docs/level-3/1_breathing_on_mars/mars.svg" alt=""><h3>1. Breathing on Mars</h3></a><p>How much water must a habitat split each day?</p><p class="about">About electrolysis and energy</p></li>
+    <li><a href="exercises/docs/level-3/2_descaling_the_kettle/descaling_the_kettle.html"><img src="exercises/docs/level-3/2_descaling_the_kettle/kettle.svg" alt=""><h3>2. Descaling the kettle</h3></a><p>How much vinegar dissolves the limescale?</p><p class="about">About reactions, molarity and gas volume</p></li>
   </ol>
   </section>
 

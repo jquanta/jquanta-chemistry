@@ -4,7 +4,7 @@ import org.djunits.quantity.Mass;
 import org.djunits.quantity.Volume;
 
 /**
- * Exercise: how many grams of baking soda and how much vinegar do you need to fill a 1-litre balloon?
+ * Exercise: how many grams of baking soda and how much vinegar do you need to fill a 1-liter balloon?
  *
  * The assignment is in exercises/docs/level-1/4_baking_soda_balloon.
  */

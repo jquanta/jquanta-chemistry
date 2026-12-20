@@ -141,17 +141,17 @@ You need to know what a mole is, or somebody who can help you start. The age is 
 
 You combine several formulas, write your own tests, and get fewer hints.
 
-5. [The better lemon battery](./exercises/docs/level-2/1_the_better_lemon_battery/the_better_lemon_battery.md) - Which pair of metals gives the highest voltage, and why do modern batteries use lithium?
-6. [Drop by drop](./exercises/docs/level-2/2_drop_by_drop/drop_by_drop.md) - Add base to acid 1 mL at a time and plot pH. Why does it suddenly cliff-jump?
-7. [The mystery white powder](./exercises/docs/level-2/3_mystery_white_powder/mystery_white_powder.md) - Is the powder salt, sugar, baking soda or chalk?
-8. [Instant cold pack](./exercises/docs/level-2/4_instant_cold_pack/instant_cold_pack.md) - How many grams of salt chill a 250 mL pack by 15 °C?
+1. [The better lemon battery](./exercises/docs/level-2/1_the_better_lemon_battery/the_better_lemon_battery.md) - Which pair of metals gives the highest voltage, and why do modern batteries use lithium?
+2. [Drop by drop](./exercises/docs/level-2/2_drop_by_drop/drop_by_drop.md) - Add base to acid 1 mL at a time and plot pH. Why does it suddenly cliff-jump?
+3. [The mystery white powder](./exercises/docs/level-2/3_mystery_white_powder/mystery_white_powder.md) - Is the powder salt, sugar, baking soda or chalk?
+4. [Instant cold pack](./exercises/docs/level-2/4_instant_cold_pack/instant_cold_pack.md) - How many grams of salt chill a 250 mL pack by 15 °C?
 
 ### Level 3: from about 17 years old
 
 No single formula gives the answer, so you design the whole program yourself.
 
-9. [Breathing on Mars](./exercises/docs/level-3/1_breathing_on_mars/breathing_on_mars.md) - How much water must a habitat split each day, and how much energy does that take?
-10. [Descaling the kettle](./exercises/docs/level-3/2_descaling_the_kettle/descaling_the_kettle.md) - How much vinegar dissolves the limescale, and how much carbon dioxide bubbles out?
+1. [Breathing on Mars](./exercises/docs/level-3/1_breathing_on_mars/breathing_on_mars.md) - How much water must a habitat split each day, and how much energy does that take?
+2. [Descaling the kettle](./exercises/docs/level-3/2_descaling_the_kettle/descaling_the_kettle.md) - How much vinegar dissolves the limescale, and how much carbon dioxide bubbles out?
 
 ### Good to know
 

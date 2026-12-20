@@ -2,14 +2,24 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
+  <meta name="generator" content="pandoc 3.14" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>Breathing on Mars</title>
   <style>
-code{white-space: pre-wrap;}
+
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 
 ul.task-list[class]{list-style: none;}
@@ -19,8 +29,27 @@ width: 0.8em;
 margin: 0 0.8em 0.2em -1.6em;
 vertical-align: middle;
 }
-.display.math{display: block; text-align: center; margin: 0.5rem auto;}
-</style>
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
   <style type="text/css">
 :root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
 :root[data-theme="light"] { color-scheme: light; }
@@ -67,7 +96,7 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 <p><strong>How much water must a Mars habitat split by electrolysis each
 day to keep four astronauts breathing, and how much electrical energy
 does it take?</strong></p>
-<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgMjYwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBIGhhYml0YXQgb24gTWFycyB3aXRoIGEgd2F0ZXIgc3BsaXR0ZXIiPgogIDxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iMjYwIiByeD0iMTIiIGZpbGw9IiNmNGY3ZmIiLz4KICA8ZWxsaXBzZSBjeD0iNDAwIiBjeT0iMjMwIiByeD0iMzQwIiByeT0iMjgiIGZpbGw9IiNjNDdhNWEiLz4KICA8cmVjdCB4PSIxODAiIHk9IjkwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjExMCIgcng9IjE2IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iNCIvPgogIDxjaXJjbGUgY3g9IjI1MCIgY3k9IjE0NSIgcj0iMTgiIGZpbGw9IiMxZDM1NTciLz4KICA8Y2lyY2xlIGN4PSIzMzAiIGN5PSIxNDUiIHI9IjE4IiBmaWxsPSIjMWQzNTU3Ii8+CiAgPHJlY3QgeD0iNDcwIiB5PSI4MCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxMjAiIHJ4PSIxMiIgZmlsbD0iI2Q2ZTZmNSIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjQiLz4KICA8dGV4dCB4PSI1NTAiIHk9IjEzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+SDJPPC90ZXh0PgogIDx0ZXh0IHg9IjU1MCIgeT0iMTY1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYzg0NTJmIiBmb250LXdlaWdodD0iYm9sZCI+TzIgKyBIMjwvdGV4dD4KICA8dGV4dCB4PSIyOTAiIHk9IjcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5mb3VyIGFzdHJvbmF1dHM8L3RleHQ+Cjwvc3ZnPgo=" alt="A habitat on Mars with a water splitter" /></p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBIGRvbWUgb24gTWFycyB3aXRoIGZvdXIgYXN0cm9uYXV0cy4gQSB0YW5rIHNwbGl0cyB3YXRlciBpbnRvIG94eWdlbiBmb3IgdGhlbSwgYW5kIGh5ZHJvZ2VuIj4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgcng9IjEyIiBmaWxsPSIjZTNhNTdmIi8+CiAgPGNsaXBQYXRoIGlkPSJjYXJkIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgcng9IjEyIi8+PC9jbGlwUGF0aD4KICA8ZyBjbGlwLXBhdGg9InVybCgjY2FyZCkiPgogIDxjaXJjbGUgY3g9IjY5MCIgY3k9IjEwNCIgcj0iMjIiIGZpbGw9IiNmZmY2ZGQiLz4KICA8cGF0aCBkPSJNMCAzMDBRMTEwIDI1MCAyMzAgMjk2VDQ3MCAyOTBUODAwIDI4MFY0MjBIMFoiIGZpbGw9IiNiNTUzM2EiLz4KICA8cGF0aCBkPSJNMCAzNTZRMjAwIDMyNiA0MjAgMzU0VDgwMCAzNDBWNDIwSDBaIiBmaWxsPSIjOWM0MzMwIi8+CiAgPHBhdGggZD0iTTcwIDM0OEExNjUgMTY1IDAgMCAxIDQwMCAzNDhaIiBmaWxsPSIjZjRmN2ZiIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTIzNSAxODNWMjE0TTExMiAyMzhMMTM2IDI1NE0zNTggMjM4TDMzNCAyNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTNhZCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cmVjdCB4PSIxMTUiIHk9IjI4NCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjQ0IiByeD0iMTEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFkMzU1NyIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMTMwIiBjeT0iMjcwIiByPSIxOCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjMiLz48cmVjdCB4PSIxMTkiIHk9IjI2MSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjE2IiByeD0iNyIgZmlsbD0iI2U5YTIzYiIvPjxyZWN0IHg9IjE4NSIgeT0iMjg0IiB3aWR0aD0iMzAiIGhlaWdodD0iNDQiIHJ4PSIxMSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyMDAiIGN5PSIyNzAiIHI9IjE4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iMyIvPjxyZWN0IHg9IjE4OSIgeT0iMjYxIiB3aWR0aD0iMjIiIGhlaWdodD0iMTYiIHJ4PSI3IiBmaWxsPSIjZTlhMjNiIi8+PHJlY3QgeD0iMjU1IiB5PSIyODQiIHdpZHRoPSIzMCIgaGVpZ2h0PSI0NCIgcng9IjExIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI3MCIgY3k9IjI3MCIgcj0iMTgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFkMzU1NyIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMjU5IiB5PSIyNjEiIHdpZHRoPSIyMiIgaGVpZ2h0PSIxNiIgcng9IjciIGZpbGw9IiNlOWEyM2IiLz48cmVjdCB4PSIzMjUiIHk9IjI4NCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjQ0IiByeD0iMTEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFkMzU1NyIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMzQwIiBjeT0iMjcwIiByPSIxOCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjMiLz48cmVjdCB4PSIzMjkiIHk9IjI2MSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjE2IiByeD0iNyIgZmlsbD0iI2U5YTIzYiIvPgogIDxyZWN0IHg9IjUwMCIgeT0iMjA2IiB3aWR0aD0iMTMwIiBoZWlnaHQ9IjE0MiIgcng9IjEyIiBmaWxsPSIjY2ZlNWY3IiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iNSIvPgogIDx0ZXh0IHg9IjU2NSIgeT0iMjkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjM0IiBmaWxsPSIjMWQzNTU3IiBmb250LXdlaWdodD0iYm9sZCI+SDx0c3BhbiBkeT0iNSIgZm9udC1zaXplPSI3MCUiPjI8L3RzcGFuPjx0c3BhbiBkeT0iLTUiPk88L3RzcGFuPjwvdGV4dD4KICA8cGF0aCBkPSJNNTAwIDI1MEgzNzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFkMzU1NyIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTQ0NCAyMjhMNDE2IDI1MEw0NDQgMjcyWiIgZmlsbD0iI2Y0ZjdmYiIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDx0ZXh0IHg9IjQ3MCIgeT0iMjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjI2IiBmaWxsPSIjZmZmIiBmb250LXdlaWdodD0iYm9sZCI+Tzx0c3BhbiBkeT0iNSIgZm9udC1zaXplPSI3MCUiPjI8L3RzcGFuPjwvdGV4dD4KICA8cGF0aCBkPSJNNjMwIDI1MEg3MDBWMjE0IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxyZWN0IHg9IjY3MiIgeT0iMTUwIiB3aWR0aD0iNTYiIGhlaWdodD0iNjYiIHJ4PSIxNCIgZmlsbD0iI2Y0ZjdmYiIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjQiLz4KICA8dGV4dCB4PSI3MDAiIHk9IjE5MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyNCIgZmlsbD0iIzFkMzU1NyIgZm9udC13ZWlnaHQ9ImJvbGQiPkg8dHNwYW4gZHk9IjUiIGZvbnQtc2l6ZT0iNzAlIj4yPC90c3Bhbj48L3RleHQ+CiAgPC9nPgogIDx0ZXh0IHg9IjQwMCIgeT0iNDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiMyMjIiIGZvbnQtd2VpZ2h0PSJib2xkIj5Ib3cgbXVjaCB3YXRlciBrZWVwcyBmb3VyIGFzdHJvbmF1dHMgYnJlYXRoaW5nPzwvdGV4dD4KPC9zdmc+Cg==" alt="A habitat on Mars with a water splitter" /></p>
 <p>On Mars there is almost no oxygen in the air. A habitat has to make
 it. One way is to split water: the oxygen is for breathing, and the
 hydrogen can be stored or used as fuel.</p>
@@ -84,23 +113,23 @@ steps, and write a method for each step.</p>
 <h2 id="the-numbers">The numbers</h2>
 <table>
 <tbody>
-<tr class="odd">
+<tr>
 <td>Astronauts</td>
 <td>4</td>
 </tr>
-<tr class="even">
+<tr>
 <td>Oxygen per person per day</td>
 <td>0.84 kg</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>Electrolysis</td>
 <td>2 H2O → 2 H2 + O2</td>
 </tr>
-<tr class="even">
+<tr>
 <td>Electrons per O2 molecule</td>
 <td>4</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>Voltage for splitting water</td>
 <td>1.23 V</td>
 </tr>

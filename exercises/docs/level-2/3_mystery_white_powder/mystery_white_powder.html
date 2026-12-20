@@ -2,14 +2,24 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
+  <meta name="generator" content="pandoc 3.14" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>The mystery white powder</title>
   <style>
-code{white-space: pre-wrap;}
+
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 
 ul.task-list[class]{list-style: none;}
@@ -19,8 +29,27 @@ width: 0.8em;
 margin: 0 0.8em 0.2em -1.6em;
 vertical-align: middle;
 }
-.display.math{display: block; text-align: center; margin: 0.5rem auto;}
-</style>
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
   <style type="text/css">
 :root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
 :root[data-theme="light"] { color-scheme: light; }
@@ -66,7 +95,7 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 <h1 id="the-mystery-white-powder">The mystery white powder</h1>
 <p><strong>A lab gives you mass percentages. Is the powder salt, sugar,
 baking soda or chalk?</strong></p>
-<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgMjYwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGb3VyIGphcnMgb2Ygd2hpdGUgcG93ZGVyIj4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjI2MCIgcng9IjEyIiBmaWxsPSIjZjRmN2ZiIi8+CiAgPGc+CiAgICA8cmVjdCB4PSI3MCIgeT0iNzAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTMwIiByeD0iMTIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFkMzU1NyIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgICA8cmVjdCB4PSI5MCIgeT0iMTIwIiB3aWR0aD0iODAiIGhlaWdodD0iNjAiIGZpbGw9IiNlY2VhZTQiLz4KICAgIDx0ZXh0IHg9IjEzMCIgeT0iMjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5zYWx0PzwvdGV4dD4KICAgIDxyZWN0IHg9IjI1MCIgeT0iNzAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTMwIiByeD0iMTIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFkMzU1NyIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgICA8cmVjdCB4PSIyNzAiIHk9IjEyMCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjYwIiBmaWxsPSIjZWNlYWU0Ii8+CiAgICA8dGV4dCB4PSIzMTAiIHk9IjIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+c3VnYXI/PC90ZXh0PgogICAgPHJlY3QgeD0iNDMwIiB5PSI3MCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMzAiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjMiLz4KICAgIDxyZWN0IHg9IjQ1MCIgeT0iMTIwIiB3aWR0aD0iODAiIGhlaWdodD0iNjAiIGZpbGw9IiNlY2VhZTQiLz4KICAgIDx0ZXh0IHg9IjQ5MCIgeT0iMjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5iYWtpbmcgc29kYT88L3RleHQ+CiAgICA8cmVjdCB4PSI2MTAiIHk9IjcwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEzMCIgcng9IjEyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iMyIvPgogICAgPHJlY3QgeD0iNjMwIiB5PSIxMjAiIHdpZHRoPSI4MCIgaGVpZ2h0PSI2MCIgZmlsbD0iI2VjZWFlNCIvPgogICAgPHRleHQgeD0iNjcwIiB5PSIyMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPmNoYWxrPzwvdGV4dD4KICA8L2c+Cjwvc3ZnPgo=" alt="Four jars of white powder" /></p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGb3VyIGphcnMgb2Ygd2hpdGUgcG93ZGVyIHRoYXQgbG9vayB0aGUgc2FtZSI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0MjAiIHJ4PSIxMiIgZmlsbD0iI2Y0ZjdmYiIvPgogIDxjbGlwUGF0aCBpZD0iY2FyZCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0MjAiIHJ4PSIxMiIvPjwvY2xpcFBhdGg+CiAgPGcgY2xpcC1wYXRoPSJ1cmwoI2NhcmQpIj4KICA8cmVjdCB4PSIwIiB5PSIzNDAiIHdpZHRoPSI4MDAiIGhlaWdodD0iODAiIHJ4PSIwIiBmaWxsPSIjZTRlN2VjIi8+CiAgPHJlY3QgeD0iNzAiIHk9IjE0MCIgd2lkdGg9IjEzNSIgaGVpZ2h0PSIyMDAiIHJ4PSIxOCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjQiLz4KICA8cGF0aCBkPSJNNzUgMzIyVjI1MFExMDYgMjI2IDEzOCAyMzZRMTcwIDIyNiAyMDAgMjUwVjMyMlEyMDAgMzM1IDE4NiAzMzVIODlRNzUgMzM1IDc1IDMyMloiIGZpbGw9IiNlM2UwZDgiLz4KICA8cmVjdCB4PSI4MiIgeT0iMTEyIiB3aWR0aD0iMTExIiBoZWlnaHQ9IjMyIiByeD0iNyIgZmlsbD0iIzZmYThkYyIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjQiLz4KICA8Y2lyY2xlIGN4PSIxMzcuNSIgY3k9IjI4NCIgcj0iMjgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2I5YmVjNiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iMTM3LjUiIHk9IjI5NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIzMiIgZmlsbD0iI2M4NDUyZiIgZm9udC13ZWlnaHQ9ImJvbGQiPj88L3RleHQ+CiAgPHRleHQgeD0iMTM3LjUiIHk9IjM3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzIyMiI+c2FsdD88L3RleHQ+CiAgPHJlY3QgeD0iMjQ1IiB5PSIxNDAiIHdpZHRoPSIxMzUiIGhlaWdodD0iMjAwIiByeD0iMTgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFkMzU1NyIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgPHBhdGggZD0iTTI1MCAzMjJWMjUwUTI4MSAyMzIgMzEzIDIzMVEzNDUgMjMwIDM3NSAyNTBWMzIyUTM3NSAzMzUgMzYxIDMzNUgyNjRRMjUwIDMzNSAyNTAgMzIyWiIgZmlsbD0iI2UzZTBkOCIvPgogIDxyZWN0IHg9IjI1NyIgeT0iMTEyIiB3aWR0aD0iMTExIiBoZWlnaHQ9IjMyIiByeD0iNyIgZmlsbD0iIzZmYThkYyIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjQiLz4KICA8Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjI4NCIgcj0iMjgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2I5YmVjNiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iMzEyLjUiIHk9IjI5NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIzMiIgZmlsbD0iI2M4NDUyZiIgZm9udC13ZWlnaHQ9ImJvbGQiPj88L3RleHQ+CiAgPHRleHQgeD0iMzEyLjUiIHk9IjM3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzIyMiI+c3VnYXI/PC90ZXh0PgogIDxyZWN0IHg9IjQyMCIgeT0iMTQwIiB3aWR0aD0iMTM1IiBoZWlnaHQ9IjIwMCIgcng9IjE4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iNCIvPgogIDxwYXRoIGQ9Ik00MjUgMzIyVjI1MFE0NTYgMjI2IDQ4OCAyMjZRNTIwIDIzNCA1NTAgMjUwVjMyMlE1NTAgMzM1IDUzNiAzMzVINDM5UTQyNSAzMzUgNDI1IDMyMloiIGZpbGw9IiNlM2UwZDgiLz4KICA8cmVjdCB4PSI0MzIiIHk9IjExMiIgd2lkdGg9IjExMSIgaGVpZ2h0PSIzMiIgcng9IjciIGZpbGw9IiM2ZmE4ZGMiIHN0cm9rZT0iIzFkMzU1NyIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgPGNpcmNsZSBjeD0iNDg3LjUiIGN5PSIyODQiIHI9IjI4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiNiOWJlYzYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjQ4Ny41IiB5PSIyOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMzIiIGZpbGw9IiNjODQ1MmYiIGZvbnQtd2VpZ2h0PSJib2xkIj4/PC90ZXh0PgogIDx0ZXh0IHg9IjQ4Ny41IiB5PSIzNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiMyMjIiPmJha2luZyBzb2RhPzwvdGV4dD4KICA8cmVjdCB4PSI1OTUiIHk9IjE0MCIgd2lkdGg9IjEzNSIgaGVpZ2h0PSIyMDAiIHJ4PSIxOCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjQiLz4KICA8cGF0aCBkPSJNNjAwIDMyMlYyNTBRNjMxIDIzMiA2NjMgMjM2UTY5NSAyMzggNzI1IDI1MFYzMjJRNzI1IDMzNSA3MTEgMzM1SDYxNFE2MDAgMzM1IDYwMCAzMjJaIiBmaWxsPSIjZTNlMGQ4Ii8+CiAgPHJlY3QgeD0iNjA3IiB5PSIxMTIiIHdpZHRoPSIxMTEiIGhlaWdodD0iMzIiIHJ4PSI3IiBmaWxsPSIjNmZhOGRjIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iNCIvPgogIDxjaXJjbGUgY3g9IjY2Mi41IiBjeT0iMjg0IiByPSIyOCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjYjliZWM2IiBzdHJva2Utd2lkdGg9IjIiLz4KICA8dGV4dCB4PSI2NjIuNSIgeT0iMjk1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjMyIiBmaWxsPSIjYzg0NTJmIiBmb250LXdlaWdodD0iYm9sZCI+PzwvdGV4dD4KICA8dGV4dCB4PSI2NjIuNSIgeT0iMzc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjIyIj5jaGFsaz88L3RleHQ+CiAgPC9nPgogIDx0ZXh0IHg9IjQwMCIgeT0iNDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiMyMjIiIGZvbnQtd2VpZ2h0PSJib2xkIj5Gb3VyIHdoaXRlIHBvd2RlcnMuIFdoaWNoIG9uZSBpcyB0aGlzPzwvdGV4dD4KPC9zdmc+Cg==" alt="Four jars of white powder" /></p>
 <p>Four jars of white powder look the same. A lab has measured which
 elements are in a sample, and how much of each. Your program has to say
 which powder it is.</p>
@@ -89,25 +118,25 @@ match. You look for the compound whose percentages are
 <h2 id="the-four-powders">The four powders</h2>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Powder</th>
 <th>Formula</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>table salt</td>
 <td>NaCl</td>
 </tr>
-<tr class="even">
+<tr>
 <td>sugar</td>
 <td>C12H22O11</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>baking soda</td>
 <td>NaHCO3</td>
 </tr>
-<tr class="even">
+<tr>
 <td>chalk</td>
 <td>CaCO3</td>
 </tr>
@@ -116,7 +145,7 @@ match. You look for the compound whose percentages are
 <h2 id="try-these-lab-results">Try these lab results</h2>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>carbon</th>
 <th>hydrogen</th>
 <th>oxygen</th>
@@ -127,7 +156,7 @@ match. You look for the compound whose percentages are
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -136,7 +165,7 @@ match. You look for the compound whose percentages are
 <td>60.7</td>
 <td>salt</td>
 </tr>
-<tr class="even">
+<tr>
 <td>42.1</td>
 <td>6.5</td>
 <td>51.4</td>
@@ -145,7 +174,7 @@ match. You look for the compound whose percentages are
 <td>0</td>
 <td>sugar</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>14.3</td>
 <td>1.2</td>
 <td>57.1</td>
@@ -154,7 +183,7 @@ match. You look for the compound whose percentages are
 <td>0</td>
 <td>baking soda</td>
 </tr>
-<tr class="even">
+<tr>
 <td>12.0</td>
 <td>0</td>
 <td>48.0</td>

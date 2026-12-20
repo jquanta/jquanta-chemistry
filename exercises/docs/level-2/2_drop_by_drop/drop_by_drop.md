@@ -17,7 +17,7 @@ pH tells you how acidic a solution is. Pure water has pH 7. A strong acid of 0.1
 
 Take 25 mL of 0.10 mol/L hydrochloric acid. Add 0.10 mol/L sodium hydroxide, 1 mL at a time.
 
-As long as some acid is left, the leftover acid decides the pH. The volume grows, so the pH creeps up a little. At 25 mL the acid is gone, and the pH is 7. One extra millilitre makes the solution basic, and the pH jumps to about 11. That is the cliff.
+As long as some acid is left, the leftover acid decides the pH. The volume grows, so the pH creeps up a little. At 25 mL the acid is gone, and the pH is 7. One extra milliliter makes the solution basic, and the pH jumps to about 11. That is the cliff.
 
 `Solutions.titrationPh` calculates the pH after you have added a volume of base.
 
@@ -25,9 +25,9 @@ As long as some acid is left, the leftover acid decides the pH. The volume grows
 
 Print the pH at 0 mL, 25 mL and 26 mL. You should see about 1, then 7, then a number above 11.
 
-## Step 2: every millilitre
+## Step 2: every milliliter
 
-Make a loop from 0 to 50 mL. Print the pH after each millilitre. Where does it jump?
+Make a loop from 0 to 50 mL. Print the pH after each milliliter. Where does it jump?
 
 ## Step 3: draw it
 

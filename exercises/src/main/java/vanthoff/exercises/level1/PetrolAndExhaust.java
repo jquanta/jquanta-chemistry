@@ -4,7 +4,7 @@ import org.djunits.quantity.Mass;
 import vanthoff.chemistry.reaction.Reaction;
 
 /**
- * Exercise: 50 litres of petrol weighs about 37 kg. How can burning it produce more than 110 kg of carbon dioxide?
+ * Exercise: 50 liters of petrol weighs about 37 kg. How can burning it produce more than 110 kg of carbon dioxide?
  *
  * The assignment is in exercises/docs/level-1/3_petrol_and_exhaust.
  */

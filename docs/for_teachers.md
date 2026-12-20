@@ -4,6 +4,8 @@
 
 **Read first:** [For teachers](https://markhm.github.io/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
+**On this page:** [Where to start](#where-to-start) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [Solutions and tests](#solutions-and-tests)
+
 ## Where to start
 
 - **They are new to Java:** begin with [What are you made of?](../exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.md), and do the first four exercises in order.
@@ -11,30 +13,36 @@
 
 ## Choose an exercise
 
+*Maths* is what students need besides adding, subtracting, multiplying and dividing. Short on time? After the step in the last column, they have a complete result.
+
 ### Level 1: from about 13 years old
 
-| Exercise | Chemistry | Java | Stop after |
-|---|---|---|---|
-| [1. What are you made of?](../exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.md) | Mass fraction, mole, Avogadro | Variables, methods | Step 2 |
-| [2. Search the periodic table](../exercises/docs/level-1/2_search_the_periodic_table/search_the_periodic_table.md) | Periodic trends, density | Loops, lists | Step 3 |
-| [3. Petrol and exhaust](../exercises/docs/level-1/3_petrol_and_exhaust/petrol_and_exhaust.md) | Balancing, conservation of mass | Using the library | Step 2 |
-| [4. Baking soda balloon](../exercises/docs/level-1/4_baking_soda_balloon/baking_soda_balloon.md) | Limiting reagent, gas law | Combining formulas | Step 2 |
+| Exercise | Chemistry | Java | Maths | Stop after |
+|---|---|---|---|---|
+| [1. What are you made of?](../exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.md) | Mass fraction, mole, Avogadro | Variables, methods | Percentages, very large numbers | Step 2 |
+| [2. Search the periodic table](../exercises/docs/level-1/2_search_the_periodic_table/search_the_periodic_table.md) | Periodic trends, density | Loops, lists | Nothing else | Step 3 |
+| [3. Petrol and exhaust](../exercises/docs/level-1/3_petrol_and_exhaust/petrol_and_exhaust.md) | Balancing, conservation of mass | Using the library | Ratios | Step 2 |
+| [4. Baking soda balloon](../exercises/docs/level-1/4_baking_soda_balloon/baking_soda_balloon.md) | Limiting reagent, gas law | Combining formulas | Nothing else | Step 2 |
+
+**Do this first:** What are you made of?, because it explains what a mole is.
 
 ### Level 2: from about 15 years old
 
-| Exercise | Chemistry | Java | Stop after |
-|---|---|---|---|
-| [5. The better lemon battery](../exercises/docs/level-2/1_the_better_lemon_battery/the_better_lemon_battery.md) | Electrode potentials | A loop in a loop | Step 2 |
-| [6. Drop by drop](../exercises/docs/level-2/2_drop_by_drop/drop_by_drop.md) | Titration, pH | Charts | Step 2 |
-| [7. Mystery white powder](../exercises/docs/level-2/3_mystery_white_powder/mystery_white_powder.md) | Mass percent, formulas | Best-match search | Step 2 |
-| [8. Instant cold pack](../exercises/docs/level-2/4_instant_cold_pack/instant_cold_pack.md) | Enthalpy, `q = mcΔT` | Combining formulas | Step 2 |
+| Exercise | Chemistry | Java | Maths | Stop after |
+|---|---|---|---|---|
+| [1. The better lemon battery](../exercises/docs/level-2/1_the_better_lemon_battery/the_better_lemon_battery.md) | Electrode potentials | A loop in a loop | Negative numbers | Step 2 |
+| [2. Drop by drop](../exercises/docs/level-2/2_drop_by_drop/drop_by_drop.md) | Titration, pH | Charts | Reading a chart | Step 2 |
+| [3. Mystery white powder](../exercises/docs/level-2/3_mystery_white_powder/mystery_white_powder.md) | Mass percent, formulas | Best-match search | Percentages, squares | Step 2 |
+| [4. Instant cold pack](../exercises/docs/level-2/4_instant_cold_pack/instant_cold_pack.md) | Enthalpy, `q = mcΔT` | Combining formulas | Nothing else | Step 2 |
 
 ### Level 3: from about 17 years old
 
-| Exercise | Chemistry | Java | Stop after |
-|---|---|---|---|
-| [9. Breathing on Mars](../exercises/docs/level-3/1_breathing_on_mars/breathing_on_mars.md) | Electrolysis, Faraday | Designing a program | Step 2 |
-| [10. Descaling the kettle](../exercises/docs/level-3/2_descaling_the_kettle/descaling_the_kettle.md) | Acid-carbonate reaction | Designing a program | Step 2 |
+| Exercise | Chemistry | Java | Maths | Stop after |
+|---|---|---|---|---|
+| [1. Breathing on Mars](../exercises/docs/level-3/1_breathing_on_mars/breathing_on_mars.md) | Electrolysis, Faraday | Designing a program | Ratios | Step 2 |
+| [2. Descaling the kettle](../exercises/docs/level-3/2_descaling_the_kettle/descaling_the_kettle.md) | Acid-carbonate reaction | Designing a program | Ratios | Step 2 |
+
+**Do these first:** it helps to do Petrol and exhaust before both, and Baking soda balloon before Descaling the kettle.
 
 ## Do it for real
 

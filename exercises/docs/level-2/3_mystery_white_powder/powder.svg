@@ -1,17 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Helvetica, Arial, sans-serif" font-size="16" role="img" aria-label="Four jars of white powder">
-  <rect width="800" height="260" rx="12" fill="#f4f7fb"/>
-  <g>
-    <rect x="70" y="70" width="120" height="130" rx="12" fill="#fff" stroke="#1d3557" stroke-width="3"/>
-    <rect x="90" y="120" width="80" height="60" fill="#eceae4"/>
-    <text x="130" y="230" text-anchor="middle" fill="#222">salt?</text>
-    <rect x="250" y="70" width="120" height="130" rx="12" fill="#fff" stroke="#1d3557" stroke-width="3"/>
-    <rect x="270" y="120" width="80" height="60" fill="#eceae4"/>
-    <text x="310" y="230" text-anchor="middle" fill="#222">sugar?</text>
-    <rect x="430" y="70" width="120" height="130" rx="12" fill="#fff" stroke="#1d3557" stroke-width="3"/>
-    <rect x="450" y="120" width="80" height="60" fill="#eceae4"/>
-    <text x="490" y="230" text-anchor="middle" fill="#222">baking soda?</text>
-    <rect x="610" y="70" width="120" height="130" rx="12" fill="#fff" stroke="#1d3557" stroke-width="3"/>
-    <rect x="630" y="120" width="80" height="60" fill="#eceae4"/>
-    <text x="670" y="230" text-anchor="middle" fill="#222">chalk?</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Four jars of white powder that look the same">
+  <rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+  <clipPath id="card"><rect width="800" height="420" rx="12"/></clipPath>
+  <g clip-path="url(#card)">
+  <rect x="0" y="340" width="800" height="80" rx="0" fill="#e4e7ec"/>
+  <rect x="70" y="140" width="135" height="200" rx="18" fill="#fff" stroke="#1d3557" stroke-width="4"/>
+  <path d="M75 322V250Q106 226 138 236Q170 226 200 250V322Q200 335 186 335H89Q75 335 75 322Z" fill="#e3e0d8"/>
+  <rect x="82" y="112" width="111" height="32" rx="7" fill="#6fa8dc" stroke="#1d3557" stroke-width="4"/>
+  <circle cx="137.5" cy="284" r="28" fill="#fff" stroke="#b9bec6" stroke-width="2"/>
+  <text x="137.5" y="295" text-anchor="middle" font-size="32" fill="#c8452f" font-weight="bold">?</text>
+  <text x="137.5" y="376" text-anchor="middle" font-size="20" fill="#222">salt?</text>
+  <rect x="245" y="140" width="135" height="200" rx="18" fill="#fff" stroke="#1d3557" stroke-width="4"/>
+  <path d="M250 322V250Q281 232 313 231Q345 230 375 250V322Q375 335 361 335H264Q250 335 250 322Z" fill="#e3e0d8"/>
+  <rect x="257" y="112" width="111" height="32" rx="7" fill="#6fa8dc" stroke="#1d3557" stroke-width="4"/>
+  <circle cx="312.5" cy="284" r="28" fill="#fff" stroke="#b9bec6" stroke-width="2"/>
+  <text x="312.5" y="295" text-anchor="middle" font-size="32" fill="#c8452f" font-weight="bold">?</text>
+  <text x="312.5" y="376" text-anchor="middle" font-size="20" fill="#222">sugar?</text>
+  <rect x="420" y="140" width="135" height="200" rx="18" fill="#fff" stroke="#1d3557" stroke-width="4"/>
+  <path d="M425 322V250Q456 226 488 226Q520 234 550 250V322Q550 335 536 335H439Q425 335 425 322Z" fill="#e3e0d8"/>
+  <rect x="432" y="112" width="111" height="32" rx="7" fill="#6fa8dc" stroke="#1d3557" stroke-width="4"/>
+  <circle cx="487.5" cy="284" r="28" fill="#fff" stroke="#b9bec6" stroke-width="2"/>
+  <text x="487.5" y="295" text-anchor="middle" font-size="32" fill="#c8452f" font-weight="bold">?</text>
+  <text x="487.5" y="376" text-anchor="middle" font-size="20" fill="#222">baking soda?</text>
+  <rect x="595" y="140" width="135" height="200" rx="18" fill="#fff" stroke="#1d3557" stroke-width="4"/>
+  <path d="M600 322V250Q631 232 663 236Q695 238 725 250V322Q725 335 711 335H614Q600 335 600 322Z" fill="#e3e0d8"/>
+  <rect x="607" y="112" width="111" height="32" rx="7" fill="#6fa8dc" stroke="#1d3557" stroke-width="4"/>
+  <circle cx="662.5" cy="284" r="28" fill="#fff" stroke="#b9bec6" stroke-width="2"/>
+  <text x="662.5" y="295" text-anchor="middle" font-size="32" fill="#c8452f" font-weight="bold">?</text>
+  <text x="662.5" y="376" text-anchor="middle" font-size="20" fill="#222">chalk?</text>
   </g>
+  <text x="400" y="46" text-anchor="middle" font-size="24" fill="#222" font-weight="bold">Four white powders. Which one is this?</text>
 </svg>
