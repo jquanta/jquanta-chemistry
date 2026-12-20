@@ -1,10 +1,10 @@
 package vanthoff.exercises.level3;
 
-import org.djunits.quantity.Density;
 import org.djunits.quantity.Mass;
 import org.djunits.quantity.Volume;
 import org.junit.jupiter.api.Test;
 import vanthoff.chemistry.formula.Compound;
+
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
