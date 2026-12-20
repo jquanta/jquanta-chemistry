@@ -44,6 +44,6 @@ JFreeChart draws all our charts. `SimpleChart` is only a small layer on top.
 
 Jacobus Henricus van 't Hoff (1852-1911) received the first Nobel Prize in Chemistry. Read more about [his life](https://en.wikipedia.org/wiki/Jacobus_Henricus_van_%27t_Hoff).
 
-## Sibling
+## Siblings
 
-This library is the chemistry sibling of [Stevin Physics](https://github.com/markhm/stevin-physics). The two share DJUnits, Java 25, `SimpleChart` and the same way of teaching: questions first.
+This library has two siblings, [Stevin Physics](https://markhm.github.io/stevin-physics/) and [Van Leeuwenhoek Biology](https://markhm.github.io/van-leeuwenhoek-biology/). All three share DJUnits, Java 25 and the same way of teaching: questions first. `SimpleChart` comes from Stevin Physics.

@@ -2,14 +2,24 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
+  <meta name="generator" content="pandoc 3.14" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>Thanks and sources</title>
   <style>
-code{white-space: pre-wrap;}
+
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 
 ul.task-list[class]{list-style: none;}
@@ -19,8 +29,27 @@ width: 0.8em;
 margin: 0 0.8em 0.2em -1.6em;
 vertical-align: middle;
 }
-.display.math{display: block; text-align: center; margin: 0.5rem auto;}
-</style>
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
   <style type="text/css">
 :root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
 :root[data-theme="light"] { color-scheme: light; }
@@ -89,19 +118,19 @@ small layer on top.</p>
 <h2 id="other-software">Other software</h2>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Project</th>
 <th>What it does for us</th>
 <th>License</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><a href="https://junit.org/">JUnit</a></td>
 <td>Runs all our tests</td>
 <td>EPL 2.0</td>
 </tr>
-<tr class="even">
+<tr>
 <td><a href="https://pandoc.org/">pandoc</a></td>
 <td>Makes the web pages of the exercises</td>
 <td>GPL 2.0 or later</td>
@@ -132,10 +161,12 @@ per day, a rounded resting value.</li>
 <p>Jacobus Henricus van &#39;t Hoff (1852-1911) received the first Nobel
 Prize in Chemistry. Read more about <a href="https://en.wikipedia.org/wiki/Jacobus_Henricus_van_%27t_Hoff">his
 life</a>.</p>
-<h2 id="sibling">Sibling</h2>
-<p>This library is the chemistry sibling of <a href="https://github.com/markhm/stevin-physics">Stevin Physics</a>. The
-two share DJUnits, Java 25, <code>SimpleChart</code> and the same way of
-teaching: questions first.</p>
+<h2 id="siblings">Siblings</h2>
+<p>This library has two siblings, <a href="https://markhm.github.io/stevin-physics/">Stevin Physics</a> and
+<a href="https://markhm.github.io/van-leeuwenhoek-biology/">Van
+Leeuwenhoek Biology</a>. All three share DJUnits, Java 25 and the same
+way of teaching: questions first. <code>SimpleChart</code> comes from
+Stevin Physics.</p>
 <nav><a class="home" href="../index.html">← Van &#39;t Hoff Chemistry</a></nav>
 </body>
 </html>
