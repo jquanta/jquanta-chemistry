@@ -1,18 +1,19 @@
 package vanthoff.exercises.level1;
 
+import org.djunits.quantity.Density;
 import org.djunits.quantity.Temperature;
 import vanthoff.chemistry.elements.Element;
 
+import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Exercise: which elements are liquid at room temperature, which metal is densest, and which metals float on water?
- *
- * The assignment is in exercises/docs/level-1/2_search_the_periodic_table.
+ * Solution of the exercise in exercises/docs/level-1/2_search_the_periodic_table.
  */
 public class SearchThePeriodicTable {
 
     public static final Temperature ROOM = new Temperature(25, Temperature.Unit.degC);
+    private static final Density WATER = new Density(1, Density.Unit.g_cm3);
 
     public static void main(String[] args) {
         System.out.println("Liquid at room temperature: " + liquidsAtRoomTemperature());
@@ -21,14 +22,35 @@ public class SearchThePeriodicTable {
     }
 
     public static List<Element> liquidsAtRoomTemperature() {
-        return List.of(); // TODO
+        List<Element> liquids = new ArrayList<>();
+        for (Element element : Element.values()) {
+            if (element.isLiquidAt(ROOM)) {
+                liquids.add(element);
+            }
+        }
+        return liquids;
     }
 
     public static Element densestMetal() {
-        return null; // TODO
+        Element densest = null;
+        for (Element element : Element.values()) {
+            if (!element.isMetal() || !element.hasDensity()) {
+                continue;
+            }
+            if (densest == null || element.density().si > densest.density().si) {
+                densest = element;
+            }
+        }
+        return densest;
     }
 
     public static List<Element> metalsThatFloatOnWater() {
-        return List.of(); // TODO
+        List<Element> floating = new ArrayList<>();
+        for (Element element : Element.values()) {
+            if (element.isMetal() && element.hasDensity() && element.density().si < WATER.si) {
+                floating.add(element);
+            }
+        }
+        return floating;
     }
 }

@@ -1,24 +1,44 @@
 package vanthoff.exercises.level2;
 
 import org.djunits.quantity.ElectricPotential;
+import vanthoff.chemistry.electrochemistry.Electrochemistry;
 import vanthoff.chemistry.elements.Element;
 
 /**
- * Exercise: which pair of metals gives the highest voltage, and why do modern batteries use lithium?
- *
- * The assignment is in exercises/docs/level-2/1_the_better_lemon_battery.
+ * Solution of the exercise in exercises/docs/level-2/1_the_better_lemon_battery.
  */
 public class TheBetterLemonBattery {
 
+    private static final Element[] METALS = {
+            Element.Li, Element.K, Element.Ca, Element.Na, Element.Mg, Element.Al, Element.Zn,
+            Element.Fe, Element.Ni, Element.Sn, Element.Pb, Element.Cu, Element.Ag, Element.Au
+    };
+
     public static void main(String[] args) {
-        // Your program starts here
+        Element[] pair = bestPair();
+        System.out.println(pair[0] + " and " + pair[1] + " give " + bestVoltage());
+        System.out.println("Lithium and copper: " + Electrochemistry.cellVoltage(Element.Li, Element.Cu));
+        System.out.println("Zinc and copper: " + Electrochemistry.cellVoltage(Element.Zn, Element.Cu));
     }
 
     public static ElectricPotential bestVoltage() {
-        return null; // TODO
+        return Electrochemistry.cellVoltage(bestPair()[0], bestPair()[1]);
     }
 
     public static Element[] bestPair() {
-        return null; // TODO
+        Element first = METALS[0];
+        Element second = METALS[1];
+        double best = -1;
+        for (int i = 0; i < METALS.length; i++) {
+            for (int j = i + 1; j < METALS.length; j++) {
+                double voltage = Electrochemistry.cellVoltage(METALS[i], METALS[j]).si;
+                if (voltage > best) {
+                    best = voltage;
+                    first = METALS[i];
+                    second = METALS[j];
+                }
+            }
+        }
+        return new Element[] {first, second};
     }
 }
