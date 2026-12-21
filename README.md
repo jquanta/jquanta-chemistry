@@ -43,16 +43,6 @@ You need Java 25 or newer, and [Maven](https://maven.apache.org/). For the exerc
 - Run `mvn test` to check that everything works. A few tests are skipped: they belong to the exercises, and are for you to switch on.
 - Then start with the first [exercise](#exercises).
 
-To use only the library, in your own program, add this to your `pom.xml` once it is published:
-
-```xml
-<dependency>
-    <groupId>dev.jquanta</groupId>
-    <artifactId>jquanta-chemistry</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
-</dependency>
-```
-
 ## What is in the library
 
 Every subject has its own package in `jquanta.chemistry`.
