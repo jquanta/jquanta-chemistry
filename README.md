@@ -86,7 +86,7 @@ There are layers: programs ask the question, the chemical model knows substances
 
 ![Programs at the top, the chemistry library and SimpleChart in the middle, and DJUnits as the foundation](./docs/architecture.svg)
 
-The library needs nothing but DJUnits. [The architecture page](./docs/architecture.md) tells you more.
+The library needs nothing but DJUnits. [Inside the chemistry library](./docs/architecture.md) tells you more. [The architecture](https://jquanta.dev/docs/architecture.html) of all subjects is on our website, with how to add a formula.
 
 ## Examples
 
