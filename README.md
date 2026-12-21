@@ -10,9 +10,9 @@ System.out.println(mass.format(Mass.Unit.g)); // how heavy two moles of water ar
 
 The formulas are easy to read, and you can try them in a few lines. They are made for learning.
 
-Part of [Learn and play with science, in Java](https://jquanta.dev/), together with [JQuanta Physics](https://physics.jquanta.dev/), [JQuanta Biology](https://biology.jquanta.dev/) and [JQuanta Maths](https://maths.jquanta.dev/). All of them are strongly typed, and use Java 25.
+Part of [Learn and play with science, in Java](https://jquanta.dev/), together with [JQuanta Physics](https://jquanta.dev/physics/), [JQuanta Biology](https://jquanta.dev/biology/) and [JQuanta Maths](https://jquanta.dev/maths/). All of them are strongly typed, and use Java 25.
 
-The code is at [github.com/jquanta/jquanta-chemistry](https://github.com/jquanta/jquanta-chemistry). The website is [chemistry.jquanta.dev](https://chemistry.jquanta.dev/).
+The code is at [github.com/jquanta/jquanta-chemistry](https://github.com/jquanta/jquanta-chemistry). The website is [jquanta.dev/chemistry](https://jquanta.dev/chemistry/).
 
 **Contents:** [Background](#background) · [Getting started](#getting-started) · [What is in the library](#what-is-in-the-library) · [Concepts](#concepts) · [Architecture](#architecture) · [Examples](#examples) · [Exercises](#exercises) · [What it cannot do](#what-it-cannot-do)
 

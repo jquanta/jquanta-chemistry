@@ -10,7 +10,7 @@ trap 'rm -f "$button" "$theme"' EXIT
 
 cat > "$theme" <<'END'
 <script>
-  try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+  try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
 </script>
 END
 
