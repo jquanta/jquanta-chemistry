@@ -152,11 +152,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
 </style>
   <script>
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../index.html">← Van &#39;t Hoff Chemistry</a></nav>
+<nav><a class="home" href="../../index.html">← JQuanta Chemistry</a></nav>
 <h1 id="drawing-a-chart">Drawing a chart</h1>
 <p>A chart often shows you more than a list of numbers. With
 <code>SimpleChart</code> you can draw one in three steps:</p>
@@ -216,6 +216,6 @@ is a dot. The chart finds the units by itself. You can choose nicer
 units with <code>setXAxis</code> and <code>setYAxis</code>. If both are
 plain numbers, you can add them just like that:
 <code>chart.addPoint(&quot;Name of the line&quot;, 1, 2.5)</code>.</p>
-<nav><a class="home" href="../../index.html">← Van &#39;t Hoff Chemistry</a></nav>
+<nav><a class="home" href="../../index.html">← JQuanta Chemistry</a></nav>
 </body>
 </html>

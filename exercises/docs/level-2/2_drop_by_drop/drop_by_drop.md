@@ -49,6 +49,6 @@ A line that stays low, then climbs a little, then jumps almost straight up aroun
 - What happens if the base is 0.20 mol/L instead of 0.10 mol/L? Where is the cliff then?
 - What happens if you start with 50 mL of acid?
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/vant-hoff-chemistry#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-chemistry#for-parents-and-teachers).
 
 **Next:** [The mystery white powder](../3_mystery_white_powder/mystery_white_powder.md).

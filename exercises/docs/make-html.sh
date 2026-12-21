@@ -10,7 +10,7 @@ trap 'rm -f "$button" "$theme"' EXIT
 
 cat > "$theme" <<'END'
 <script>
-  try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+  try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
 </script>
 END
 
@@ -22,7 +22,7 @@ for md in *.md level-*/*/*.md ../../docs/*.md; do
         level-*) home=../../../../index.html ;;
         *) home=../../index.html ;;
     esac
-    echo "<nav><a class=\"home\" href=\"$home\">← Van 't Hoff Chemistry</a></nav>" > "$button"
+    echo "<nav><a class=\"home\" href=\"$home\">← JQuanta Chemistry</a></nav>" > "$button"
     sed 's/\(([^)#]*\)\.md\([)#]\)/\1.html\2/g' "$md" |
         pandoc --from gfm --to html5 --standalone --embed-resources --resource-path "$(dirname "$md")" \
                --include-in-header "$theme" --include-before-body "$button" --include-after-body "$button" \

@@ -56,6 +56,6 @@ Several megajoules. That is the electrical energy of the splitting itself. A rea
 - How much hydrogen comes out of the same electrolysis? Could that be useful on Mars?
 - If the habitat has solar panels that give 2 kW, how many hours a day must they run just for the oxygen?
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/vant-hoff-chemistry#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-chemistry#for-parents-and-teachers).
 
 **Next:** [Descaling the kettle](../2_descaling_the_kettle/descaling_the_kettle.md).

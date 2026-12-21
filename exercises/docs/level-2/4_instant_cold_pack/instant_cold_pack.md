@@ -45,6 +45,6 @@ About 49 g. That is a handful of salt in a small pack.
 - How many grams do you need to cool the same pack by 20 °C?
 - A larger pack of 500 mL, cooled by 15 °C: twice as much water, so twice as much salt?
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/vant-hoff-chemistry#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-chemistry#for-parents-and-teachers).
 
 **Next:** [Breathing on Mars](../../level-3/1_breathing_on_mars/breathing_on_mars.md).

@@ -87,11 +87,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
 </style>
   <script>
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../../../index.html">← Van &#39;t Hoff Chemistry</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Chemistry</a></nav>
 <h1 id="instant-cold-pack">Instant cold pack</h1>
 <p><strong>How many grams of salt does it take to chill a 250 mL sports
 pack by 15 °C?</strong></p>
@@ -138,10 +138,10 @@ J, and how many grams is that?</p>
 twice as much salt?</li>
 </ul>
 <p>Finished, or really stuck? There is a solution as well. Ask your
-parent or teacher: <a href="https://github.com/markhm/vant-hoff-chemistry#for-parents-and-teachers">this
+parent or teacher: <a href="https://github.com/jquanta/jquanta-chemistry#for-parents-and-teachers">this
 is where they find it</a>.</p>
 <p><strong>Next:</strong> <a href="../../level-3/1_breathing_on_mars/breathing_on_mars.html">Breathing
 on Mars</a>.</p>
-<nav><a class="home" href="../../../../index.html">← Van &#39;t Hoff Chemistry</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Chemistry</a></nav>
 </body>
 </html>

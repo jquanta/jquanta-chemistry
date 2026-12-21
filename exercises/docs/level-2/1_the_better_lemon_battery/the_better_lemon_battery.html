@@ -152,18 +152,18 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
 </style>
   <script>
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../../../index.html">← Van &#39;t Hoff Chemistry</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Chemistry</a></nav>
 <h1 id="the-better-lemon-battery">The better lemon battery</h1>
 <p><strong>Which pair of metals gives the highest voltage, and why do
 modern batteries use lithium?</strong></p>
 <p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBIGxlbW9uIHdpdGggYSBwaWVjZSBvZiB6aW5jIGFuZCBhIHBpZWNlIG9mIGNvcHBlciBpbiBpdCwgY29ubmVjdGVkIHRvIGEgdm9sdG1ldGVyIHRoYXQgc2hvd3MgYSBxdWVzdGlvbiBtYXJrIj4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgcng9IjEyIiBmaWxsPSIjZjRmN2ZiIi8+CiAgPGNsaXBQYXRoIGlkPSJjYXJkIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgcng9IjEyIi8+PC9jbGlwUGF0aD4KICA8ZyBjbGlwLXBhdGg9InVybCgjY2FyZCkiPgogIDxwYXRoIGQ9Ik0xMjAgMjYwUTExMCAyNTAgOTIgMjUwUTg4IDI3MCAxMDQgMjg0UTE0MCAzNjYgMjUwIDM2NlEzNjAgMzY2IDM5NiAyODRRNDE2IDI3OCA0MTQgMjU4UTM5OCAyNTIgMzg4IDI1NlEzNTIgMTcwIDI1MCAxNzBRMTUyIDE3MCAxMjAgMjYwWiIgZmlsbD0iI2YwZDM1YSIgc3Ryb2tlPSIjYzRhMjI3IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0xNjAgMjM2UTE4NCAyMDQgMjI0IDE5OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmJlZWIwIiBzdHJva2Utd2lkdGg9IjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxyZWN0IHg9IjE2OCIgeT0iMTEwIiB3aWR0aD0iMjYiIGhlaWdodD0iMTYwIiByeD0iMyIgZmlsbD0iIzlhYTNhZCIvPgogIDxyZWN0IHg9IjMwNiIgeT0iMTEwIiB3aWR0aD0iMjYiIGhlaWdodD0iMTYwIiByeD0iMyIgZmlsbD0iI2M0N2EzYSIvPgogIDx0ZXh0IHg9IjE4MSIgeT0iMzA4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+emluYzwvdGV4dD4KICA8dGV4dCB4PSIzMTkiIHk9IjMwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZmlsbD0iIzIyMiIgZm9udC13ZWlnaHQ9ImJvbGQiPmNvcHBlcjwvdGV4dD4KICA8cGF0aCBkPSJNMTgxIDExMFY4OEg1OTBWMTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTMxOSAxMTBWMTA0SDUzNlYxNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M4NDUyZiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cmVjdCB4PSI0ODAiIHk9IjE1MCIgd2lkdGg9IjE4MCIgaGVpZ2h0PSIyMDAiIHJ4PSIxNiIgZmlsbD0iIzFkMzU1NyIvPgogIDxyZWN0IHg9IjUwNCIgeT0iMTc0IiB3aWR0aD0iMTMyIiBoZWlnaHQ9Ijc0IiByeD0iNiIgZmlsbD0iI2U2ZWZlMCIvPgogIDx0ZXh0IHg9IjU3MCIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjM4IiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+PyBWPC90ZXh0PgogIDxjaXJjbGUgY3g9IjU3MCIgY3k9IjI5OCIgcj0iMzAiIGZpbGw9IiM5YWEzYWQiLz4KICA8cGF0aCBkPSJNNTcwIDI5OEw1ODYgMjc4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPC9nPgogIDx0ZXh0IHg9IjQwMCIgeT0iNDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiMyMjIiIGZvbnQtd2VpZ2h0PSJib2xkIj5XaGljaCB0d28gbWV0YWxzIGdpdmUgdGhlIGhpZ2hlc3Qgdm9sdGFnZT88L3RleHQ+Cjwvc3ZnPgo=" alt="A lemon with two metal electrodes" /></p>
 <p>A lemon, a nail of zinc and a coin of copper can light a small clock,
-if you put enough lemons in a row. Stevin Physics has an exercise about
-counting those lemons: <a href="https://github.com/markhm/stevin-physics">Charge a phone with
+if you put enough lemons in a row. JQuanta Physics has an exercise about
+counting those lemons: <a href="https://github.com/jquanta/jquanta-physics">Charge a phone with
 lemons</a>. Here you choose the metals.</p>
 <ul>
 <li><strong>Level:</strong> 2, from about 15 years old</li>
@@ -234,9 +234,9 @@ water.</li>
 <a href="../../drawing_a_chart.html"><code>SimpleChart</code></a>.</li>
 </ul>
 <p>Finished, or really stuck? There is a solution as well. Ask your
-parent or teacher: <a href="https://github.com/markhm/vant-hoff-chemistry#for-parents-and-teachers">this
+parent or teacher: <a href="https://github.com/jquanta/jquanta-chemistry#for-parents-and-teachers">this
 is where they find it</a>.</p>
 <p><strong>Next:</strong> <a href="../2_drop_by_drop/drop_by_drop.html">Drop by drop</a>.</p>
-<nav><a class="home" href="../../../../index.html">← Van &#39;t Hoff Chemistry</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Chemistry</a></nav>
 </body>
 </html>

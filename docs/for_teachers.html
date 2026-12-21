@@ -87,19 +87,19 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
 </style>
   <script>
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../index.html">← Van &#39;t Hoff Chemistry</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Chemistry</a></nav>
 <h1 id="for-teachers-choose-a-chemistry-exercise">For teachers: choose a
 chemistry exercise</h1>
 <p><strong>Ten exercises in which students discover chemistry by
 programming it. This page helps you choose one, prepare it and discuss
 it.</strong></p>
-<p><strong>Read first:</strong> <a href="https://markhm.github.io/docs/for_teachers.html">For teachers</a>
-tells you what is the same for every subject: how an exercise works, why
-Java checks the units, and what your school computers need.</p>
+<p><strong>Read first:</strong> <a href="https://jquanta.dev/docs/for_teachers.html">For teachers</a> tells
+you what is the same for every subject: how an exercise works, why Java
+checks the units, and what your school computers need.</p>
 <p><strong>On this page:</strong> <a href="#where-to-start">Where to
 start</a> · <a href="#choose-an-exercise">Choose an exercise</a> · <a href="#do-it-for-real">Do it for real</a> · <a href="#questions-to-discuss">Questions to discuss</a> · <a href="#solutions-and-tests">Solutions and tests</a></p>
 <h2 id="where-to-start">Where to start</h2>
@@ -294,17 +294,17 @@ percentages. How sure is the program?</li>
 name <code>solutions</code>. Students who download the project don&#39;t
 have them.</p>
 <ul>
-<li><a href="https://github.com/markhm/vant-hoff-chemistry/tree/solutions/exercises/src/main/java/jquanta/chemistry/exercises">See
+<li><a href="https://github.com/jquanta/jquanta-chemistry/tree/solutions/exercises/src/main/java/jquanta/chemistry/exercises">See
 the solutions</a>, in a folder for each level</li>
-<li><a href="https://github.com/markhm/vant-hoff-chemistry/tree/solutions/exercises/src/test/java/jquanta/chemistry/exercises">See
+<li><a href="https://github.com/jquanta/jquanta-chemistry/tree/solutions/exercises/src/test/java/jquanta/chemistry/exercises">See
 their tests</a>: on that branch, all tests are switched on</li>
-<li><a href="https://github.com/markhm/vant-hoff-chemistry/archive/refs/heads/solutions.zip">Download
+<li><a href="https://github.com/jquanta/jquanta-chemistry/archive/refs/heads/solutions.zip">Download
 everything with the solutions</a>, to run them yourself</li>
 </ul>
 <p>The starter tests of the first exercises are switched off, so
 students can switch them on themselves.</p>
-<p><a href="https://github.com/markhm/vant-hoff-chemistry#what-it-cannot-do">What
+<p><a href="https://github.com/jquanta/jquanta-chemistry#what-it-cannot-do">What
 it cannot do</a> lists the most important limits of the formulas.</p>
-<nav><a class="home" href="../index.html">← Van &#39;t Hoff Chemistry</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Chemistry</a></nav>
 </body>
 </html>

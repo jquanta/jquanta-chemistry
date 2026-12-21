@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Van 't Hoff Chemistry</title>
+  <title>JQuanta Chemistry</title>
   <meta name="description" content="Learn and play with chemistry, in Java. Exercises to discover chemistry and programming, and a library of formulas and the periodic table.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://markhm.github.io/vant-hoff-chemistry/">
-  <meta property="og:site_name" content="Van 't Hoff Chemistry">
-  <meta property="og:title" content="Van 't Hoff Chemistry: learn and play with chemistry, in Java">
+  <meta property="og:url" content="https://chemistry.jquanta.dev/">
+  <meta property="og:site_name" content="JQuanta Chemistry">
+  <meta property="og:title" content="JQuanta Chemistry: learn and play with chemistry, in Java">
   <meta property="og:description" content="Exercises to discover chemistry and programming, and a library of formulas. Free for everybody.">
-  <meta property="og:image" content="https://markhm.github.io/vant-hoff-chemistry/docs/preview.png">
+  <meta property="og:image" content="https://chemistry.jquanta.dev/docs/preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="627">
-  <meta property="og:image:alt" content="Van 't Hoff Chemistry, with a small periodic table">
+  <meta property="og:image:alt" content="JQuanta Chemistry, with a small periodic table">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="exercises/docs/exercise.css">
-  <link rel="stylesheet" href="https://markhm.github.io/shared/homepage.css">
-  <script src="https://markhm.github.io/shared/homepage.js" defer></script>
+  <link rel="stylesheet" href="https://jquanta.dev/shared/homepage.css">
+  <script src="https://jquanta.dev/shared/homepage.js" defer></script>
   <style>
     /* The colors of the picture. All other styling is shared with our other sites */
     .cell { fill: var(--box); stroke: var(--line); }
@@ -26,21 +26,21 @@
     .hot + text { fill: var(--bg); }
   </style>
   <script>
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<a class="up" href="https://markhm.github.io/">← All sciences</a>
+<a class="up" href="https://jquanta.dev/">← All sciences</a>
 <button class="theme" type="button" hidden></button>
 <main>
   <div class="hero">
     <div>
       <div class="name long">
-        <h1>Van 't Hoff Chemistry</h1>
+        <h1>JQuanta Chemistry</h1>
         <a class="stamp" href="#types"><strong>Strongly typed</strong> built on DJUnits</a>
       </div>
       <p class="lead"><strong>Learn and play with chemistry, in Java.</strong> Exercises to discover chemistry and programming, and a library of formulas that know a mole from a gram.</p>
-      <p class="go"><a class="main" href="exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.html">Start with exercise 1</a> <a href="https://github.com/markhm/vant-hoff-chemistry">See the code on GitHub</a></p>
+      <p class="go"><a class="main" href="exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.html">Start with exercise 1</a> <a href="https://github.com/jquanta/jquanta-chemistry">See the code on GitHub</a></p>
     </div>
     <figure>
       <svg viewBox="0 0 286 292" role="img" aria-labelledby="p"><title id="p">A part of the periodic table, with one column in color: helium, neon, argon, krypton, xenon and radon</title><rect class="cell" x="12.5" y="47" width="29" height="29" rx="4"/><text x="27.0" y="66">H</text><rect class="hot" x="244.5" y="47" width="29" height="29" rx="4"/><text x="259.0" y="66">He</text><rect class="cell" x="12.5" y="79" width="29" height="29" rx="4"/><text x="27.0" y="98">Li</text><rect class="cell" x="44.5" y="79" width="29" height="29" rx="4"/><text x="59.0" y="98">Be</text><rect class="cell" x="84.5" y="79" width="29" height="29" rx="4"/><text x="99.0" y="98">B</text><rect class="cell" x="116.5" y="79" width="29" height="29" rx="4"/><text x="131.0" y="98">C</text><rect class="cell" x="148.5" y="79" width="29" height="29" rx="4"/><text x="163.0" y="98">N</text><rect class="cell" x="180.5" y="79" width="29" height="29" rx="4"/><text x="195.0" y="98">O</text><rect class="cell" x="212.5" y="79" width="29" height="29" rx="4"/><text x="227.0" y="98">F</text><rect class="hot" x="244.5" y="79" width="29" height="29" rx="4"/><text x="259.0" y="98">Ne</text><rect class="cell" x="12.5" y="111" width="29" height="29" rx="4"/><text x="27.0" y="130">Na</text><rect class="cell" x="44.5" y="111" width="29" height="29" rx="4"/><text x="59.0" y="130">Mg</text><rect class="cell" x="84.5" y="111" width="29" height="29" rx="4"/><text x="99.0" y="130">Al</text><rect class="cell" x="116.5" y="111" width="29" height="29" rx="4"/><text x="131.0" y="130">Si</text><rect class="cell" x="148.5" y="111" width="29" height="29" rx="4"/><text x="163.0" y="130">P</text><rect class="cell" x="180.5" y="111" width="29" height="29" rx="4"/><text x="195.0" y="130">S</text><rect class="cell" x="212.5" y="111" width="29" height="29" rx="4"/><text x="227.0" y="130">Cl</text><rect class="hot" x="244.5" y="111" width="29" height="29" rx="4"/><text x="259.0" y="130">Ar</text><rect class="cell" x="12.5" y="143" width="29" height="29" rx="4"/><text x="27.0" y="162">K</text><rect class="cell" x="44.5" y="143" width="29" height="29" rx="4"/><text x="59.0" y="162">Ca</text><rect class="cell" x="84.5" y="143" width="29" height="29" rx="4"/><text x="99.0" y="162">Ga</text><rect class="cell" x="116.5" y="143" width="29" height="29" rx="4"/><text x="131.0" y="162">Ge</text><rect class="cell" x="148.5" y="143" width="29" height="29" rx="4"/><text x="163.0" y="162">As</text><rect class="cell" x="180.5" y="143" width="29" height="29" rx="4"/><text x="195.0" y="162">Se</text><rect class="cell" x="212.5" y="143" width="29" height="29" rx="4"/><text x="227.0" y="162">Br</text><rect class="hot" x="244.5" y="143" width="29" height="29" rx="4"/><text x="259.0" y="162">Kr</text><rect class="cell" x="12.5" y="175" width="29" height="29" rx="4"/><text x="27.0" y="194">Rb</text><rect class="cell" x="44.5" y="175" width="29" height="29" rx="4"/><text x="59.0" y="194">Sr</text><rect class="cell" x="84.5" y="175" width="29" height="29" rx="4"/><text x="99.0" y="194">In</text><rect class="cell" x="116.5" y="175" width="29" height="29" rx="4"/><text x="131.0" y="194">Sn</text><rect class="cell" x="148.5" y="175" width="29" height="29" rx="4"/><text x="163.0" y="194">Sb</text><rect class="cell" x="180.5" y="175" width="29" height="29" rx="4"/><text x="195.0" y="194">Te</text><rect class="cell" x="212.5" y="175" width="29" height="29" rx="4"/><text x="227.0" y="194">I</text><rect class="hot" x="244.5" y="175" width="29" height="29" rx="4"/><text x="259.0" y="194">Xe</text><rect class="cell" x="12.5" y="207" width="29" height="29" rx="4"/><text x="27.0" y="226">Cs</text><rect class="cell" x="44.5" y="207" width="29" height="29" rx="4"/><text x="59.0" y="226">Ba</text><rect class="cell" x="84.5" y="207" width="29" height="29" rx="4"/><text x="99.0" y="226">Tl</text><rect class="cell" x="116.5" y="207" width="29" height="29" rx="4"/><text x="131.0" y="226">Pb</text><rect class="cell" x="148.5" y="207" width="29" height="29" rx="4"/><text x="163.0" y="226">Bi</text><rect class="cell" x="180.5" y="207" width="29" height="29" rx="4"/><text x="195.0" y="226">Po</text><rect class="cell" x="212.5" y="207" width="29" height="29" rx="4"/><text x="227.0" y="226">At</text><rect class="hot" x="244.5" y="207" width="29" height="29" rx="4"/><text x="259.0" y="226">Rn</text><rect class="cell" x="12.5" y="239" width="29" height="29" rx="4"/><text x="27.0" y="258">Fr</text><rect class="cell" x="44.5" y="239" width="29" height="29" rx="4"/><text x="59.0" y="258">Ra</text><rect class="cell" x="84.5" y="239" width="29" height="29" rx="4"/><text x="99.0" y="258">Nh</text><rect class="cell" x="116.5" y="239" width="29" height="29" rx="4"/><text x="131.0" y="258">Fl</text><rect class="cell" x="148.5" y="239" width="29" height="29" rx="4"/><text x="163.0" y="258">Mc</text><rect class="cell" x="180.5" y="239" width="29" height="29" rx="4"/><text x="195.0" y="258">Lv</text><rect class="cell" x="212.5" y="239" width="29" height="29" rx="4"/><text x="227.0" y="258">Ts</text><rect class="cell" x="244.5" y="239" width="29" height="29" rx="4"/><text x="259.0" y="258">Og</text></svg>
@@ -67,7 +67,7 @@
     <div>
       <p>In most programs, a mass is just a number. If you add 5 grams to 3 liters, the computer says 8, and doesn’t complain.</p>
       <p>Here, <strong>every quantity has its own type</strong>, such as <code>Mass</code>, <code>AmountOfSubstance</code> and <code>Volume</code>. If you mix them up, your program doesn’t start.</p>
-      <p>This is the work of <a href="https://djunits.org/manual/">DJUnits</a>. Van 't Hoff Chemistry is built on it, and adds the periodic table, the formulas and the exercises.</p>
+      <p>This is the work of <a href="https://djunits.org/manual/">DJUnits</a>. JQuanta Chemistry is built on it, and adds the periodic table, the formulas and the exercises.</p>
     </div>
     <pre><code>MolarMass water = Formula.of("H2O").molarMass();
 AmountOfSubstance twoMoles = new AmountOfSubstance(
@@ -135,8 +135,8 @@ chart.show();</code></pre>
 
   <h2 id="start">Getting started</h2>
   <div class="text">
-    <p>All you need is a computer, and everything is free. <a href="https://markhm.github.io/docs/getting_started.html">Getting started</a> shows you step by step how to install Java and run your first program.</p>
-    <p>Do you have Java 25 already? <a href="https://github.com/markhm/vant-hoff-chemistry/archive/refs/heads/master.zip">Download everything</a> and begin with <a href="exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.html">What are you made of?</a>.</p>
+    <p>All you need is a computer, and everything is free. <a href="https://jquanta.dev/docs/getting_started.html">Getting started</a> shows you step by step how to install Java and run your first program.</p>
+    <p>Do you have Java 25 already? <a href="https://github.com/jquanta/jquanta-chemistry/archive/refs/heads/master.zip">Download everything</a> and begin with <a href="exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.html">What are you made of?</a>.</p>
   </div>
 
   <h2 id="library">The library</h2>
@@ -171,6 +171,6 @@ System.out.println(mass.format(Mass.Unit.g));</code></pre>
     <p>He wanted chemistry to be something you can calculate. That is what this library is about as well.</p>
   </div>
 </main>
-<footer>Part of <a href="https://markhm.github.io/">Learn and play with science, in Java</a>, together with <a href="https://markhm.github.io/stevin-physics/">Stevin Physics</a>, <a href="https://markhm.github.io/van-leeuwenhoek-biology/">Van Leeuwenhoek Biology</a> and <a href="https://markhm.github.io/huygens-maths/">Huygens Maths</a>.<br> Made by <a href="https://github.com/markhm">Mark Hissink Muller</a> and <a href="https://claude.com/claude-code">Claude Code</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors. <a href="docs/credits.html">Thanks and sources</a>.<br> Free to use, change and share under the <a href="https://github.com/markhm/vant-hoff-chemistry/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
+<footer>Part of <a href="https://jquanta.dev/">Learn and play with science, in Java</a>, together with <a href="https://physics.jquanta.dev/">JQuanta Physics</a>, <a href="https://biology.jquanta.dev/">JQuanta Biology</a> and <a href="https://maths.jquanta.dev/">JQuanta Maths</a>.<br> Made by <a href="https://github.com/markhm">Mark Hissink Muller</a> and <a href="https://claude.com/claude-code">Claude Code</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors. <a href="docs/credits.html">Thanks and sources</a>.<br> Free to use, change and share under the <a href="https://github.com/jquanta/jquanta-chemistry/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
 </body>
 </html>

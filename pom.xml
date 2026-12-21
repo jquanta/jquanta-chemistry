@@ -8,9 +8,9 @@
     <version>1.0.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
-    <name>Van 't Hoff Chemistry</name>
+    <name>JQuanta Chemistry</name>
     <description>Learn and play with chemistry, in Java. Exercises to discover chemistry and programming, and a library of formulas and the periodic table.</description>
-    <url>https://github.com/markhm/vant-hoff-chemistry</url>
+    <url>https://github.com/jquanta/jquanta-chemistry</url>
 
     <licenses>
         <license>
@@ -28,9 +28,9 @@
     </developers>
 
     <scm>
-        <url>https://github.com/markhm/vant-hoff-chemistry</url>
-        <connection>scm:git:https://github.com/markhm/vant-hoff-chemistry.git</connection>
-        <developerConnection>scm:git:https://github.com/markhm/vant-hoff-chemistry.git</developerConnection>
+        <url>https://github.com/jquanta/jquanta-chemistry</url>
+        <connection>scm:git:https://github.com/jquanta/jquanta-chemistry.git</connection>
+        <developerConnection>scm:git:https://github.com/jquanta/jquanta-chemistry.git</developerConnection>
     </scm>
 
     <modules>

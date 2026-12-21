@@ -10,7 +10,7 @@
     </parent>
 
     <artifactId>jquanta-chemistry</artifactId>
-    <name>Van 't Hoff Chemistry - library</name>
+    <name>JQuanta Chemistry - library</name>
     <description>Chemistry formulas and the periodic table, with units that Java can check, on top of DJUnits.</description>
 
     <dependencies>

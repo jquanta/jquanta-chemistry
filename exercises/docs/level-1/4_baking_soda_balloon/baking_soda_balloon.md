@@ -68,6 +68,6 @@ About 3.5 g of baking soda, and about 50 mL of vinegar.
 - How much baking soda do you need for a balloon of 2 liters?
 - If you use only 20 mL of vinegar, how large can the balloon become?
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/vant-hoff-chemistry#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-chemistry#for-parents-and-teachers).
 
 Next exercise: [The better lemon battery](../../level-2/1_the_better_lemon_battery/the_better_lemon_battery.md)
