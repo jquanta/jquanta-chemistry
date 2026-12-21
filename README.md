@@ -24,9 +24,9 @@ In school chemistry, the hard part is often not the reaction. It is the conversi
 
 A mistake such as multiplying a mass by a volume no longer compiles. And `molarMass.multiply(moles)` returns a `Mass`, not a nameless number.
 
-### Who was Van 't Hoff?
+### What did Jacobus van 't Hoff do for chemistry?
 
-Jacobus Henricus van 't Hoff (1852-1911) was a Dutch chemist. He explained how atoms sit in space, how reactions speed up when it gets warmer, and how dissolved particles pull on water. In 1901 he received the first Nobel Prize in Chemistry. He wanted chemistry to be something you can calculate, not only something you can watch. That is what this library is about as well.
+Jacobus van 't Hoff (1852-1911) was a Dutch chemist. He showed that chemistry is something you can imagine and calculate, not only something you can watch. He explained how the atoms around a carbon atom sit in space, and how much faster a reaction goes when it gets warmer. He also discovered that a little sugar in water follows almost the same law as a gas: pV = nRT. You use the law for gases yourself in the exercise Baking soda balloon. In 1901, he received the very first Nobel Prize in Chemistry.
 
 ## Getting started
 
