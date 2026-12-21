@@ -7,17 +7,17 @@
 <rect x="40" y="58" width="540" height="110" rx="10" fill="#fdeee6" stroke="#c8452f" stroke-width="2"/>
 <text x="58" y="92" font-size="20" font-weight="bold" fill="#222">The exercises</text>
 <text x="58" y="121" font-size="16" fill="#222">What are you made of?, Drop by drop, Breathing on Mars</text>
-<text x="58" y="148" font-size="15" fill="#57606a" font-family="Menlo, Consolas, monospace">vanthoff.exercises</text>
+<text x="58" y="148" font-size="15" fill="#57606a" font-family="Menlo, Consolas, monospace">jquanta.chemistry.exercises</text>
 <rect x="620" y="58" width="540" height="110" rx="10" fill="#fdeee6" stroke="#c8452f" stroke-width="2"/>
 <text x="638" y="92" font-size="20" font-weight="bold" fill="#222">The examples</text>
 <text x="638" y="121" font-size="16" fill="#222">EverydayChemistry</text>
-<text x="638" y="148" font-size="15" fill="#57606a" font-family="Menlo, Consolas, monospace">vanthoff.exercises.examples</text>
+<text x="638" y="148" font-size="15" fill="#57606a" font-family="Menlo, Consolas, monospace">jquanta.chemistry.exercises.examples</text>
 <text x="40" y="220" font-size="16" font-weight="bold" fill="#57606a">BUILDING BLOCKS: know how it works</text>
 <rect x="40" y="240" width="820" height="500" rx="10" fill="#e8f1fb" stroke="#1f5fa8" stroke-width="2"/>
 <text x="60" y="274" font-size="22" font-weight="bold" fill="#222">The library</text>
 <rect x="196" y="253" width="250" height="28" rx="14" fill="#1f5fa8"/>
 <text x="321" y="272" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">lib: the chemistry formulas</text>
-<text x="840" y="274" font-size="15" fill="#57606a" text-anchor="end" font-family="Menlo, Consolas, monospace">vanthoff.chemistry</text>
+<text x="840" y="274" font-size="15" fill="#57606a" text-anchor="end" font-family="Menlo, Consolas, monospace">jquanta.chemistry</text>
 <text x="60" y="310" font-size="15" font-weight="bold" fill="#57606a" font-family="Menlo, Consolas, monospace">formula modules</text>
 <rect x="60" y="322" width="150" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
 <text x="71" y="351" font-size="16" font-weight="bold" fill="#222">Stoichiometry</text>
@@ -69,7 +69,7 @@
 <rect x="900" y="300" width="260" height="120" rx="10" fill="#e8f1fb" stroke="#1f5fa8" stroke-width="2"/>
 <text x="918" y="344" font-size="20" font-weight="bold" fill="#222">SimpleChart</text>
 <text x="918" y="376" font-size="16" fill="#222">Show it in three steps</text>
-<text x="918" y="400" font-size="15" fill="#57606a" font-family="Menlo, Consolas, monospace">vanthoff.charts</text>
+<text x="918" y="400" font-size="15" fill="#57606a" font-family="Menlo, Consolas, monospace">jquanta.common.charts</text>
 <rect x="900" y="480" width="260" height="110" rx="10" fill="#eceef1" stroke="#6b7280" stroke-width="2"/>
 <text x="918" y="524" font-size="20" font-weight="bold" fill="#222">JFreeChart</text>
 <text x="918" y="556" font-size="16" fill="#222">Knows all about charts</text>

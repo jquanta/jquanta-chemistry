@@ -66,8 +66,8 @@
 
 The complete programs are on a separate branch on GitHub, with the name `solutions`. Students who download the project don't have them.
 
-- [See the solutions](https://github.com/markhm/vant-hoff-chemistry/tree/solutions/exercises/src/main/java/vanthoff/exercises), in a folder for each level
-- [See their tests](https://github.com/markhm/vant-hoff-chemistry/tree/solutions/exercises/src/test/java/vanthoff/exercises): on that branch, all tests are switched on
+- [See the solutions](https://github.com/markhm/vant-hoff-chemistry/tree/solutions/exercises/src/main/java/jquanta/chemistry/exercises), in a folder for each level
+- [See their tests](https://github.com/markhm/vant-hoff-chemistry/tree/solutions/exercises/src/test/java/jquanta/chemistry/exercises): on that branch, all tests are switched on
 - [Download everything with the solutions](https://github.com/markhm/vant-hoff-chemistry/archive/refs/heads/solutions.zip), to run them yourself
 
 The starter tests of the first exercises are switched off, so students can switch them on themselves.

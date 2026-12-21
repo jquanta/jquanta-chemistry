@@ -8,10 +8,10 @@ There are layers. A layer never uses the ones above it.
 
 | Layer | What it knows | Where it lives |
 |---|---|---|
-| **Programs** | The question, such as "How much carbon dioxide comes out of 37 kg of petrol?" | `vanthoff.exercises` |
-| **Formula modules** | Stoichiometry, gases, solutions, heat and electrochemistry | `vanthoff.chemistry.stoichiometry` and its neighbours |
+| **Programs** | The question, such as "How much carbon dioxide comes out of 37 kg of petrol?" | `jquanta.chemistry.exercises` |
+| **Formula modules** | Stoichiometry, gases, solutions, heat and electrochemistry | `jquanta.chemistry.stoichiometry` and its neighbours |
 | **Chemical model** | Elements, formulas, samples, solutions and reactions | `elements`, `formula`, `matter`, `reaction` |
-| **Chemistry quantities** | Molar mass, concentration, molar energy and pH | `vanthoff.chemistry.quantities` |
+| **Chemistry quantities** | Molar mass, concentration, molar energy and pH | `jquanta.chemistry.quantities` |
 | **Foundation** | What a mass is, and that a mass divided by a molar mass is an amount of substance | The DJUnits library |
 
 The first exercises of level 1 can already use `Element` and `Formula`. Finding the calculation is still the exercise.
@@ -51,17 +51,19 @@ Java can't catch everything:
 
 ## Adding a formula
 
-1. Choose the class it belongs to, or make a new one in a package of `vanthoff.chemistry`.
+1. Choose the class it belongs to, or make a new one in a package of `jquanta.chemistry`.
 2. Let it take quantities and return a quantity.
 3. Write the formula in the comment, and say when it does not work.
 4. Test it with an answer that you calculated by hand.
 
 ## Two modules
 
-- **`lib`** is the library. It needs nothing but DJUnits. For Maven, its name is `vant-hoff-chemistry`.
-- **`exercises`** has the exercises, the examples and `SimpleChart`. It needs the library and JFreeChart.
+- **`lib`** is the library. It needs nothing but DJUnits. For Maven, its name is `jquanta-chemistry`.
+- **`exercises`** has the exercises and the examples. It needs the library and `jquanta-common`.
 
-So you can use the formulas in your own program, without getting the charts and the exercises too.
+`SimpleChart` is not in this project. It is in `jquanta-common`, so that all subjects can use it. JFreeChart comes with it, and Maven downloads both.
+
+So you can use the formulas in your own program, without getting the charts and the exercises too. That is why `lib` does not use `jquanta-common`.
 
 ## Packages
 
