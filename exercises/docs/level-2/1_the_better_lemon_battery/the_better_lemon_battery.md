@@ -4,7 +4,7 @@
 
 ![A lemon with two metal electrodes](lemon.svg)
 
-A lemon, a nail of zinc and a coin of copper can light a small clock, if you put enough lemons in a row. Stevin Physics has an exercise about counting those lemons: [Charge a phone with lemons](https://github.com/markhm/stevin-physics). Here you choose the metals.
+A lemon, a nail of zinc and a coin of copper can light a small clock, if you put enough lemons in a row. JQuanta Physics has an exercise about counting those lemons: [Charge a phone with lemons](https://github.com/jquanta/jquanta-physics). Here you choose the metals.
 
 - **Level:** 2, from about 15 years old
 - **Chemistry:** standard electrode potentials, galvanic cells
@@ -75,6 +75,6 @@ Gold is heavy and expensive. Lithium is light. A battery has to be small, light 
 - Which pair of *kitchen* metals gives the highest voltage? Leave lithium, potassium, calcium and sodium out: they react with water.
 - Draw a chart of the voltage of zinc against every other metal, with [`SimpleChart`](../../drawing_a_chart.md).
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/vant-hoff-chemistry#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-chemistry#for-parents-and-teachers).
 
 **Next:** [Drop by drop](../2_drop_by_drop/drop_by_drop.md).

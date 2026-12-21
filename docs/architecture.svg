@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 980" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
-<title id="t">How Van 't Hoff Chemistry is built</title>
+<title id="t">How JQuanta Chemistry is built</title>
 <desc id="d">Layers. At the top the exercises and examples. In the middle the chemistry library and SimpleChart. At the bottom DJUnits.</desc>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#444"/></marker></defs>
 <rect width="1200" height="980" rx="12" fill="#f4f7fb"/>

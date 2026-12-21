@@ -37,7 +37,7 @@ A molar mass times an amount of substance is a mass. If you mix up a mass and a 
 
 ## Before you start
 
-Is Java not on your computer yet? Then do [Getting started](https://markhm.github.io/docs/getting_started.html) first.
+Is Java not on your computer yet? Then do [Getting started](https://jquanta.dev/docs/getting_started.html) first.
 
 1. Open `exercises/src/main/java/jquanta/chemistry/exercises/level1/WhatAreYouMadeOf.java` in IntelliJ.
 2. Click the green triangle next to `main` to run it.
@@ -118,6 +118,6 @@ Remove the line again when you are done. You will also need `import org.djunits.
 - How many oxygen atoms are in a 50 kg body? Oxygen is heavier than carbon, so one mole of oxygen atoms weighs more.
 - Your body is not only oxygen, carbon and hydrogen. About 3% is nitrogen. How many kilograms is that?
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/vant-hoff-chemistry#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-chemistry#for-parents-and-teachers).
 
 Next exercise: [Search the periodic table](../2_search_the_periodic_table/search_the_periodic_table.md)

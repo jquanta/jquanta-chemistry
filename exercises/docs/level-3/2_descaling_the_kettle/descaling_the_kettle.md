@@ -54,4 +54,4 @@ More than a liter of gas. That is why a kettle foams when you descale it.
 - What if the kettle has 12 g of scale?
 - What if you use a stronger descaler of 1.5 mol/L? How much less liquid do you need?
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/vant-hoff-chemistry#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-chemistry#for-parents-and-teachers).

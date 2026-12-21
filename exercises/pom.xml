@@ -10,7 +10,7 @@
     </parent>
 
     <artifactId>jquanta-chemistry-exercises</artifactId>
-    <name>Van 't Hoff Chemistry - exercises</name>
+    <name>JQuanta Chemistry - exercises</name>
     <description>Exercises and examples to discover chemistry and Java.</description>
 
     <dependencies>

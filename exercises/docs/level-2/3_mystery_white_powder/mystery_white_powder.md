@@ -59,6 +59,6 @@ Loop over the four compounds. For each one, calculate the error. Keep the compou
 - What happens if the lab swaps two numbers by accident? Does your program still give the right powder?
 - Add washing soda, Na2CO3, as a fifth candidate. Which lab row would then become harder?
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/vant-hoff-chemistry#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-chemistry#for-parents-and-teachers).
 
 **Next:** [Instant cold pack](../4_instant_cold_pack/instant_cold_pack.md).

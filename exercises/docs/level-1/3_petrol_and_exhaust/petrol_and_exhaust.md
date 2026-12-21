@@ -61,6 +61,6 @@ The answer is about 114 kg. The extra 77 kg is oxygen from the air. The water in
 - How many kilograms of oxygen does the engine take from the air to burn 37 kg of octane?
 - How many kilograms of water come out of the exhaust?
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/vant-hoff-chemistry#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-chemistry#for-parents-and-teachers).
 
 Next exercise: [Inflate a balloon with baking soda](../4_baking_soda_balloon/baking_soda_balloon.md)

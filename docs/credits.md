@@ -1,12 +1,12 @@
 # Thanks and sources
 
-Van 't Hoff Chemistry stands on the work of others. These are the people and projects that we thank, and the sources that we used.
+JQuanta Chemistry stands on the work of others. These are the people and projects that we thank, and the sources that we used.
 
 ## DJUnits
 
 **By Alexander Verbraeck, Peter Knoppers and Wouter Schakel, at Delft University of Technology.**
 
-Without DJUnits, there would be no Van 't Hoff Chemistry. It knows what a mass is, and that a mass divided by a molar mass is an amount of substance.
+Without DJUnits, there would be no JQuanta Chemistry. It knows what a mass is, and that a mass divided by a molar mass is an amount of substance.
 
 - Website: [djunits.org](https://djunits.org/manual/)
 - Version that we use: 6.1.0
@@ -40,10 +40,10 @@ JFreeChart draws all our charts. `SimpleChart` is only a small layer on top.
 - **Cold pack:** the enthalpy of solution of ammonium nitrate, about +25.7 kJ/mol.
 - **Mars breathing:** about 0.84 kg of oxygen per person per day, a rounded resting value.
 
-## Our name
+## Jacobus van 't Hoff
 
 Jacobus Henricus van 't Hoff (1852-1911) received the first Nobel Prize in Chemistry. Read more about [his life](https://en.wikipedia.org/wiki/Jacobus_Henricus_van_%27t_Hoff).
 
 ## Siblings
 
-This library has three siblings, [Stevin Physics](https://markhm.github.io/stevin-physics/), [Van Leeuwenhoek Biology](https://markhm.github.io/van-leeuwenhoek-biology/) and [Huygens Maths](https://markhm.github.io/huygens-maths/). All of them use Java 25, and have the same way of teaching: questions first. They also share `SimpleChart`, which was first made for Stevin Physics.
+This library has three siblings, [JQuanta Physics](https://physics.jquanta.dev/), [JQuanta Biology](https://biology.jquanta.dev/) and [JQuanta Maths](https://maths.jquanta.dev/). All of them use Java 25, and have the same way of teaching: questions first. They also share `SimpleChart`, which was first made for JQuanta Physics.

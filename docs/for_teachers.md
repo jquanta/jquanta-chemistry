@@ -2,7 +2,7 @@
 
 **Ten exercises in which students discover chemistry by programming it. This page helps you choose one, prepare it and discuss it.**
 
-**Read first:** [For teachers](https://markhm.github.io/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
+**Read first:** [For teachers](https://jquanta.dev/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
 **On this page:** [Where to start](#where-to-start) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [Solutions and tests](#solutions-and-tests)
 
@@ -66,10 +66,10 @@
 
 The complete programs are on a separate branch on GitHub, with the name `solutions`. Students who download the project don't have them.
 
-- [See the solutions](https://github.com/markhm/vant-hoff-chemistry/tree/solutions/exercises/src/main/java/jquanta/chemistry/exercises), in a folder for each level
-- [See their tests](https://github.com/markhm/vant-hoff-chemistry/tree/solutions/exercises/src/test/java/jquanta/chemistry/exercises): on that branch, all tests are switched on
-- [Download everything with the solutions](https://github.com/markhm/vant-hoff-chemistry/archive/refs/heads/solutions.zip), to run them yourself
+- [See the solutions](https://github.com/jquanta/jquanta-chemistry/tree/solutions/exercises/src/main/java/jquanta/chemistry/exercises), in a folder for each level
+- [See their tests](https://github.com/jquanta/jquanta-chemistry/tree/solutions/exercises/src/test/java/jquanta/chemistry/exercises): on that branch, all tests are switched on
+- [Download everything with the solutions](https://github.com/jquanta/jquanta-chemistry/archive/refs/heads/solutions.zip), to run them yourself
 
 The starter tests of the first exercises are switched off, so students can switch them on themselves.
 
-[What it cannot do](https://github.com/markhm/vant-hoff-chemistry#what-it-cannot-do) lists the most important limits of the formulas.
+[What it cannot do](https://github.com/jquanta/jquanta-chemistry#what-it-cannot-do) lists the most important limits of the formulas.

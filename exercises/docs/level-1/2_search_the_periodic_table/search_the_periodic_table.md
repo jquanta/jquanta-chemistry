@@ -76,6 +76,6 @@ Lithium, sodium and potassium. Rubidium and caesium float as well, but they are 
 - Which elements are gases at room temperature? An element is a gas if it has already boiled.
 - Which element has the highest melting point in our table? Skip the ones we don't know.
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/vant-hoff-chemistry#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-chemistry#for-parents-and-teachers).
 
 Next exercise: [A tank of petrol vs. its exhaust](../3_petrol_and_exhaust/petrol_and_exhaust.md)

@@ -1,4 +1,4 @@
-# Van 't Hoff Chemistry
+# JQuanta Chemistry
 
 **Learn and play with chemistry, in Java.** Exercises to discover chemistry and programming, and a library of formulas that know a mole from a gram.
 
@@ -10,9 +10,9 @@ System.out.println(mass.format(Mass.Unit.g)); // how heavy two moles of water ar
 
 The formulas are easy to read, and you can try them in a few lines. They are made for learning.
 
-Part of [Learn and play with science, in Java](https://markhm.github.io/), together with [Stevin Physics](https://markhm.github.io/stevin-physics/), [Van Leeuwenhoek Biology](https://markhm.github.io/van-leeuwenhoek-biology/) and [Huygens Maths](https://markhm.github.io/huygens-maths/). All of them are strongly typed, and use Java 25.
+Part of [Learn and play with science, in Java](https://jquanta.dev/), together with [JQuanta Physics](https://physics.jquanta.dev/), [JQuanta Biology](https://biology.jquanta.dev/) and [JQuanta Maths](https://maths.jquanta.dev/). All of them are strongly typed, and use Java 25.
 
-The code is at [github.com/markhm/vant-hoff-chemistry](https://github.com/markhm/vant-hoff-chemistry). The website is [markhm.github.io/vant-hoff-chemistry](https://markhm.github.io/vant-hoff-chemistry/).
+The code is at [github.com/jquanta/jquanta-chemistry](https://github.com/jquanta/jquanta-chemistry). The website is [chemistry.jquanta.dev](https://chemistry.jquanta.dev/).
 
 **Contents:** [Background](#background) · [Getting started](#getting-started) · [What is in the library](#what-is-in-the-library) · [Concepts](#concepts) · [Architecture](#architecture) · [Examples](#examples) · [Exercises](#exercises) · [What it cannot do](#what-it-cannot-do)
 
@@ -24,13 +24,13 @@ In school chemistry, the hard part is often not the reaction. It is the conversi
 
 A mistake such as multiplying a mass by a volume no longer compiles. And `molarMass.multiply(moles)` returns a `Mass`, not a nameless number.
 
-### Why Van 't Hoff?
+### Who was Van 't Hoff?
 
 Jacobus Henricus van 't Hoff (1852-1911) was a Dutch chemist. He explained how atoms sit in space, how reactions speed up when it gets warmer, and how dissolved particles pull on water. In 1901 he received the first Nobel Prize in Chemistry. He wanted chemistry to be something you can calculate, not only something you can watch. That is what this library is about as well.
 
 ## Getting started
 
-**New to Java?** [Getting started](https://markhm.github.io/docs/getting_started.html) shows you step by step how to install everything and run your first program.
+**New to Java?** [Getting started](https://jquanta.dev/docs/getting_started.html) shows you step by step how to install everything and run your first program.
 
 You need Java 25 or newer, and [Maven](https://maven.apache.org/). For the exercises, download this repository and open it in your IDE, for example IntelliJ IDEA. There are two parts:
 
@@ -163,7 +163,7 @@ The exercises are written in Markdown. After changing one, or a page in `docs`, 
 
 [For teachers](./docs/for_teachers.md) helps you to choose an exercise, prepare it and discuss it.
 
-There is a solution for every exercise. To make cheating a bit less easy, they are not in this download, but on a separate branch: [`solutions`](https://github.com/markhm/vant-hoff-chemistry/tree/solutions/exercises/src/main/java/jquanta/chemistry/exercises).
+There is a solution for every exercise. To make cheating a bit less easy, they are not in this download, but on a separate branch: [`solutions`](https://github.com/jquanta/jquanta-chemistry/tree/solutions/exercises/src/main/java/jquanta/chemistry/exercises).
 
 ## What it cannot do
 
@@ -174,9 +174,9 @@ There is a solution for every exercise. To make cheating a bit less easy, they a
 
 ## Thanks and sources
 
-Made as a sibling of Stevin Physics, in the same spirit: chemistry for everybody, in a language that a computer can check.
+Made as a sibling of JQuanta Physics, in the same spirit: chemistry for everybody, in a language that a computer can check.
 
-Van 't Hoff Chemistry is built on [DJUnits](https://djunits.org/manual/) by Alexander Verbraeck, Peter Knoppers and Wouter Schakel, and draws its charts with [JFreeChart](https://www.jfree.org/jfreechart/). [Thanks and sources](./docs/credits.md) has the licenses and the origin of the numbers.
+JQuanta Chemistry is built on [DJUnits](https://djunits.org/manual/) by Alexander Verbraeck, Peter Knoppers and Wouter Schakel, and draws its charts with [JFreeChart](https://www.jfree.org/jfreechart/). [Thanks and sources](./docs/credits.md) has the licenses and the origin of the numbers.
 
 ## License
 
