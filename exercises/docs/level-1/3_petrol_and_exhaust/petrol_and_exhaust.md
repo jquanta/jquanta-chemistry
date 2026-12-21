@@ -25,7 +25,7 @@ Mass is conserved. If 37 kg of octane burns, the carbon dioxide plus the water w
 
 ## Before you start
 
-1. Open `exercises/src/main/java/vanthoff/exercises/level1/PetrolAndExhaust.java`.
+1. Open `exercises/src/main/java/jquanta/chemistry/exercises/level1/PetrolAndExhaust.java`.
 2. Run it. Both answers are still `null`.
 
 ## Step 1: balance the reaction

@@ -8,16 +8,16 @@ A chart often shows you more than a list of numbers. With `SimpleChart` you can 
 
 ## Try it
 
-Make a new class `ChartExample` in `exercises/src/main/java/vanthoff/exercises`, copy this into it, and run it:
+Make a new class `ChartExample` in `exercises/src/main/java/jquanta/chemistry/exercises`, copy this into it, and run it:
 
 ```java
-package vanthoff.exercises;
+package jquanta.chemistry.exercises;
 
+import jquanta.chemistry.elements.Element;
+import jquanta.common.charts.SimpleChart;
 import org.djunits.quantity.Dimensionless;
 import org.djunits.quantity.Temperature;
 import org.djunits.unit.Unitless;
-import vanthoff.charts.SimpleChart;
-import vanthoff.chemistry.elements.Element;
 
 public class ChartExample {
 

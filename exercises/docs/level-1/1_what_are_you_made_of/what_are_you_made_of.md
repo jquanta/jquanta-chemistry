@@ -39,7 +39,7 @@ A molar mass times an amount of substance is a mass. If you mix up a mass and a 
 
 Is Java not on your computer yet? Then do [Getting started](https://markhm.github.io/docs/getting_started.html) first.
 
-1. Open `exercises/src/main/java/vanthoff/exercises/level1/WhatAreYouMadeOf.java` in IntelliJ.
+1. Open `exercises/src/main/java/jquanta/chemistry/exercises/level1/WhatAreYouMadeOf.java` in IntelliJ.
 2. Click the green triangle next to `main` to run it.
 
 You see this:
@@ -53,7 +53,7 @@ That is 0.0 carbon atoms
 
 `null` means "nothing". The methods don't calculate anything yet. That is your job.
 
-There is also a file with tests: `exercises/src/test/java/vanthoff/exercises/level1/WhatAreYouMadeOfTest.java`. A test checks whether your method gives the right answer. The tests are still switched off.
+There is also a file with tests: `exercises/src/test/java/jquanta/chemistry/exercises/level1/WhatAreYouMadeOfTest.java`. A test checks whether your method gives the right answer. The tests are still switched off.
 
 ## Step 1: how many kilograms?
 

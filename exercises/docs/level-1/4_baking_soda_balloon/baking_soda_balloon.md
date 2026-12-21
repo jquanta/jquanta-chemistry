@@ -29,7 +29,7 @@ A gas fills a volume that depends on the pressure and the temperature. The ideal
 
 ## Before you start
 
-1. Open `exercises/src/main/java/vanthoff/exercises/level1/BakingSodaBalloon.java`.
+1. Open `exercises/src/main/java/jquanta/chemistry/exercises/level1/BakingSodaBalloon.java`.
 2. Run it. Both answers are still `null`.
 
 ## Step 1: how much gas is 1 liter?

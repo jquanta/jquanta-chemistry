@@ -4,12 +4,12 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>io.github.markhm</groupId>
-        <artifactId>vant-hoff-chemistry-parent</artifactId>
+        <groupId>dev.jquanta</groupId>
+        <artifactId>jquanta-chemistry-parent</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
 
-    <artifactId>vant-hoff-chemistry</artifactId>
+    <artifactId>jquanta-chemistry</artifactId>
     <name>Van 't Hoff Chemistry - library</name>
     <description>Chemistry formulas and the periodic table, with units that Java can check, on top of DJUnits.</description>
 

@@ -23,7 +23,7 @@ The densest metal in our table is osmium: 22.59 g/cm³. A cube of osmium the siz
 
 ## Before you start
 
-1. Open `exercises/src/main/java/vanthoff/exercises/level1/SearchThePeriodicTable.java`.
+1. Open `exercises/src/main/java/jquanta/chemistry/exercises/level1/SearchThePeriodicTable.java`.
 2. Run it. The lists are still empty, and the densest metal is `null`.
 
 There is a test file as well: `SearchThePeriodicTableTest.java`. Switch a test on when you start a step.

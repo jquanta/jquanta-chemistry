@@ -37,9 +37,9 @@ You need Java 25 or newer, and [Maven](https://maven.apache.org/). For the exerc
 | Folder | What it is |
 |---|---|
 | [`lib`](./lib) | The library. It needs nothing but DJUnits |
-| [`exercises`](./exercises) | The exercises and examples, with `SimpleChart` to draw charts |
+| [`exercises`](./exercises) | The exercises and examples. They use `SimpleChart` to draw charts |
 
-- Run [`EverydayChemistry`](./exercises/src/main/java/vanthoff/exercises/examples/EverydayChemistry.java) to see what the library can do.
+- Run [`EverydayChemistry`](./exercises/src/main/java/jquanta/chemistry/exercises/examples/EverydayChemistry.java) to see what the library can do.
 - Run `mvn test` to check that everything works. A few tests are skipped: they belong to the exercises, and are for you to switch on.
 - Then start with the first [exercise](#exercises).
 
@@ -47,15 +47,15 @@ To use only the library, in your own program, add this to your `pom.xml` once it
 
 ```xml
 <dependency>
-    <groupId>io.github.markhm</groupId>
-    <artifactId>vant-hoff-chemistry</artifactId>
+    <groupId>dev.jquanta</groupId>
+    <artifactId>jquanta-chemistry</artifactId>
     <version>1.0.0-SNAPSHOT</version>
 </dependency>
 ```
 
 ## What is in the library
 
-Every subject has its own package in `vanthoff.chemistry`.
+Every subject has its own package in `jquanta.chemistry`.
 
 | Package | Class | What you can calculate |
 |---|---|---|
@@ -76,7 +76,7 @@ Every subject has its own package in `vanthoff.chemistry`.
 | `thermochemistry` | `Thermochemistry` | `q = m c ΔT` and reaction enthalpy |
 | `electrochemistry` | `Electrochemistry` | Cell voltage, electrode potentials and Faraday's law |
 
-`vanthoff.chemistry.ChemicalConstants` has the constants that DJUnits does not have, such as Faraday's constant written as a charge per mole.
+`jquanta.chemistry.ChemicalConstants` has the constants that DJUnits does not have, such as Faraday's constant written as a charge per mole.
 
 ## Concepts
 
@@ -122,7 +122,7 @@ AmountOfSubstance gas = GasLaws.amount(new Pressure(1, Pressure.Unit.atm),
         new Volume(1, Volume.Unit.L), new Temperature(20, Temperature.Unit.degC));
 ```
 
-[`EverydayChemistry`](./exercises/src/main/java/vanthoff/exercises/examples/EverydayChemistry.java) puts several of these together, and draws the melting points of the first 20 elements.
+[`EverydayChemistry`](./exercises/src/main/java/jquanta/chemistry/exercises/examples/EverydayChemistry.java) puts several of these together, and draws the melting points of the first 20 elements.
 
 ## Exercises
 
@@ -163,7 +163,7 @@ The exercises are written in Markdown. After changing one, or a page in `docs`, 
 
 [For teachers](./docs/for_teachers.md) helps you to choose an exercise, prepare it and discuss it.
 
-There is a solution for every exercise. To make cheating a bit less easy, they are not in this download, but on a separate branch: [`solutions`](https://github.com/markhm/vant-hoff-chemistry/tree/solutions/exercises/src/main/java/vanthoff/exercises).
+There is a solution for every exercise. To make cheating a bit less easy, they are not in this download, but on a separate branch: [`solutions`](https://github.com/markhm/vant-hoff-chemistry/tree/solutions/exercises/src/main/java/jquanta/chemistry/exercises).
 
 ## What it cannot do
 
