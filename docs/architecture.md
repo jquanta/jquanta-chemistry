@@ -1,10 +1,12 @@
-# The architecture
+# Inside the chemistry library
 
-There are layers. A layer never uses the ones above it.
+All subjects of JQuanta are built in the same way, in layers. [The architecture](https://jquanta.dev/docs/architecture.html) shows how, what they share, and how to add a formula. This page is about what is special in chemistry.
 
 ![Programs at the top, the chemistry library and SimpleChart in the middle, and DJUnits as the foundation](architecture.svg)
 
-## The layers
+## The layers in chemistry
+
+Between your program and DJUnits, the library itself has three layers. A layer never uses the ones above it.
 
 | Layer | What it knows | Where it lives |
 |---|---|---|
@@ -44,29 +46,12 @@ Java can't catch everything:
 
 ## Where do constants live?
 
-1. **Look in DJUnits first.** Avogadro's number and Boltzmann's constant are there.
+1. **Does DJUnits have it already?** Then use that one, such as Avogadro's number.
 2. **Does it belong to an element?** Then it is in `Element`.
-3. **Is it the same everywhere?** Put it in `ChemicalConstants`.
-4. **Never write down how to convert units.** DJUnits does that for you.
-
-## Adding a formula
-
-1. Choose the class it belongs to, or make a new one in a package of `jquanta.chemistry`.
-2. Let it take quantities and return a quantity.
-3. Write the formula in the comment, and say when it does not work.
-4. Test it with an answer that you calculated by hand.
-
-## Two modules
-
-- **`lib`** is the library. It needs nothing but DJUnits. For Maven, its name is `jquanta-chemistry`.
-- **`exercises`** has the exercises and the examples. It needs the library and `jquanta-common`.
-
-`SimpleChart` is not in this project. It is in `jquanta-common`, so that all subjects can use it. JFreeChart comes with it, and Maven downloads both.
-
-So you can use the formulas in your own program, without getting the charts and the exercises too. That is why `lib` does not use `jquanta-common`.
+3. **Is it the same everywhere?** Then it is in `ChemicalConstants`.
 
 ## Packages
 
-Every subject has its own package. Packages may use each other, but never in a circle. `ArchitectureTest` fails if there is a circle.
+Every part of chemistry has its own package. Packages may use each other, but never in a circle. `ArchitectureTest` fails if there is a circle.
 
 The package `internal` has helpers for exact fractions, equation balancing and temperatures. They are public because other packages need them, but they are not meant for your own program.
