@@ -87,7 +87,7 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
 </style>
   <script>
-    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
@@ -162,7 +162,7 @@ per day, a rounded resting value.</li>
 Prize in Chemistry. Read more about <a href="https://en.wikipedia.org/wiki/Jacobus_Henricus_van_%27t_Hoff">his
 life</a>.</p>
 <h2 id="siblings">Siblings</h2>
-<p>This library has three siblings, <a href="https://physics.jquanta.dev/">JQuanta Physics</a>, <a href="https://biology.jquanta.dev/">JQuanta Biology</a> and <a href="https://maths.jquanta.dev/">JQuanta Maths</a>. All of them use
+<p>This library has three siblings, <a href="https://jquanta.dev/physics/">JQuanta Physics</a>, <a href="https://jquanta.dev/biology/">JQuanta Biology</a> and <a href="https://jquanta.dev/maths/">JQuanta Maths</a>. All of them use
 Java 25, and have the same way of teaching: questions first. They also
 share <code>SimpleChart</code>, which was first made for JQuanta
 Physics.</p>

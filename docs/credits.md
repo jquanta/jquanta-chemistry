@@ -46,4 +46,4 @@ Jacobus Henricus van 't Hoff (1852-1911) received the first Nobel Prize in Chemi
 
 ## Siblings
 
-This library has three siblings, [JQuanta Physics](https://physics.jquanta.dev/), [JQuanta Biology](https://biology.jquanta.dev/) and [JQuanta Maths](https://maths.jquanta.dev/). All of them use Java 25, and have the same way of teaching: questions first. They also share `SimpleChart`, which was first made for JQuanta Physics.
+This library has three siblings, [JQuanta Physics](https://jquanta.dev/physics/), [JQuanta Biology](https://jquanta.dev/biology/) and [JQuanta Maths](https://jquanta.dev/maths/). All of them use Java 25, and have the same way of teaching: questions first. They also share `SimpleChart`, which was first made for JQuanta Physics.
