@@ -42,7 +42,7 @@ JFreeChart draws all our charts. `SimpleChart` is only a small layer on top.
 
 ## Jacobus van 't Hoff
 
-Jacobus Henricus van 't Hoff (1852-1911) received the first Nobel Prize in Chemistry. Read more about [his life](https://en.wikipedia.org/wiki/Jacobus_Henricus_van_%27t_Hoff).
+Jacobus Henricus van 't Hoff (1852-1911) received the first Nobel Prize in Chemistry. Read more about [his life](https://en.wikipedia.org/wiki/Jacobus_Henricus_van_%27t_Hoff), [his Nobel Prize](https://www.nobelprize.org/prizes/chemistry/1901/hoff/facts/), and his law for [dissolved particles](https://en.wikipedia.org/wiki/Osmotic_pressure).
 
 ## Siblings
 
