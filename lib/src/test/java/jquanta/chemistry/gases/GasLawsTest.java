@@ -7,6 +7,7 @@ import org.djunits.quantity.Volume;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 
 public class GasLawsTest {
 
@@ -38,5 +39,11 @@ public class GasLawsTest {
         AmountOfSubstance nitrogen = new AmountOfSubstance(4, AmountOfSubstance.Unit.mol);
         Pressure partial = GasLaws.partialPressure(oxygen, oxygen.add(nitrogen), ATMOSPHERE);
         assertEquals(0.2, partial.getInUnit(Pressure.Unit.atm), 1e-9);
+    }
+
+    @Test
+    public void testNoGasAtAll() {
+        assertThrows(IllegalArgumentException.class,
+                () -> GasLaws.partialPressure(AmountOfSubstance.ZERO, AmountOfSubstance.ZERO, ATMOSPHERE));
     }
 }

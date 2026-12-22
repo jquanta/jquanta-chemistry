@@ -6,6 +6,7 @@ import org.djunits.quantity.Volume;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class SolutionsTest {
@@ -43,5 +44,23 @@ public class SolutionsTest {
         Ph after = Solutions.titrationPh(acid, acidVolume, base, new Volume(0.026, Volume.Unit.L));
         assertTrue(after.isBasic());
         assertEquals(0.025, Solutions.equivalenceVolume(acid, acidVolume, base).getInUnit(Volume.Unit.L), 1e-9);
+    }
+
+    @Test
+    public void testTitrationJustBeforeTheEnd() {
+        // 25 mL of 0.1 mol/L acid with 24 mL of base: 0.1 mmol of acid is left in 49 mL, so pH = -log10(0.1/49) = 2.69
+        Concentration acid = Concentration.ofMolesPerLiter(0.1);
+        Ph almost = Solutions.titrationPh(acid, new Volume(0.025, Volume.Unit.L), acid, new Volume(0.024, Volume.Unit.L));
+        assertEquals(2.69, almost.value(), 0.01);
+    }
+
+    @Test
+    public void testImpossibleSolutions() {
+        Concentration acid = Concentration.ofMolesPerLiter(0.1);
+        Volume volume = new Volume(0.1, Volume.Unit.L);
+        Concentration none = Concentration.ofMolesPerLiter(0);
+        assertThrows(IllegalArgumentException.class, () -> Solutions.diluted(acid, volume, Volume.ZERO));
+        assertThrows(IllegalArgumentException.class, () -> Solutions.volumeAfterDilution(acid, volume, none));
+        assertThrows(IllegalArgumentException.class, () -> Solutions.phOfStrongBase(none));
     }
 }

@@ -172,7 +172,7 @@ public final class Reaction {
         if (equation == null || equation.isBlank()) {
             throw new IllegalArgumentException("An equation cannot be empty");
         }
-        String[] sides = equation.split("->|→|=|=>");
+        String[] sides = equation.split("->|→|=>|=");
         if (sides.length != 2) {
             throw new IllegalArgumentException("An equation needs one arrow, such as -> : " + equation);
         }

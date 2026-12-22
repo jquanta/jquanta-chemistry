@@ -3,8 +3,11 @@ package jquanta.chemistry.reaction;
 import jquanta.chemistry.formula.Formula;
 import org.junit.jupiter.api.Test;
 
+import java.util.List;
+
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -60,5 +63,96 @@ public class ReactionTest {
         assertThrows(IllegalStateException.class, wrong::requireBalanced);
         assertThrows(IllegalArgumentException.class, () -> Reaction.unbalanced("H2 + O2", "H2O2 + N2").balance());
         assertThrows(IllegalArgumentException.class, () -> Reaction.parse("H2 + O2"));
+    }
+
+    @Test
+    public void testIonsInAnEquation() {
+        // Silver ions and chloride ions make solid silver chloride
+        Reaction silver = Reaction.parse("Ag^+ + Cl^- -> AgCl");
+        assertTrue(silver.isBalanced());
+        assertEquals(1, silver.reactant(Formula.of("Ag^+")).formula().charge());
+        assertEquals(-1, silver.reactant(Formula.of("Cl-")).formula().charge());
+
+        // Without ^, a plus right after the symbol is still a charge
+        assertEquals(silver, Reaction.parse("Ag+ + Cl- -> AgCl"));
+
+        // Iron(III) ions and hydroxide ions make rust-colored iron hydroxide
+        Reaction rust = Reaction.unbalanced("Fe3+ + OH-", "Fe(OH)3").balance();
+        assertEquals(3, rust.reactant(Formula.of("OH-")).coefficient());
+        assertEquals(1, rust.product(Formula.of("Fe(OH)3")).coefficient());
+    }
+
+    @Test
+    public void testOnlyTheChargeIsWrong() {
+        // Iron(II) does not become iron(III) by itself: it must give away an electron
+        Reaction iron = Reaction.parse("Fe^2+ -> Fe^3+");
+        assertFalse(iron.isBalanced());
+        assertEquals(1, iron.imbalance().size());
+    }
+
+    @Test
+    public void testOtherArrows() {
+        Reaction water = Reaction.parse("2 H2 + O2 -> 2 H2O");
+        assertEquals(water, Reaction.parse("2 H2 + O2 = 2 H2O"));
+        assertEquals(water, Reaction.parse("2 H2 + O2 → 2 H2O"));
+        assertEquals(water, Reaction.parse("2 H2 + O2 => 2 H2O"));
+        assertEquals(water, Reaction.parse("2H2 + O2 -> 2H2O"));
+        assertEquals(water.hashCode(), Reaction.unbalanced("H2 + O2", "H2O").balance().hashCode());
+    }
+
+    @Test
+    public void testBuildFromTerms() {
+        Reaction water = Reaction.of(List.of(Reaction.Term.of(2, "H2"), Reaction.Term.of("O2")),
+                List.of(Reaction.Term.of(2, "H2O")));
+        assertTrue(water.isBalanced());
+        assertEquals(Reaction.parse("2 H2 + O2 -> 2 H2O"), water);
+        assertEquals(2, water.reactants().size());
+        assertEquals(1, water.products().size());
+        assertEquals(1, water.reactant(Formula.of("O2")).coefficient());
+    }
+
+    @Test
+    public void testDifferentReactions() {
+        Reaction water = Reaction.parse("2 H2 + O2 -> 2 H2O");
+        assertNotEquals(water, Reaction.parse("2 H2 + O2 -> 2 H2O2"));
+        assertNotEquals(water, Reaction.parse("H2 + O2 -> H2O2"));
+        assertNotEquals(water, (Object) "2 H2 + O2 -> 2 H2O");
+    }
+
+    @Test
+    public void testCannotBalance() {
+        // Hydrogen can never become oxygen
+        assertThrows(IllegalArgumentException.class, () -> Reaction.unbalanced("H2", "O2").balance());
+        // Hydrogen alone cannot make both water and oxygen: the oxygen atoms have to come from somewhere
+        assertThrows(IllegalArgumentException.class, () -> Reaction.unbalanced("H2", "H2O + O2").balance());
+    }
+
+    @Test
+    public void testSubstanceThatIsNotInTheReaction() {
+        Reaction water = Reaction.parse("2 H2 + O2 -> 2 H2O");
+        assertThrows(IllegalArgumentException.class, () -> water.reactant(Formula.of("N2")));
+        assertThrows(IllegalArgumentException.class, () -> water.product(Formula.of("H2")));
+    }
+
+    @Test
+    public void testBadEquations() {
+        assertThrows(IllegalArgumentException.class, () -> Reaction.parse(null));
+        assertThrows(IllegalArgumentException.class, () -> Reaction.parse(" "));
+        assertThrows(IllegalArgumentException.class, () -> Reaction.parse("H2 -> H2 -> H2"));
+        assertThrows(IllegalArgumentException.class, () -> Reaction.parse(" -> H2O"));
+        assertThrows(IllegalArgumentException.class, () -> Reaction.parse("0 H2 + O2 -> H2O"));
+        // A number alone is not a substance
+        assertThrows(IllegalArgumentException.class, () -> Reaction.parse("2 -> H2"));
+        assertThrows(IllegalArgumentException.class, () -> Reaction.unbalanced("+ H2", "H2"));
+        assertThrows(IllegalArgumentException.class, () -> new Reaction(null, List.of(Reaction.Term.of("H2O"))));
+        assertThrows(IllegalArgumentException.class, () -> new Reaction(List.of(), List.of(Reaction.Term.of("H2O"))));
+        assertThrows(IllegalArgumentException.class, () -> new Reaction(List.of(Reaction.Term.of("H2")), null));
+        assertThrows(IllegalArgumentException.class, () -> new Reaction(List.of(Reaction.Term.of("H2")), List.of()));
+    }
+
+    @Test
+    public void testBadTerms() {
+        assertThrows(IllegalArgumentException.class, () -> Reaction.Term.of(0, "H2O"));
+        assertThrows(IllegalArgumentException.class, () -> new Reaction.Term(1, null));
     }
 }
