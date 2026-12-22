@@ -212,7 +212,8 @@ exercise.</p>
 <ol type="1">
 <li><p><strong>The program</strong> asks the question:</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>Formula water <span class="op">=</span> Formula<span class="op">.</span><span class="fu">of</span><span class="op">(</span><span class="st">&quot;H2O&quot;</span><span class="op">);</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>Mass mass <span class="op">=</span> water<span class="op">.</span><span class="fu">molarMass</span><span class="op">().</span><span class="fu">multiply</span><span class="op">(</span><span class="kw">new</span> <span class="fu">AmountOfSubstance</span><span class="op">(</span><span class="dv">2</span><span class="op">,</span> AmountOfSubstance<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">mol</span><span class="op">));</span></span></code></pre></div></li>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>Mass mass <span class="op">=</span> water<span class="op">.</span><span class="fu">molarMass</span><span class="op">()</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>        <span class="op">.</span><span class="fu">multiply</span><span class="op">(</span><span class="kw">new</span> <span class="fu">AmountOfSubstance</span><span class="op">(</span><span class="dv">2</span><span class="op">,</span> AmountOfSubstance<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">mol</span><span class="op">));</span></span></code></pre></div></li>
 <li><p><strong>The formula</strong> adds the atomic weights: 2 × 1.008 +
 15.999 = 18.015 g/mol.</p></li>
 <li><p><strong>The quantity wrapper</strong> multiplies by 2 mol and
