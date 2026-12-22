@@ -13,6 +13,7 @@ import org.junit.jupiter.api.Test;
 import java.util.Map;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 
 public class ThermochemistryTest {
 
@@ -52,5 +53,19 @@ public class ThermochemistryTest {
                 new TemperatureDifference(15, Temperature.Unit.degC));
         Mass salt = Thermochemistry.massForHeat(needed, Formula.of("NH4NO3"), MolarEnergy.ofKilojoulesPerMole(25.7));
         assertEquals(48.9, salt.getInUnit(Mass.Unit.g), 0.2);
+    }
+
+    @Test
+    public void testImpossibleHeat() {
+        Energy heat = new Energy(1, Energy.Unit.kJ);
+        assertThrows(IllegalArgumentException.class,
+                () -> Thermochemistry.massForHeat(heat, Formula.of("NaCl"), MolarEnergy.ofKilojoulesPerMole(0)));
+
+        // Without the enthalpy of formation of water, we cannot compute the reaction
+        Reaction burning = Reaction.parse("2 H2 + O2 -> 2 H2O");
+        Map<Formula, MolarEnergy> formation = Map.of(
+                Formula.of("H2"), MolarEnergy.ofKilojoulesPerMole(0),
+                Formula.of("O2"), MolarEnergy.ofKilojoulesPerMole(0));
+        assertThrows(IllegalArgumentException.class, () -> Thermochemistry.enthalpyFromFormation(burning, formation));
     }
 }
