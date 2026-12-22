@@ -4,21 +4,19 @@ import java.math.BigInteger;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Balances a chemical equation with exact fractions. Each row of the matrix is an element or the charge, and each column is
- * a substance. Reactants count as positive, products as negative. The coefficients are the null space of that matrix.
- *
- * This class is public because the reaction package needs it, but it is not meant for your own program.
- */
+/// Balances a chemical equation with exact fractions. Each row of the matrix is an element or the charge, and each column is
+/// a substance. Reactants count as positive, products as negative. The coefficients are the null space of that matrix.
+///
+/// This class is public because the reaction package needs it, but it is not meant for your own program.
 public final class EquationBalancer {
 
     private EquationBalancer() {
     }
 
-    /**
-     * @param matrix rows are conserved quantities, columns are substances
-     * @return the smallest positive whole-number coefficients, or an empty array if the equation cannot be balanced
-     */
+    /// Finds the coefficients of an equation.
+    ///
+    /// @param matrix rows are conserved quantities, columns are substances
+    /// @return the smallest positive whole-number coefficients, or an empty array if the equation cannot be balanced
     public static int[] balance(int[][] matrix) {
         if (matrix.length == 0 || matrix[0].length == 0) {
             throw new IllegalArgumentException("A reaction needs substances on both sides");

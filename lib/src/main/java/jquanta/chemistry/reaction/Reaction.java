@@ -10,19 +10,19 @@ import java.util.List;
 import java.util.Objects;
 import java.util.stream.Collectors;
 
-/**
- * A chemical reaction: substances on the left become substances on the right. A balanced reaction keeps every atom, and
- * every charge.
- *
- * <pre>
- * Reaction burning = Reaction.unbalanced("C8H18 + O2", "CO2 + H2O").balance();
- * </pre>
- */
+/// A chemical reaction: substances on the left become substances on the right. A balanced reaction keeps every atom, and
+/// every charge.
+///
+/// ```
+/// Reaction burning = Reaction.unbalanced("C8H18 + O2", "CO2 + H2O").balance();
+/// ```
 public final class Reaction {
 
     private final List<Term> reactants;
     private final List<Term> products;
 
+    /// A reaction with these terms on the left and on the right.
+    /// @throws IllegalArgumentException if a side is missing or empty
     public Reaction(List<Term> reactants, List<Term> products) {
         if (reactants == null || reactants.isEmpty() || products == null || products.isEmpty()) {
             throw new IllegalArgumentException("A reaction needs reactants and products");
@@ -31,34 +31,38 @@ public final class Reaction {
         this.products = List.copyOf(products);
     }
 
+    /// The same as the constructor.
     public static Reaction of(List<Term> reactants, List<Term> products) {
         return new Reaction(reactants, products);
     }
 
-    /** Reads an equation such as "2 H2 + O2 -> 2 H2O" or "H2 + O2 = H2O". */
+    /// Reads an equation such as `"2 H2 + O2 -> 2 H2O"` or `"H2 + O2 = H2O"`.
     public static Reaction parse(String equation) {
         String[] sides = splitSides(equation);
         return new Reaction(parseSide(sides[0]), parseSide(sides[1]));
     }
 
-    /** Reads both sides with coefficient 1, so that {@link #balance()} can find the right numbers. */
+    /// Reads both sides with coefficient 1, so that [#balance()] can find the right numbers.
     public static Reaction unbalanced(String reactants, String products) {
         return new Reaction(parseSide(reactants), parseSide(products));
     }
 
+    /// The substances on the left, the ones that react.
     public List<Term> reactants() {
         return reactants;
     }
 
+    /// The substances on the right, the ones that the reaction makes.
     public List<Term> products() {
         return products;
     }
 
+    /// True if both sides have the same atoms and the same charge.
     public boolean isBalanced() {
         return imbalance().isEmpty();
     }
 
-    /** Which elements or charges do not match. Empty if the reaction is balanced. */
+    /// Which elements or charges do not match. Empty if the reaction is balanced.
     public List<String> imbalance() {
         List<String> problems = new ArrayList<>();
         EnumSet<Element> elements = EnumSet.noneOf(Element.class);
@@ -80,6 +84,8 @@ public final class Reaction {
         return problems;
     }
 
+    /// Does nothing if the reaction is balanced.
+    /// @throws IllegalStateException if it is not, with the [#imbalance()] in the message
     public void requireBalanced() {
         List<String> problems = imbalance();
         if (!problems.isEmpty()) {
@@ -87,7 +93,7 @@ public final class Reaction {
         }
     }
 
-    /** Finds the smallest whole-number coefficients that conserve atoms and charge. */
+    /// Finds the smallest whole-number coefficients that conserve atoms and charge.
     public Reaction balance() {
         List<Term> species = allTerms();
         EnumSet<Element> elements = EnumSet.noneOf(Element.class);
@@ -129,10 +135,14 @@ public final class Reaction {
         return balanced;
     }
 
+    /// The term of this reactant, with its coefficient.
+    /// @throws IllegalArgumentException if the formula is not on the left
     public Term reactant(Formula formula) {
         return find(reactants, formula);
     }
 
+    /// The term of this product, with its coefficient.
+    /// @throws IllegalArgumentException if the formula is not on the right
     public Term product(Formula formula) {
         return find(products, formula);
     }
@@ -201,9 +211,7 @@ public final class Reaction {
         return terms;
     }
 
-    /**
-     * Splits "Zn + Cu^2+" into substances. A plus that belongs to a charge, as in Cu^2+ or Fe3+, is not a separator.
-     */
+    /// Splits `"Zn + Cu^2+"` into substances. A plus that belongs to a charge, as in `Cu^2+` or `Fe3+`, is not a separator.
     static List<String> splitSubstances(String side) {
         List<String> tokens = new ArrayList<>();
         StringBuilder current = new StringBuilder();
@@ -265,9 +273,11 @@ public final class Reaction {
         return terms.stream().map(Term::toString).collect(Collectors.joining(" + "));
     }
 
-    /** One substance in a reaction, with its coefficient. */
+    /// One substance in a reaction, with its coefficient.
     public record Term(int coefficient, Formula formula) {
 
+        /// Checks the coefficient and the formula.
+        /// @throws IllegalArgumentException if the coefficient is not more than zero, or the formula is missing
         public Term {
             if (coefficient <= 0) {
                 throw new IllegalArgumentException("A coefficient must be more than zero");
@@ -277,10 +287,12 @@ public final class Reaction {
             }
         }
 
+        /// A term from a coefficient and a formula string: `Term.of(2, "H2O")`.
         public static Term of(int coefficient, String formula) {
             return new Term(coefficient, Formula.of(formula));
         }
 
+        /// A term with coefficient 1.
         public static Term of(String formula) {
             return of(1, formula);
         }

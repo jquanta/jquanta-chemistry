@@ -14,39 +14,35 @@ import java.util.Map;
 
 import static jquanta.chemistry.ChemicalConstants.WATER_SPECIFIC_HEAT;
 
-/**
- * Heat in chemical reactions, and warming or cooling a pack of water. A negative enthalpy means that the reaction gives
- * heat, like burning. A positive enthalpy means that it takes heat, like dissolving ammonium nitrate in a cold pack.
- */
+/// Heat in chemical reactions, and warming or cooling a pack of water. A negative enthalpy means that the reaction gives
+/// heat, like burning. A positive enthalpy means that it takes heat, like dissolving ammonium nitrate in a cold pack.
 public final class Thermochemistry {
 
     private Thermochemistry() {
     }
 
-    /** The energy it takes to make something warmer: q = m * c * dT. */
+    /// The energy it takes to make something warmer: q = m · c · ΔT.
     public static Energy heat(Mass mass, SIQuantity specificHeat, TemperatureDifference warmer) {
         return mass.multiply(specificHeat).multiply(warmer).as(Energy.Unit.J);
     }
 
-    /** The same formula for liquid water. */
+    /// The same formula for liquid water.
     public static Energy heatOfWater(Mass mass, TemperatureDifference warmer) {
         return heat(mass, WATER_SPECIFIC_HEAT, warmer);
     }
 
-    /** How much warmer something gets from this energy: dT = q / (m * c). */
+    /// How much warmer something gets from this energy: ΔT = q / (m · c).
     public static TemperatureDifference warming(Energy energy, Mass mass, SIQuantity specificHeat) {
         return energy.divide(mass.multiply(specificHeat)).as(Temperature.Unit.degC);
     }
 
-    /** The heat of a reaction for this amount of substance: q = n * dH. */
+    /// The heat of a reaction for this amount of substance: q = n · ΔH.
     public static Energy reactionHeat(AmountOfSubstance amount, MolarEnergy enthalpy) {
         return enthalpy.multiply(amount);
     }
 
-    /**
-     * The enthalpy of a reaction from the enthalpies of formation of the substances, in kJ/mol.
-     * dH = sum of products minus sum of reactants, each multiplied by its coefficient.
-     */
+    /// The enthalpy of a reaction from the enthalpies of formation of the substances, in kJ/mol.
+    /// ΔH = sum of products minus sum of reactants, each multiplied by its coefficient.
     public static MolarEnergy enthalpyFromFormation(Reaction reaction, Map<Formula, MolarEnergy> formation) {
         reaction.requireBalanced();
         double products = 0;
@@ -60,7 +56,7 @@ public final class Thermochemistry {
         return MolarEnergy.ofKilojoulesPerMole(products - reactants);
     }
 
-    /** How many grams of a salt you need to take up this heat, if dissolving one mole takes this enthalpy. */
+    /// How many grams of a salt you need to take up this heat, if dissolving one mole takes this enthalpy.
     public static Mass massForHeat(Energy heat, Formula salt, MolarEnergy enthalpyOfSolution) {
         if (enthalpyOfSolution.quantity().si() == 0) {
             throw new IllegalArgumentException("A salt with no heat of solution cannot cool anything");
