@@ -103,6 +103,7 @@ public record Isotope(Element element, int massNumber, Duration halfLife) {
     public static final Isotope U_235 = radioactive(Element.U, 235, years(7.04e8));
     /// Uranium-238, most natural uranium. Half-life 4.468 billion years.
     public static final Isotope U_238 = radioactive(Element.U, 238, years(4.468e9));
+    /// Plutonium-239, made from uranium in nuclear power plants. Half-life 24,110 years.
     public static final Isotope PU_239 = radioactive(Element.Pu, 239, years(24110));
 
     @Override
