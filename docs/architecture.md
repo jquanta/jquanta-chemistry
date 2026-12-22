@@ -26,7 +26,8 @@ How heavy are two moles of water?
 
    ```java
    Formula water = Formula.of("H2O");
-   Mass mass = water.molarMass().multiply(new AmountOfSubstance(2, AmountOfSubstance.Unit.mol));
+   Mass mass = water.molarMass()
+           .multiply(new AmountOfSubstance(2, AmountOfSubstance.Unit.mol));
    ```
 
 2. **The formula** adds the atomic weights: 2 × 1.008 + 15.999 = 18.015 g/mol.

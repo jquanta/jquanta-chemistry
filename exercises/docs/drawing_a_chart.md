@@ -29,7 +29,8 @@ public class ChartExample {
         for (int z = 1; z <= 20; z++) {
             Element element = Element.byAtomicNumber(z);
             if (element.hasMeltingPoint()) {
-                chart.addPoint("Elements", new Dimensionless(z, Unitless.BASE),
+                chart.addPoint("Elements",
+                        new Dimensionless(z, Unitless.BASE),
                         element.meltingPointAboveAbsoluteZero());
             }
         }

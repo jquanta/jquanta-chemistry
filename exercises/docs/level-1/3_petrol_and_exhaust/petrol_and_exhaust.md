@@ -49,7 +49,8 @@ Finish `carbonDioxideFrom`. Use `Stoichiometry.massOfProduct`. First the petrol 
 
 ```java
 return Stoichiometry.massOfProduct(
-        balancedBurning(), Formula.of("C8H18"), petrol, Formula.of("CO2"));
+        balancedBurning(), Formula.of("C8H18"), petrol,
+        Formula.of("CO2"));
 ```
 
 </details>
