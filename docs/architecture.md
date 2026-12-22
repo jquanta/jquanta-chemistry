@@ -11,7 +11,7 @@ Between your program and DJUnits, the library itself has three layers. A layer n
 | Layer | What it knows | Where it lives |
 |---|---|---|
 | **Programs** | The question, such as "How much carbon dioxide comes out of 37 kg of petrol?" | `jquanta.chemistry.exercises` |
-| **Formula modules** | Stoichiometry, gases, solutions, heat and electrochemistry | `jquanta.chemistry.stoichiometry` and its neighbours |
+| **Formula modules** | Stoichiometry, gases, solutions, heat and electrochemistry | `jquanta.chemistry.stoichiometry` and its neighbors |
 | **Chemical model** | Elements, formulas, samples, solutions and reactions | `elements`, `formula`, `matter`, `reaction` |
 | **Chemistry quantities** | Molar mass, concentration, molar energy and pH | `jquanta.chemistry.quantities` |
 | **Foundation** | What a mass is, and that a mass divided by a molar mass is an amount of substance | The DJUnits library |
