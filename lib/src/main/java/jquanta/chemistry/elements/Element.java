@@ -35,7 +35,7 @@ public enum Element {
     Ne(10, "neon", 18, 2, ElementCategory.NOBLE_GAS, 20.18, 0.0008999, -248.59, -246.046, NaN, new int[0]),
     Na(11, "sodium", 1, 3, ElementCategory.ALKALI_METAL, 22.99, 0.968, 97.794, 882.94, 0.93, new int[] {1}),
     Mg(12, "magnesium", 2, 3, ElementCategory.ALKALINE_EARTH_METAL, 24.305, 1.738, 650, 1090, 1.31, new int[] {2}),
-    Al(13, "aluminium", 13, 3, ElementCategory.POST_TRANSITION_METAL, 26.982, 2.7, 660.32, 2519, 1.61, new int[] {3}),
+    Al(13, "aluminum", 13, 3, ElementCategory.POST_TRANSITION_METAL, 26.982, 2.7, 660.32, 2519, 1.61, new int[] {3}),
     Si(14, "silicon", 14, 3, ElementCategory.METALLOID, 28.085, 2.3296, 1414, 3265, 1.9, new int[] {4, -4}),
     P(15, "phosphorus", 15, 3, ElementCategory.NONMETAL, 30.974, 1.823, 44.15, 280.5, 2.19, new int[] {5, 3, -3}),
     S(16, "sulfur", 16, 3, ElementCategory.NONMETAL, 32.06, 2.067, 115.21, 444.61, 2.58, new int[] {6, 4, -2}),

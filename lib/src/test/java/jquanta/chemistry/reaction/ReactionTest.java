@@ -80,6 +80,15 @@ public class ReactionTest {
         Reaction rust = Reaction.unbalanced("Fe3+ + OH-", "Fe(OH)3").balance();
         assertEquals(3, rust.reactant(Formula.of("OH-")).coefficient());
         assertEquals(1, rust.product(Formula.of("Fe(OH)3")).coefficient());
+
+        // Ammonium has 4 hydrogen atoms and charge 1+, and its plus is not a separator
+        Reaction ammonia = Reaction.parse("NH4+ + OH- -> NH3 + H2O");
+        assertTrue(ammonia.isBalanced());
+        assertEquals(1, ammonia.reactant(Formula.of("NH4^+")).formula().charge());
+
+        // Barium ions and sulfate ions make barium sulfate, which does not dissolve
+        assertTrue(Reaction.parse("Ba2+ + SO42- -> BaSO4").isBalanced());
+        assertTrue(Reaction.parse("Cu2+ + 4 NH3 -> [Cu(NH3)4]2+").isBalanced());
     }
 
     @Test
