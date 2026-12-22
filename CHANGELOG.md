@@ -1,0 +1,23 @@
+# What changed
+
+Every version of JQuanta Chemistry, newest first. The version on top, with "Not released yet", is the one that is being made: add a line there for every change that you notice when you use it.
+
+## 0.1.0
+
+Not released yet.
+
+The first version of JQuanta Chemistry.
+
+### The exercises
+
+- 10 exercises: 4 in level 1 (from about 13 years old), 4 in level 2 (from about 15) and 2 in level 3 (from about 17).
+- The answers and their tests are on the branch `solutions`.
+
+### The formulas
+
+- The library `dev.jquanta:jquanta-chemistry`, on Maven Central: the elements, formulas, reactions that balance themselves, stoichiometry, gases, solutions, thermochemistry and electrochemistry.
+- It doesn't need JQuanta Common, so you can use the formulas without the charts.
+
+### Uses
+
+- Java 25, DJUnits 6.1.0, and JQuanta Common 0.2.0 for the charts of the exercises.
