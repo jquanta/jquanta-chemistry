@@ -11,23 +11,21 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.TreeMap;
 
-/**
- * What a substance is made of: how many atoms of each element, and whether it is an ion.
- *
- * You can write a formula as a string, as chemists do:
- *
- * <pre>
- * Formula water = Formula.of("H2O");
- * Formula lime = Formula.of("Ca(OH)2");
- * Formula gypsum = Formula.of("CaSO4·2H2O");
- * </pre>
- *
- * Or you can build it from elements, so that a typing mistake does not compile:
- *
- * <pre>
- * Formula water = Formula.of(Element.H, 2, Element.O, 1);
- * </pre>
- */
+/// What a substance is made of: how many atoms of each element, and whether it is an ion.
+///
+/// You can write a formula as a string, as chemists do:
+///
+/// ```
+/// Formula water = Formula.of("H2O");
+/// Formula lime = Formula.of("Ca(OH)2");
+/// Formula gypsum = Formula.of("CaSO4·2H2O");
+/// ```
+///
+/// Or you can build it from elements, so that a typing mistake does not compile:
+///
+/// ```
+/// Formula water = Formula.of(Element.H, 2, Element.O, 1);
+/// ```
 public final class Formula {
 
     private final Map<Element, Integer> atoms;
@@ -50,18 +48,14 @@ public final class Formula {
         this.text = text;
     }
 
-    /**
-     * Reads a formula such as H2O, Ca(OH)2, K4[Fe(CN)6] or CuSO4·5H2O, or an ion such as Fe3+, NH4+, SO42-, SO4^2- or
-     * [Cu(H2O)6]2+.
-     */
+    /// Reads a formula such as `H2O`, `Ca(OH)2`, `K4[Fe(CN)6]` or `CuSO4·5H2O`, or an ion such as `Fe3+`, `NH4+`,
+    /// `SO42-`, `SO4^2-` or `[Cu(H2O)6]2+`.
     public static Formula of(String formula) {
         return Parser.parse(formula);
     }
 
-    /**
-     * Builds a formula from pairs of element and count: {@code Formula.of(Element.H, 2, Element.O, 1)}.
-     * The compiler already knows the elements, so a misspelled symbol cannot slip through.
-     */
+    /// Builds a formula from pairs of element and count: `Formula.of(Element.H, 2, Element.O, 1)`.
+    /// The compiler already knows the elements, so a misspelled symbol cannot slip through.
     public static Formula of(Object... elementCountPairs) {
         if (elementCountPairs == null || elementCountPairs.length == 0 || elementCountPairs.length % 2 != 0) {
             throw new IllegalArgumentException("Give pairs of element and count, such as H, 2, O, 1");
@@ -82,11 +76,9 @@ public final class Formula {
         return new Formula(atoms, 0, text.toString());
     }
 
-    /**
-     * Gives a formula a charge: {@code Formula.ion("SO4", -2)} is sulfate. Its text puts a {@code ^} before the charge
-     * when the formula ends with a digit, as in SO4^2-, so that you can still see where the count stops. NH4+ and NO3-
-     * need no {@code ^}.
-     */
+    /// Gives a formula a charge: `Formula.ion("SO4", -2)` is sulfate. Its text puts a `^` before the charge
+    /// when the formula ends with a digit, as in `SO4^2-`, so that you can still see where the count stops. `NH4+` and `NO3-`
+    /// need no `^`.
     public static Formula ion(String formula, int charge) {
         Formula parsed = of(formula);
         Formula plain = new Formula(parsed.atoms, charge, parsed.text + chargeText(charge));
@@ -99,27 +91,32 @@ public final class Formula {
         return new Formula(parsed.atoms, charge, parsed.text + "^" + chargeText(charge));
     }
 
+    /// How many atoms of each element: H₂O gives H = 2 and O = 1.
     public Map<Element, Integer> atoms() {
         return atoms;
     }
 
+    /// How many atoms of this element, or 0 if it is not in the formula.
     public int atomCount(Element element) {
         return atoms.getOrDefault(element, 0);
     }
 
+    /// How many atoms in total: 3 for H₂O.
     public int totalAtoms() {
         return atoms.values().stream().mapToInt(Integer::intValue).sum();
     }
 
+    /// The charge: 0 for a molecule, −2 for sulfate, +1 for ammonium.
     public int charge() {
         return charge;
     }
 
+    /// True if the charge is not zero.
     public boolean isIon() {
         return charge != 0;
     }
 
-    /** How heavy one mole is, from the atomic weights of the elements. */
+    /// How heavy one mole is, from the atomic weights of the elements.
     public MolarMass molarMass() {
         double grams = 0;
         for (Map.Entry<Element, Integer> entry : atoms.entrySet()) {
@@ -128,7 +125,7 @@ public final class Formula {
         return MolarMass.ofGramsPerMole(grams);
     }
 
-    /** Which part of the mass is this element: 0.888 for oxygen in water. */
+    /// Which part of the mass is this element: 0.888 for oxygen in water.
     public double massFraction(Element element) {
         int count = atomCount(element);
         if (count == 0) {
@@ -137,11 +134,12 @@ public final class Formula {
         return (element.atomicWeight() * count) / molarMass().gramsPerMole();
     }
 
-    /** How heavy this element is in one mole of the substance. */
+    /// How heavy this element is in one mole of the substance.
     public Mass massOf(Element element) {
         return molarMass().multiply(new AmountOfSubstance(massFraction(element), AmountOfSubstance.Unit.mol));
     }
 
+    /// The formula as text, such as `H2O` or `SO4^2-`.
     public String text() {
         return text;
     }
@@ -180,7 +178,7 @@ public final class Formula {
         return text;
     }
 
-    /** Recursive descent parser for school formulas, including nested groups and hydrates. */
+    /// Recursive descent parser for school formulas, including nested groups and hydrates.
     private static final class Parser {
 
         private final String source;
@@ -268,7 +266,7 @@ public final class Formula {
             return Element.bySymbol(source.substring(start, index));
         }
 
-        /** True if the rest of the formula is a charge such as 3+ or 2-. */
+        /// True if the rest of the formula is a charge such as `3+` or `2-`.
         private boolean startsCharge() {
             int i = index;
             if (i >= source.length() || !Character.isDigit(source.charAt(i))) {
@@ -280,16 +278,13 @@ public final class Formula {
             return i < source.length() && (source.charAt(i) == '+' || source.charAt(i) == '-');
         }
 
-        /**
-         * Digits after an element or a group in round brackets are an atom count, unless they end the formula with a
-         * sign and hold the charge:
-         * <ul>
-         * <li>One element alone: the digits are the charge, as in Fe3+ and O2-.</li>
-         * <li>One digit after a group of elements: it is the count, and the charge is 1, as in NH4+ and NO3-.</li>
-         * <li>Two or more digits: the last one is the charge, as in SO42-, PO43- and Hg22+.</li>
-         * </ul>
-         * A charge with {@code ^}, as in O2^- or SO4^2-, is always clear.
-         */
+        /// Digits after an element or a group in round brackets are an atom count, unless they end the formula with a
+        /// sign and hold the charge:
+        /// - One element alone: the digits are the charge, as in `Fe3+` and `O2-`.
+        /// - One digit after a group of elements: it is the count, and the charge is 1, as in `NH4+` and `NO3-`.
+        /// - Two or more digits: the last one is the charge, as in `SO42-`, `PO43-` and `Hg22+`.
+        ///
+        /// A charge with `^`, as in `O2^-` or `SO4^2-`, is always clear.
         private int optionalAtomCount(boolean alone) {
             if (index >= source.length() || !Character.isDigit(source.charAt(index))) {
                 return 1;
@@ -321,7 +316,7 @@ public final class Formula {
             return count;
         }
 
-        /** Digits after square brackets that end the formula with a sign are the charge, as in [Fe(CN)6]4-. */
+        /// Digits after square brackets that end the formula with a sign are the charge, as in `[Fe(CN)6]4-`.
         private int optionalBracketCount() {
             if (index >= source.length() || !Character.isDigit(source.charAt(index))
                     || signEndsFormula(endOfDigits(index))) {
@@ -338,7 +333,7 @@ public final class Formula {
             return end;
         }
 
-        /** True if the character at this place is + or -, and it is the last one of the formula. */
+        /// True if the character at this place is `+` or `-`, and it is the last one of the formula.
         private boolean signEndsFormula(int place) {
             return place == source.length() - 1 && (source.charAt(place) == '+' || source.charAt(place) == '-');
         }
