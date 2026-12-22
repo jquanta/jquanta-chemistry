@@ -95,6 +95,7 @@ public class ReactionTest {
         Reaction water = Reaction.parse("2 H2 + O2 -> 2 H2O");
         assertEquals(water, Reaction.parse("2 H2 + O2 = 2 H2O"));
         assertEquals(water, Reaction.parse("2 H2 + O2 → 2 H2O"));
+        assertEquals(water, Reaction.parse("2 H2 + O2 => 2 H2O"));
         assertEquals(water, Reaction.parse("2H2 + O2 -> 2H2O"));
         assertEquals(water.hashCode(), Reaction.unbalanced("H2 + O2", "H2O").balance().hashCode());
     }
