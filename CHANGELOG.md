@@ -16,6 +16,7 @@ The first version of JQuanta Chemistry.
 ### The formulas
 
 - The library `dev.jquanta:jquanta-chemistry`, on Maven Central: the elements, formulas, reactions that balance themselves, stoichiometry, gases, solutions, thermochemistry and electrochemistry.
+- Ions are read as they are written at school: `Fe3+`, `NH4+`, `SO42-` or `SO4^2-`, and complex ions such as `[Cu(H2O)6]2+`.
 - It doesn't need JQuanta Common, so you can use the formulas without the charts.
 
 ### Uses

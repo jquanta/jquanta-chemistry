@@ -50,7 +50,10 @@ public final class Formula {
         this.text = text;
     }
 
-    /** Reads a formula such as H2O, Ca(OH)2, K4[Fe(CN)6] or CuSO4·5H2O. */
+    /**
+     * Reads a formula such as H2O, Ca(OH)2, K4[Fe(CN)6] or CuSO4·5H2O, or an ion such as Fe3+, NH4+, SO42-, SO4^2- or
+     * [Cu(H2O)6]2+.
+     */
     public static Formula of(String formula) {
         return Parser.parse(formula);
     }
@@ -79,9 +82,21 @@ public final class Formula {
         return new Formula(atoms, 0, text.toString());
     }
 
+    /**
+     * Gives a formula a charge: {@code Formula.ion("SO4", -2)} is sulfate. Its text puts a {@code ^} before the charge
+     * when the formula ends with a digit, as in SO4^2-, so that you can still see where the count stops. NH4+ and NO3-
+     * need no {@code ^}.
+     */
     public static Formula ion(String formula, int charge) {
         Formula parsed = of(formula);
-        return new Formula(parsed.atoms, charge, parsed.text + chargeText(charge));
+        Formula plain = new Formula(parsed.atoms, charge, parsed.text + chargeText(charge));
+        if (charge == 0 || !Character.isDigit(parsed.text.charAt(parsed.text.length() - 1))) {
+            return plain;
+        }
+        if (Math.abs(charge) == 1 && of(plain.text).equals(plain)) {
+            return plain;
+        }
+        return new Formula(parsed.atoms, charge, parsed.text + "^" + chargeText(charge));
     }
 
     public Map<Element, Integer> atoms() {
@@ -179,12 +194,7 @@ public final class Formula {
             if (formula == null || formula.isBlank()) {
                 throw new IllegalArgumentException("A formula cannot be empty");
             }
-            String cleaned = formula.trim()
-                    .replace(" ", "")
-                    .replace("[", "(")
-                    .replace("]", ")")
-                    .replace("{", "(")
-                    .replace("}", ")");
+            String cleaned = formula.trim().replace(" ", "");
             Parser parser = new Parser(cleaned);
             Map<Element, Integer> atoms = parser.parseHydrate();
             int charge = parser.parseCharge();
@@ -213,28 +223,30 @@ public final class Formula {
             boolean any = false;
             while (index < source.length()) {
                 char c = source.charAt(index);
-                if (c == ')') {
+                if (isCloser(c)) {
                     if (!nested) {
-                        throw new IllegalArgumentException("Unexpected ) in formula " + source);
+                        throw new IllegalArgumentException("Unexpected " + c + " in formula " + source);
                     }
                     break;
                 }
                 if (isHydrateMark(c) || c == '+' || c == '-' || c == '^' || startsCharge()) {
                     break;
                 }
-                if (c == '(') {
+                if (isOpener(c)) {
                     index++;
                     Map<Element, Integer> inner = parseGroupBody(true);
-                    if (index >= source.length() || source.charAt(index) != ')') {
-                        throw new IllegalArgumentException("Missing ) in formula " + source);
+                    char closer = closerOf(c);
+                    if (index >= source.length() || source.charAt(index) != closer) {
+                        throw new IllegalArgumentException("Missing " + closer + " in formula " + source);
                     }
                     index++;
-                    int count = optionalNumber();
+                    int count = closer == ')' ? optionalAtomCount(false) : optionalBracketCount();
                     add(atoms, inner, count);
                     any = true;
                 } else if (Character.isUpperCase(c)) {
+                    boolean alone = !nested && !any;
                     Element element = parseElement();
-                    int count = optionalAtomCount();
+                    int count = optionalAtomCount(alone);
                     atoms.merge(element, count, Integer::sum);
                     any = true;
                 } else {
@@ -268,31 +280,67 @@ public final class Formula {
             return i < source.length() && (source.charAt(i) == '+' || source.charAt(i) == '-');
         }
 
-        private int optionalNumber() {
-            if (index < source.length() && Character.isDigit(source.charAt(index))) {
-                return parseNumber();
-            }
-            return 1;
-        }
-
         /**
-         * Digits after an element are an atom count, unless they are the charge, as in Fe3+. A count is never followed
-         * immediately by + or -.
+         * Digits after an element or a group in round brackets are an atom count, unless they end the formula with a
+         * sign and hold the charge:
+         * <ul>
+         * <li>One element alone: the digits are the charge, as in Fe3+ and O2-.</li>
+         * <li>One digit after a group of elements: it is the count, and the charge is 1, as in NH4+ and NO3-.</li>
+         * <li>Two or more digits: the last one is the charge, as in SO42-, PO43- and Hg22+.</li>
+         * </ul>
+         * A charge with {@code ^}, as in O2^- or SO4^2-, is always clear.
          */
-        private int optionalAtomCount() {
+        private int optionalAtomCount(boolean alone) {
             if (index >= source.length() || !Character.isDigit(source.charAt(index))) {
                 return 1;
             }
             int start = index;
-            int value = parseNumber();
-            if (index < source.length()) {
-                char next = source.charAt(index);
-                if (next == '+' || next == '-') {
-                    index = start;
+            int end = endOfDigits(start);
+            if (end == source.length() || (source.charAt(end) != '+' && source.charAt(end) != '-')) {
+                return parseNumber();
+            }
+            if (!signEndsFormula(end)) {
+                // Something after the sign, as in Fe3+3: the digits cannot be a count, and the charge shows the mistake
+                return 1;
+            }
+            if (source.charAt(end - 1) == '0') {
+                return parseNumber();
+            }
+            if (end - start == 1) {
+                if (alone) {
                     return 1;
                 }
+                return parseNumber();
             }
-            return value;
+            String digits = source.substring(start, end - 1);
+            index = end - 1;
+            int count = Integer.parseInt(digits);
+            if (count <= 0) {
+                throw new IllegalArgumentException("A count in a formula must be more than zero");
+            }
+            return count;
+        }
+
+        /** Digits after square brackets that end the formula with a sign are the charge, as in [Fe(CN)6]4-. */
+        private int optionalBracketCount() {
+            if (index >= source.length() || !Character.isDigit(source.charAt(index))
+                    || signEndsFormula(endOfDigits(index))) {
+                return 1;
+            }
+            return parseNumber();
+        }
+
+        private int endOfDigits(int start) {
+            int end = start;
+            while (end < source.length() && Character.isDigit(source.charAt(end))) {
+                end++;
+            }
+            return end;
+        }
+
+        /** True if the character at this place is + or -, and it is the last one of the formula. */
+        private boolean signEndsFormula(int place) {
+            return place == source.length() - 1 && (source.charAt(place) == '+' || source.charAt(place) == '-');
         }
 
         private int parseNumber() {
@@ -342,6 +390,22 @@ public final class Formula {
                 size = parseNumber();
             }
             return c == '+' ? size : -size;
+        }
+
+        private static boolean isOpener(char c) {
+            return c == '(' || c == '[' || c == '{';
+        }
+
+        private static boolean isCloser(char c) {
+            return c == ')' || c == ']' || c == '}';
+        }
+
+        private static char closerOf(char opener) {
+            return switch (opener) {
+                case '[' -> ']';
+                case '{' -> '}';
+                default -> ')';
+            };
         }
 
         private static boolean isHydrateMark(char c) {

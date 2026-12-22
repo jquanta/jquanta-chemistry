@@ -133,6 +133,58 @@ public class FormulaTest {
     }
 
     @Test
+    public void testIonsAsTheyAreWrittenAtSchool() {
+        // More than one element, one digit: the digit is a count, and the charge is 1
+        assertIon("NH4+", 1, Element.N, 1, Element.H, 4);
+        assertIon("NO3-", -1, Element.N, 1, Element.O, 3);
+        assertIon("H3O+", 1, Element.H, 3, Element.O, 1);
+        assertIon("MnO4-", -1, Element.Mn, 1, Element.O, 4);
+        assertIon("Fe(OH)2+", 1, Element.Fe, 1, Element.O, 2, Element.H, 2);
+        // Two digits: the last one is the charge
+        assertIon("SO42-", -2, Element.S, 1, Element.O, 4);
+        assertIon("CO32-", -2, Element.C, 1, Element.O, 3);
+        assertIon("PO43-", -3, Element.P, 1, Element.O, 4);
+        assertIon("HPO42-", -2, Element.H, 1, Element.P, 1, Element.O, 4);
+        assertIon("Cr2O72-", -2, Element.Cr, 2, Element.O, 7);
+        assertIon("Hg22+", 2, Element.Hg, 2);
+        assertIon("O22-", -2, Element.O, 2);
+        // A space before the charge reads the same
+        assertEquals(Formula.of("SO42-"), Formula.of("SO4 2-"));
+        // A charge is never 0, so a count that ends with 0 stays whole
+        assertIon("C60+", 1, Element.C, 60);
+        assertIon("C60-", -1, Element.C, 60);
+        // The number after square brackets is the charge of the complex
+        assertIon("[Fe(CN)6]4-", -4, Element.Fe, 1, Element.C, 6, Element.N, 6);
+        assertIon("[Cu(H2O)6]2+", 2, Element.Cu, 1, Element.H, 12, Element.O, 6);
+        assertIon("[Ag(NH3)2]+", 1, Element.Ag, 1, Element.N, 2, Element.H, 6);
+        assertIon("{Fe(CN)6}3-", -3, Element.Fe, 1, Element.C, 6, Element.N, 6);
+        // Square brackets without a charge keep their count
+        assertEquals(2, Formula.of("[Fe(CN)6]2").atomCount(Element.Fe));
+        assertEquals(3, Formula.of("Fe[Fe(CN)6]2").atomCount(Element.Fe));
+        assertEquals(4, Formula.of("[Ag(NH3)2]2O").atomCount(Element.N));
+        // One element alone: the digit is the charge
+        assertIon("Al3+", 3, Element.Al, 1);
+        assertIon("S2-", -2, Element.S, 1);
+    }
+
+    @Test
+    public void testBracketsMustMatch() {
+        assertThrows(IllegalArgumentException.class, () -> Formula.of("[Fe(CN)6)4-"));
+        assertThrows(IllegalArgumentException.class, () -> Formula.of("Ca(OH]2"));
+        assertThrows(IllegalArgumentException.class, () -> Formula.of("Fe(CN)6]"));
+        assertThrows(IllegalArgumentException.class, () -> Formula.of("[Fe(CN)6]0-"));
+        // A count of 0 before the charge
+        assertThrows(IllegalArgumentException.class, () -> Formula.of("SO02-"));
+    }
+
+    private static void assertIon(String text, int charge, Object... elementCounts) {
+        Formula ion = Formula.of(text);
+        assertEquals(charge, ion.charge(), text);
+        assertEquals(Formula.ion(Formula.of(elementCounts).text(), charge), ion, text);
+        assertEquals(text, ion.text());
+    }
+
+    @Test
     public void testIonFromFormulaAndCharge() {
         Formula sulfate = Formula.ion("SO4", -2);
         assertEquals(-2, sulfate.charge());
@@ -144,6 +196,21 @@ public class FormulaTest {
         // The text of an ion can be read back as the same ion
         assertEquals(Formula.ion("Fe", 3), Formula.of(Formula.ion("Fe", 3).text()));
         assertEquals(Formula.ion("OH", -1), Formula.of(Formula.ion("OH", -1).text()));
+
+        // When the formula ends with a digit, ^ shows where the count stops and the charge starts
+        assertEquals("SO4^2-", sulfate.text());
+        assertEquals("NH4+", Formula.ion("NH4", 1).text());
+        assertEquals("NO3-", Formula.ion("NO3", -1).text());
+        assertEquals("Fe3+", Formula.ion("Fe", 3).text());
+        assertEquals("[Fe(CN)6]4-", Formula.ion("[Fe(CN)6]", -4).text());
+        // Superoxide has 2 oxygen atoms and charge 1-: O2- would be oxide, with one atom and charge 2-
+        Formula superoxide = Formula.ion("O2", -1);
+        assertEquals("O2^-", superoxide.text());
+        assertEquals(2, superoxide.totalAtoms());
+        for (Formula ion : java.util.List.of(sulfate, superoxide, Formula.ion("NH4", 1), Formula.ion("PO4", -3),
+                Formula.ion("Hg2", 2), Formula.ion("C60", 1), Formula.ion("[Fe(CN)6]", -4))) {
+            assertEquals(ion, Formula.of(ion.text()), ion.text());
+        }
 
         // Charge 0 is not an ion
         Formula water = Formula.ion("H2O", 0);
