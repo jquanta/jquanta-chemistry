@@ -27,7 +27,7 @@ Lithium is also light. That is why batteries for phones use it: a high voltage, 
 
 Use the metals that the library knows:
 
-lithium, potassium, calcium, sodium, magnesium, aluminium, zinc, iron, nickel, tin, lead, copper, silver, gold.
+lithium, potassium, calcium, sodium, magnesium, aluminum, zinc, iron, nickel, tin, lead, copper, silver, gold.
 
 A real lemon is not a standard cell, so the voltage that you measure is lower. The *order* of the pairs stays the same.
 
