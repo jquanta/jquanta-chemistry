@@ -47,7 +47,7 @@ Making one oxygen molecule takes 4 electrons. `Electrochemistry.energyForElectro
 <details>
 <summary>The answer</summary>
 
-Several megajoules. That is the electrical energy of the splitting itself. A real machine needs more, because it is not 100% efficient, and because the habitat also has to keep the water liquid and the air moving.
+About 50 megajoules (50 MJ) a day, or 14 kilowatt-hours. That is the electrical energy of the splitting itself. A real machine needs more, because it is not 100% efficient, and because the habitat also has to keep the water liquid and the air moving.
 
 </details>
 
