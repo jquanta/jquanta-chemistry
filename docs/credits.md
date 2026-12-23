@@ -38,6 +38,7 @@ JFreeChart draws all our charts. `SimpleChart` is only a small layer on top.
 - **Half-lives:** commonly cited values for school isotopes, such as 5730 years for carbon-14.
 - **Body composition:** rounded mass fractions used in school biology: about 65% oxygen, 18% carbon and 10% hydrogen.
 - **Cold pack:** the enthalpy of solution of ammonium nitrate, about +25.7 kJ/mol.
+- **Lactose-free milk:** milk density and lactose content, and the limits for lactose-free and lactose-reduced, from the Tetra Pak Dairy Processing Handbook; the molar mass of lactose from the NIST Chemistry WebBook; Km of lactase from Dickson, Dickson and Markin (1979, J. Bacteriol. 137); the doses and temperatures of a real dairy from Knudsen and others (2024, International Dairy Journal 154).
 - **Mars breathing:** about 0.84 kg of oxygen per person per day, a rounded resting value.
 
 ## Jacobus van 't Hoff

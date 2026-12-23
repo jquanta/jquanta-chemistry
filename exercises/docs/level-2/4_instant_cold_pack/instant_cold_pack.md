@@ -47,4 +47,4 @@ About 49 g. That is a handful of salt in a small pack.
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-chemistry#for-parents-and-teachers).
 
-**Next:** [Breathing on Mars](../../level-3/1_breathing_on_mars/breathing_on_mars.md).
+**Next:** [Lactose-free milk](../5_lactose_free_milk/lactose_free_milk.md).
