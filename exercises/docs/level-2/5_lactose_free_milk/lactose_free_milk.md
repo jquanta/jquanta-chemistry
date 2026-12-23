@@ -245,7 +245,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - The dairy study (5 °C for 24 hours with 9120 U, 20 °C for 72 hours with 780 U, less than 0.008% left): Knudsen and others (2024), [Impact of hydrolysis method and lactase preparation on proteolysis and glycation in long-term stored lactose-hydrolysed UHT milk](https://doi.org/10.1016/j.idairyj.2024.105946), International Dairy Journal 154.
 - Km of 80 mmol/L in whey, and galactose slowing the lactase: Beltran and Acosta (2012), [Hechos Microbiológicos 3(2)](https://revistas.udea.edu.co/index.php/hm/article/download/18734/16053/65866).
 - The katal and the enzyme unit (1 U = 1 µmol per minute = 16.67 nkat): Wikipedia, [Katal](https://en.wikipedia.org/wiki/Katal) and [Enzyme unit](https://en.wikipedia.org/wiki/Enzyme_unit).
-- Michaelis and Menten, 1913: Wikipedia, [Michaelis–Menten kinetics](https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics).
+- Michaelis and Menten, 1913: Wikipedia, [Michaelis-Menten kinetics](https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics).
 - 2 to 3 times as fast per 10 degrees: Wikipedia, [Q10 (temperature coefficient)](https://en.wikipedia.org/wiki/Q10_(temperature_coefficient)).
 
 **Next:** [Breathing on Mars](../../level-3/1_breathing_on_mars/breathing_on_mars.md).
