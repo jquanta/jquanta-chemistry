@@ -64,6 +64,7 @@ Every subject has its own package in `jquanta.chemistry`.
 | `gases` | `GasLaws` | `pV = nRT`, molar volume and partial pressures |
 | `solutions` | `Solutions` | Dilution, pH of strong acids and bases, titrations |
 | `thermochemistry` | `Thermochemistry` | `q = m c ΔT` and reaction enthalpy |
+| `kinetics` | `EnzymeKinetics` | How fast an enzyme works: katal and Michaelis-Menten |
 | `electrochemistry` | `Electrochemistry` | Cell voltage, electrode potentials and Faraday's law |
 
 `jquanta.chemistry.ChemicalConstants` has the constants that DJUnits does not have, such as Faraday's constant written as a charge per mole.
@@ -135,6 +136,7 @@ You combine several formulas, write your own tests, and get fewer hints.
 2. [Drop by drop](./exercises/docs/level-2/2_drop_by_drop/drop_by_drop.md) - Add base to acid 1 mL at a time and plot pH. Why does it suddenly cliff-jump?
 3. [The mystery white powder](./exercises/docs/level-2/3_mystery_white_powder/mystery_white_powder.md) - Is the powder salt, sugar, baking soda or chalk?
 4. [Instant cold pack](./exercises/docs/level-2/4_instant_cold_pack/instant_cold_pack.md) - How many grams of salt chill a 250 mL pack by 15 °C?
+5. [Lactose-free milk](./exercises/docs/level-2/5_lactose_free_milk/lactose_free_milk.md) - How much lactase makes a liter of milk lactose-free, and why is the last bit so slow?
 
 ### Level 3: from about 17 years old
 
