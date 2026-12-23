@@ -1,6 +1,6 @@
 # For teachers: choose a chemistry exercise
 
-**Ten exercises in which students discover chemistry by programming it. This page helps you choose one, prepare it and discuss it.**
+**Eleven exercises in which students discover chemistry by programming it. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers](https://jquanta.dev/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
@@ -34,6 +34,7 @@
 | [2. Drop by drop](../exercises/docs/level-2/2_drop_by_drop/drop_by_drop.md) | Titration, pH | Charts | Reading a chart | Step 2 |
 | [3. Mystery white powder](../exercises/docs/level-2/3_mystery_white_powder/mystery_white_powder.md) | Mass percent, formulas | Best-match search | Percentages, squares | Step 2 |
 | [4. Instant cold pack](../exercises/docs/level-2/4_instant_cold_pack/instant_cold_pack.md) | Enthalpy, `q = mcΔT` | Combining formulas | Nothing else | Step 2 |
+| [5. Lactose-free milk](../exercises/docs/level-2/5_lactose_free_milk/lactose_free_milk.md) | Enzymes, katal, Michaelis-Menten | Loops of small steps, a search, charts | Ratios, a power for Q10 | Step 3 |
 
 ### Level 3: from about 17 years old
 
@@ -51,9 +52,10 @@
 | Baking soda balloon | Inflate a balloon on a bottle | Baking soda, vinegar, bottle, balloon |
 | Drop by drop | Titrate if your school has a burette, or follow the chart | Acid, base, indicator |
 | Instant cold pack | Dissolve ammonium nitrate in water | Thermometer, scales |
+| Lactose-free milk | Put lactase drops in one glass of milk and nothing in another, and keep both in the fridge. After a day, which one tastes sweeter? | Lactase drops from a pharmacy, milk, two glasses |
 | Descaling the kettle | Look at limescale, don't drink the vinegar afterwards | Kettle, vinegar |
 
-**Take care:** vinegar and baking soda are kitchen chemicals, but nobody drinks the mixture. Ammonium nitrate is an oxidizer: use a school cold pack, or a teacher demonstration, not a large amount at home.
+**Take care:** vinegar and baking soda are kitchen chemicals, but nobody drinks the mixture. Ammonium nitrate is an oxidizer: use a school cold pack, or a teacher demonstration, not a large amount at home. For the milk, keep both glasses in the fridge: milk that has stood warm for hours is not for drinking.
 
 ## Questions to discuss
 
@@ -61,6 +63,7 @@
 - **Drop by drop:** why does pH hardly change, and then jump?
 - **The better lemon battery:** lithium gives a high voltage. Why is a lithium battery still small and light?
 - **Mystery white powder:** two powders can have similar percentages. How sure is the program?
+- **Lactose-free milk:** half of the lactose is split in 14 hours. Why does the other half take almost twice as long?
 
 ## Solutions and tests
 

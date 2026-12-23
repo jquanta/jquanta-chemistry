@@ -6,6 +6,14 @@ Every version of JQuanta Chemistry, newest first. The version on top, with "Not 
 
 Not released yet.
 
+### The exercises
+
+- New in level 2: Lactose-free milk, about enzymes, katal and why the last bit of lactose is so slow.
+
+### The formulas
+
+- `EnzymeKinetics`, new in the package `kinetics`: `michaelisMenten` and `timeToConvert`, for how fast an enzyme works.
+
 ## 0.1.0 (23 December 2026)
 
 The first version: 10 exercises, and the formulas on Maven Central.
