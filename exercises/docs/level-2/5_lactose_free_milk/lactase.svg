@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="A liter of milk. The enzyme lactase cuts each lactose molecule into two smaller sugars: glucose and galactose">
+  <rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+  <clipPath id="card"><rect width="800" height="420" rx="12"/></clipPath>
+  <g clip-path="url(#card)">
+  <path d="M70 160L100 120H180L210 160V350H70Z" fill="#fff" stroke="#1d3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100 120L120 92H160L180 120" fill="#e4e7ec" stroke="#1d3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 160H210" fill="none" stroke="#1d3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="70" y="200" width="140" height="70" fill="#6fa8dc"/>
+  <path d="M70 200H210M70 270H210" fill="none" stroke="#1d3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="245" text-anchor="middle" font-size="30" fill="#fff" font-weight="bold">MILK</text>
+  <text x="140" y="318" text-anchor="middle" font-size="24" fill="#1d3557" font-weight="bold">1 L</text>
+  <path d="M327.7 186.0L300.0 202.0L272.3 186.0L272.3 154.0L300.0 138.0L327.7 154.0Z" fill="#f4e3a1" stroke="#1d3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M427.7 186.0L400.0 202.0L372.3 186.0L372.3 154.0L400.0 138.0L427.7 154.0Z" fill="#f9c97c" stroke="#1d3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M328 170H372" fill="none" stroke="#1d3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="350" y="118" text-anchor="middle" font-size="20" fill="#222" font-weight="bold">lactose</text>
+  <path d="M326 150L362 268M374 150L338 268" fill="none" stroke="#3a86c8" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="350" cy="228" r="5" fill="#1d3557"/>
+  <circle cx="326" cy="290" r="19" fill="#f4f7fb" stroke="#3a86c8" stroke-width="8"/>
+  <circle cx="374" cy="290" r="19" fill="#f4f7fb" stroke="#3a86c8" stroke-width="8"/>
+  <text x="350" y="350" text-anchor="middle" font-size="20" fill="#3a86c8" font-weight="bold">lactase</text>
+  <text x="350" y="374" text-anchor="middle" font-size="16" fill="#3a86c8">the enzyme</text>
+  <path d="M462 200H532" fill="none" stroke="#c8452f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M526 188L546 200L526 212Z" fill="#c8452f"/>
+  <text x="504" y="236" text-anchor="middle" font-size="18" fill="#c8452f" font-weight="bold">+ water</text>
+  <path d="M645.7 166.0L618.0 182.0L590.3 166.0L590.3 134.0L618.0 118.0L645.7 134.0Z" fill="#f4e3a1" stroke="#1d3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M735.7 266.0L708.0 282.0L680.3 266.0L680.3 234.0L708.0 218.0L735.7 234.0Z" fill="#f9c97c" stroke="#1d3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="618" y="212" text-anchor="middle" font-size="20" fill="#222" font-weight="bold">galactose</text>
+  <text x="708" y="312" text-anchor="middle" font-size="20" fill="#222" font-weight="bold">glucose</text>
+  </g>
+  <text x="400" y="46" text-anchor="middle" font-size="24" fill="#222" font-weight="bold">How much lactase makes a liter of milk lactose-free?</text>
+</svg>
