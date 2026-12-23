@@ -2,9 +2,7 @@
 
 Every version of JQuanta Chemistry, newest first. The version on top, with "Not released yet", is the one that is being made: add a line there for every change that you notice when you use it.
 
-## 0.1.0
-
-Not released yet.
+## 0.1.0 (23 December 2026)
 
 The first version of JQuanta Chemistry.
 
@@ -23,4 +21,4 @@ The first version of JQuanta Chemistry.
 
 ### Uses
 
-- Java 25, DJUnits 6.1.0, and JQuanta Common 0.2.0 for the charts of the exercises.
+- Java 25, DJUnits 6.1.0, and JQuanta Common 0.3.0 for the charts of the exercises.
