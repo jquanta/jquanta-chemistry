@@ -8,7 +8,7 @@ Not released yet.
 
 ## 0.1.0 (23 December 2026)
 
-The first version of JQuanta Chemistry.
+The first version: 10 exercises, and the formulas on Maven Central.
 
 ### The exercises
 
