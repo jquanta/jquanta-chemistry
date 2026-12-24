@@ -14,6 +14,10 @@ Not released yet.
 
 - `EnzymeKinetics`, new in the package `kinetics`: `michaelisMenten` and `timeToConvert`, for how fast an enzyme works.
 
+### Uses
+
+- JQuanta Common 0.3.1, with a fix for maps across the date line.
+
 ## 0.1.0 (23 December 2026)
 
 The first version: 10 exercises, and the formulas on Maven Central.
