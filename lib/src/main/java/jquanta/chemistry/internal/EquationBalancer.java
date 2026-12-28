@@ -1,5 +1,7 @@
 package jquanta.chemistry.internal;
 
+import jquanta.common.Fraction;
+
 import java.math.BigInteger;
 import java.util.ArrayList;
 import java.util.List;
@@ -10,6 +12,8 @@ import java.util.List;
 /// This class is public because the reaction package needs it, but it is not meant for your own program.
 public final class EquationBalancer {
 
+    private static final Fraction MINUS_ONE = new Fraction(-1, 1);
+
     private EquationBalancer() {
     }
 
@@ -17,6 +21,7 @@ public final class EquationBalancer {
     ///
     /// @param matrix rows are conserved quantities, columns are substances
     /// @return the smallest positive whole-number coefficients, or an empty array if the equation cannot be balanced
+    /// @throws ArithmeticException if a number on the way is too large for a [Fraction]. No real reaction comes close
     public static int[] balance(int[][] matrix) {
         if (matrix.length == 0 || matrix[0].length == 0) {
             throw new IllegalArgumentException("A reaction needs substances on both sides");
@@ -29,37 +34,36 @@ public final class EquationBalancer {
                 throw new IllegalArgumentException("Every row of the equation matrix must have the same length");
             }
             for (int c = 0; c < cols; c++) {
-                a[r][c] = Fraction.of(matrix[r][c]);
+                a[r][c] = new Fraction(matrix[r][c], 1);
             }
         }
 
         int[] pivotColumn = new int[rows];
         int rank = 0;
         for (int col = 0; col < cols && rank < rows; col++) {
+            // Fractions are exact, so every row without a 0 here is equally good
             int pivot = rank;
-            for (int r = rank + 1; r < rows; r++) {
-                if (a[r][col].abs().compareTo(a[pivot][col].abs()) > 0) {
-                    pivot = r;
-                }
+            while (pivot < rows && isZero(a[pivot][col])) {
+                pivot++;
             }
-            if (a[pivot][col].isZero()) {
+            if (pivot == rows) {
                 continue;
             }
             Fraction[] swap = a[rank];
             a[rank] = a[pivot];
             a[pivot] = swap;
 
-            Fraction pivotValue = a[rank][col];
+            Fraction oneOverPivot = new Fraction(a[rank][col].denominator(), a[rank][col].numerator());
             for (int c = 0; c < cols; c++) {
-                a[rank][c] = a[rank][c].divide(pivotValue);
+                a[rank][c] = a[rank][c].times(oneOverPivot);
             }
             for (int r = 0; r < rows; r++) {
-                if (r == rank || a[r][col].isZero()) {
+                if (r == rank || isZero(a[r][col])) {
                     continue;
                 }
-                Fraction factor = a[r][col];
+                Fraction minusFactor = a[r][col].times(MINUS_ONE);
                 for (int c = 0; c < cols; c++) {
-                    a[r][c] = a[r][c].subtract(factor.multiply(a[rank][c]));
+                    a[r][c] = a[r][c].plus(minusFactor.times(a[rank][c]));
                 }
             }
             pivotColumn[rank] = col;
@@ -92,9 +96,9 @@ public final class EquationBalancer {
                 int col = pivotColumn[i];
                 Fraction sum = Fraction.ZERO;
                 for (int c = col + 1; c < cols; c++) {
-                    sum = sum.add(a[i][c].multiply(solution[c]));
+                    sum = sum.plus(a[i][c].times(solution[c]));
                 }
-                solution[col] = sum.negate();
+                solution[col] = sum.times(MINUS_ONE);
             }
             int[] integers = toSmallestIntegers(solution);
             if (integers != null && allNonZero(integers) && conserves(matrix, integers)) {
@@ -104,6 +108,10 @@ public final class EquationBalancer {
             }
         }
         return new int[0];
+    }
+
+    private static boolean isZero(Fraction fraction) {
+        return fraction.numerator() == 0;
     }
 
     private static boolean conserves(int[][] matrix, int[] coefficients) {
@@ -122,12 +130,13 @@ public final class EquationBalancer {
     private static int[] toSmallestIntegers(Fraction[] values) {
         BigInteger lcm = BigInteger.ONE;
         for (Fraction value : values) {
-            lcm = lcm(lcm, value.denominator());
+            lcm = lcm(lcm, BigInteger.valueOf(value.denominator()));
         }
         BigInteger[] whole = new BigInteger[values.length];
         BigInteger gcd = BigInteger.ZERO;
         for (int i = 0; i < values.length; i++) {
-            whole[i] = values[i].numerator().multiply(lcm.divide(values[i].denominator()));
+            whole[i] = BigInteger.valueOf(values[i].numerator())
+                    .multiply(lcm.divide(BigInteger.valueOf(values[i].denominator())));
             gcd = gcd.gcd(whole[i].abs());
         }
         if (gcd.signum() == 0) {
