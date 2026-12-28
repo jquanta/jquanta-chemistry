@@ -18,6 +18,21 @@ public class EquationBalancerTest {
     }
 
     @Test
+    public void testAFamousHardOne() {
+        // 10 Cr7N66H96C42O24 + 1176 KMnO4 + 1399 H2SO4 -> 35 K2Cr2O7 + 1176 MnSO4 + 420 CO2 + 660 KNO3 + 223 K2SO4 + 1879 H2O
+        assertArrayEquals(new int[] {10, 1176, 1399, 35, 1176, 420, 660, 223, 1879}, EquationBalancer.balance(new int[][] {
+                {7, 0, 0, -2, 0, 0, 0, 0, 0}, // Cr
+                {66, 0, 0, 0, 0, 0, -1, 0, 0}, // N
+                {96, 0, 2, 0, 0, 0, 0, 0, -2}, // H
+                {42, 0, 0, 0, 0, -1, 0, 0, 0}, // C
+                {24, 4, 4, -7, -4, -2, -3, -4, -1}, // O
+                {0, 1, 0, -2, 0, 0, -1, -2, 0}, // K
+                {0, 1, 0, 0, -1, 0, 0, 0, 0}, // Mn
+                {0, 0, 1, 0, -1, 0, 0, -1, 0} // S
+        }));
+    }
+
+    @Test
     public void testNoAnswer() {
         // H2 -> O2 : H: 2, 0; O: 0, -2. Only zero of each would work.
         assertEquals(0, EquationBalancer.balance(new int[][] {
