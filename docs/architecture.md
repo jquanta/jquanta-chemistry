@@ -2,7 +2,7 @@
 
 All subjects of JQuanta are built in the same way, in layers. [The architecture](https://jquanta.dev/docs/architecture.html) shows how, what they share, and how to add a formula. This page is about what is special in chemistry.
 
-![Programs at the top, the chemistry library and SimpleChart in the middle, and DJUnits as the foundation](architecture.svg)
+![Programs at the top, the chemistry library and JQuanta Common in the middle, and DJUnits as the foundation](architecture.svg)
 
 ## The layers in chemistry
 
@@ -51,8 +51,14 @@ Java can't catch everything:
 2. **Does it belong to an element?** Then it is in `Element`.
 3. **Is it the same everywhere?** Then it is in `ChemicalConstants`.
 
+## What comes from JQuanta Common?
+
+What more than one subject needs exists once, in JQuanta Common. The library uses only the parts that calculate. To balance a reaction, for example, it needs exact fractions, because 1.999999 is not 2. That is the `Fraction` of JQuanta Common.
+
+The library never opens a window: charts are for the exercises. `OnlyCalculationsTest` checks that.
+
 ## Packages
 
 Every part of chemistry has its own package. Packages may use each other, but never in a circle. `ArchitectureTest` fails if there is a circle.
 
-The package `internal` has helpers for exact fractions, equation balancing and temperatures. They are public because other packages need them, but they are not meant for your own program.
+The package `internal` has helpers for equation balancing and temperatures. They are public because other packages need them, but they are not meant for your own program.

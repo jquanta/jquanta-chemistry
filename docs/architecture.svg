@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 980" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
 <title id="t">How JQuanta Chemistry is built</title>
-<desc id="d">Layers. At the top the exercises and examples. In the middle the chemistry library and SimpleChart. At the bottom DJUnits.</desc>
+<desc id="d">Layers. At the top the exercises and examples. In the middle the chemistry library and JQuanta Common, with charts and exact fractions. The programs and the library both use JQuanta Common. At the bottom DJUnits.</desc>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#444"/></marker></defs>
 <rect width="1200" height="980" rx="12" fill="#f4f7fb"/>
 <text x="40" y="44" font-size="16" font-weight="bold" fill="#57606a">PROGRAMS: ask a question and show the answer</text>
@@ -65,16 +65,17 @@
 <text x="551" y="594" font-size="14" fill="#222">acid and base</text>
 <text x="60" y="650" font-size="16" font-weight="bold" fill="#222">ChemicalConstants</text>
 <text x="250" y="650" font-size="15" fill="#222">has Faraday and the gas constant.</text>
-<text x="60" y="680" font-size="15" fill="#222">internal has fractions, balancing and temperatures.</text>
+<text x="60" y="680" font-size="15" fill="#222">internal has balancing and temperatures.</text>
 <rect x="900" y="300" width="260" height="120" rx="10" fill="#e8f1fb" stroke="#1f5fa8" stroke-width="2"/>
-<text x="918" y="344" font-size="20" font-weight="bold" fill="#222">SimpleChart</text>
-<text x="918" y="376" font-size="16" fill="#222">Show it in three steps</text>
-<text x="918" y="400" font-size="15" fill="#57606a" font-family="Menlo, Consolas, monospace">jquanta.common.charts</text>
+<text x="918" y="344" font-size="20" font-weight="bold" fill="#222">JQuanta Common</text>
+<text x="918" y="376" font-size="16" fill="#222">Charts and exact fractions</text>
+<text x="918" y="400" font-size="15" fill="#57606a" font-family="Menlo, Consolas, monospace">jquanta.common</text>
 <rect x="900" y="480" width="260" height="110" rx="10" fill="#eceef1" stroke="#6b7280" stroke-width="2"/>
 <text x="918" y="524" font-size="20" font-weight="bold" fill="#222">JFreeChart</text>
 <text x="918" y="556" font-size="16" fill="#222">Knows all about charts</text>
 <path d="M450 168V238" fill="none" stroke="#444" stroke-width="2.5" marker-end="url(#a)"/>
 <path d="M890 168V198H1030V298" fill="none" stroke="#444" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M860 360H898" fill="none" stroke="#444" stroke-width="2.5" marker-end="url(#a)"/>
 <path d="M1030 420V478" fill="none" stroke="#444" stroke-width="2.5" marker-end="url(#a)"/>
 <path d="M450 740V800" fill="none" stroke="#444" stroke-width="2.5" marker-end="url(#a)"/>
 <text x="40" y="790" font-size="16" font-weight="bold" fill="#57606a">FOUNDATION: knows quantities and units</text>
