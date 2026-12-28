@@ -36,7 +36,7 @@ You need Java 25 or newer. For the exercises, download this repository and open 
 
 | Folder | What it is |
 |---|---|
-| [`lib`](./lib) | The library. It needs nothing but DJUnits |
+| [`lib`](./lib) | The library. It uses DJUnits, and the parts of JQuanta Common that calculate, such as `Fraction`. It never opens a window |
 | [`exercises`](./exercises) | The exercises and examples. They use `SimpleChart` to draw charts |
 
 - Run [`EverydayChemistry`](./exercises/src/main/java/jquanta/chemistry/exercises/examples/EverydayChemistry.java) to see what the library can do.
@@ -85,9 +85,9 @@ Every subject has its own package in `jquanta.chemistry`.
 
 There are layers: programs ask the question, the chemical model knows substances, the formula modules know the calculations, and DJUnits knows quantities and units.
 
-![Programs at the top, the chemistry library and SimpleChart in the middle, and DJUnits as the foundation](./docs/architecture.svg)
+![Programs at the top, the chemistry library and JQuanta Common in the middle, and DJUnits as the foundation](./docs/architecture.svg)
 
-The library needs nothing but DJUnits. [Inside the chemistry library](./docs/architecture.md) tells you more. [The architecture](https://jquanta.dev/docs/architecture.html) of all subjects is on our website, with how to add a formula.
+The library uses DJUnits, and the parts of JQuanta Common that calculate. [Inside the chemistry library](./docs/architecture.md) tells you more. [The architecture](https://jquanta.dev/docs/architecture.html) of all subjects is on our website, with how to add a formula.
 
 ## Examples
 
