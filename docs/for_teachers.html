@@ -97,11 +97,11 @@ chemistry exercise</h1>
 <p><strong>Eleven exercises in which students discover chemistry by
 programming it. This page helps you choose one, prepare it and discuss
 it.</strong></p>
-<p><strong>Read first:</strong> <a href="https://jquanta.dev/docs/for_teachers.html">For teachers</a> tells
-you what is the same for every subject: how an exercise works, why Java
-checks the units, and what your school computers need.</p>
+<p><strong>Read first:</strong> <a href="https://jquanta.dev/docs/for_teachers.html">For teachers and
+parents</a> has everything that is the same for every subject: how you
+can help, how to install it, and what the three levels mean.</p>
 <p><strong>On this page:</strong> <a href="#where-to-start">Where to
-start</a> · <a href="#choose-an-exercise">Choose an exercise</a> · <a href="#do-it-for-real">Do it for real</a> · <a href="#questions-to-discuss">Questions to discuss</a> · <a href="#solutions-and-tests">Solutions and tests</a></p>
+start</a> · <a href="#what-it-covers">What it covers</a> · <a href="#choose-an-exercise">Choose an exercise</a> · <a href="#do-it-for-real">Do it for real</a> · <a href="#questions-to-discuss">Questions to discuss</a> · <a href="#solutions-and-tests">Solutions and tests</a></p>
 <h2 id="where-to-start">Where to start</h2>
 <ul>
 <li><strong>They are new to Java:</strong> begin with <a href="../exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.html">What
@@ -109,6 +109,87 @@ are you made of?</a>, and do the first four exercises in order.</li>
 <li><strong>They know some Java:</strong> do the first exercise to learn
 how quantities work, then choose what fits your lesson.</li>
 </ul>
+<h2 id="what-it-covers">What it covers</h2>
+<p>The topics in this table are close to those of the <a href="https://www.ibo.org/globalassets/new-structure/recognition/pdfs/dp_sciences_chemistry_subject-brief_jan_2022_e.pdf">IB
+Diploma</a>, because schools in many countries use it. Your own
+curriculum may put them in another order. An exercise shows one part of
+a topic, and doesn&#39;t replace a chapter.</p>
+<table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Exercises</th>
+<th>In the library</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Atoms and the mole</td>
+<td><a href="../exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.html">What
+are you made of?</a></td>
+<td><code>Element</code>, <code>Isotope</code>,
+<code>MolarMass</code></td>
+</tr>
+<tr>
+<td>The periodic table</td>
+<td><a href="../exercises/docs/level-1/2_search_the_periodic_table/search_the_periodic_table.html">Search
+the periodic table</a></td>
+<td><code>Element</code>, <code>ElementCategory</code></td>
+</tr>
+<tr>
+<td>Formulas and mass percent</td>
+<td><a href="../exercises/docs/level-2/3_mystery_white_powder/mystery_white_powder.html">Mystery
+white powder</a></td>
+<td><code>Formula</code>, <code>Compound</code></td>
+</tr>
+<tr>
+<td>Balancing, and how much you get</td>
+<td><a href="../exercises/docs/level-1/3_petrol_and_exhaust/petrol_and_exhaust.html">Petrol
+and exhaust</a>, <a href="../exercises/docs/level-1/4_baking_soda_balloon/baking_soda_balloon.html">Baking
+soda balloon</a></td>
+<td><code>Reaction</code>, <code>Stoichiometry</code></td>
+</tr>
+<tr>
+<td>Gases</td>
+<td><a href="../exercises/docs/level-1/4_baking_soda_balloon/baking_soda_balloon.html">Baking
+soda balloon</a>, <a href="../exercises/docs/level-3/2_descaling_the_kettle/descaling_the_kettle.html">Descaling
+the kettle</a></td>
+<td><code>GasLaws</code></td>
+</tr>
+<tr>
+<td>Energy in reactions</td>
+<td><a href="../exercises/docs/level-2/4_instant_cold_pack/instant_cold_pack.html">Instant
+cold pack</a></td>
+<td><code>Thermochemistry</code></td>
+</tr>
+<tr>
+<td>How fast a reaction goes</td>
+<td><a href="../exercises/docs/level-2/5_lactose_free_milk/lactose_free_milk.html">Lactose-free
+milk</a></td>
+<td><code>EnzymeKinetics</code></td>
+</tr>
+<tr>
+<td>Acids and bases</td>
+<td><a href="../exercises/docs/level-2/2_drop_by_drop/drop_by_drop.html">Drop
+by drop</a>, <a href="../exercises/docs/level-3/2_descaling_the_kettle/descaling_the_kettle.html">Descaling
+the kettle</a></td>
+<td><code>Solutions</code>, <code>Ph</code></td>
+</tr>
+<tr>
+<td>Electrons that move: batteries and electrolysis</td>
+<td><a href="../exercises/docs/level-2/1_the_better_lemon_battery/the_better_lemon_battery.html">The
+better lemon battery</a>, <a href="../exercises/docs/level-3/1_breathing_on_mars/breathing_on_mars.html">Breathing
+on Mars</a></td>
+<td><code>Electrochemistry</code></td>
+</tr>
+<tr>
+<td><strong>Not yet</strong></td>
+<td>Bonds between atoms, the shape of molecules, chemical equilibrium,
+weak acids, entropy, organic chemistry</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 <h2 id="choose-an-exercise">Choose an exercise</h2>
 <p><em>Maths</em> is what students need besides adding, subtracting,
 multiplying and dividing. Short on time? After the step in the last
@@ -307,19 +388,13 @@ percentages. How sure is the program?</li>
 14 hours. Why does the other half take almost twice as long?</li>
 </ul>
 <h2 id="solutions-and-tests">Solutions and tests</h2>
-<p>The complete programs are on a separate branch on GitHub, with the
-name <code>solutions</code>. Students who download the project don&#39;t
-have them.</p>
-<ul>
-<li><a href="https://github.com/jquanta/jquanta-chemistry/tree/solutions/exercises/src/main/java/jquanta/chemistry/exercises">See
-the solutions</a>, in a folder for each level</li>
-<li><a href="https://github.com/jquanta/jquanta-chemistry/tree/solutions/exercises/src/test/java/jquanta/chemistry/exercises">See
-their tests</a>: on that branch, all tests are switched on</li>
-<li><a href="https://github.com/jquanta/jquanta-chemistry/archive/refs/heads/solutions.zip">Download
-everything with the solutions</a>, to run them yourself</li>
-</ul>
-<p>The starter tests of the first exercises are switched off, so
-students can switch them on themselves.</p>
+<p>The complete programs are on the branch <code>solutions</code>: <a href="https://github.com/jquanta/jquanta-chemistry/tree/solutions/exercises/src/main/java/jquanta/chemistry/exercises">see
+the solutions</a>, in a folder for each level, <a href="https://github.com/jquanta/jquanta-chemistry/tree/solutions/exercises/src/test/java/jquanta/chemistry/exercises">see
+their tests</a>, or <a href="https://github.com/jquanta/jquanta-chemistry/archive/refs/heads/solutions.zip">download
+everything</a> to run them yourself.</p>
+<p><strong>Tests for students:</strong> What are you made of? and Search
+the periodic table come with tests that students switch on
+themselves.</p>
 <p><a href="https://github.com/jquanta/jquanta-chemistry#what-it-cannot-do">What
 it cannot do</a> lists the most important limits of the formulas.</p>
 <nav><a class="home" href="../index.html">← JQuanta Chemistry</a></nav>
