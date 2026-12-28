@@ -14,6 +14,10 @@ Not released yet.
 
 - `EnzymeKinetics`, new in the package `kinetics`: `michaelisMenten` and `timeToConvert`, for how fast an enzyme works.
 
+### The website
+
+- [For teachers](https://jquanta.dev/chemistry/docs/for_teachers.html) shows which topics the exercises cover, and which ones are not there yet. What is the same for every subject moved to [For teachers and parents](https://jquanta.dev/docs/for_teachers.html).
+
 ### Uses
 
 - JQuanta Common 0.3.1, with a fix for maps across the date line.

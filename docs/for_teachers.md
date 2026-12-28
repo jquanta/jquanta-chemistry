@@ -2,14 +2,31 @@
 
 **Eleven exercises in which students discover chemistry by programming it. This page helps you choose one, prepare it and discuss it.**
 
-**Read first:** [For teachers](https://jquanta.dev/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
+**Read first:** [For teachers and parents](https://jquanta.dev/docs/for_teachers.html) has everything that is the same for every subject: how you can help, how to install it, and what the three levels mean.
 
-**On this page:** [Where to start](#where-to-start) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [Solutions and tests](#solutions-and-tests)
+**On this page:** [Where to start](#where-to-start) · [What it covers](#what-it-covers) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [Solutions and tests](#solutions-and-tests)
 
 ## Where to start
 
 - **They are new to Java:** begin with [What are you made of?](../exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.md), and do the first four exercises in order.
 - **They know some Java:** do the first exercise to learn how quantities work, then choose what fits your lesson.
+
+## What it covers
+
+The topics in this table are close to those of the [IB Diploma](https://www.ibo.org/globalassets/new-structure/recognition/pdfs/dp_sciences_chemistry_subject-brief_jan_2022_e.pdf), because schools in many countries use it. Your own curriculum may put them in another order. An exercise shows one part of a topic, and doesn't replace a chapter.
+
+| Topic | Exercises | In the library |
+|---|---|---|
+| Atoms and the mole | [What are you made of?](../exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.md) | `Element`, `Isotope`, `MolarMass` |
+| The periodic table | [Search the periodic table](../exercises/docs/level-1/2_search_the_periodic_table/search_the_periodic_table.md) | `Element`, `ElementCategory` |
+| Formulas and mass percent | [Mystery white powder](../exercises/docs/level-2/3_mystery_white_powder/mystery_white_powder.md) | `Formula`, `Compound` |
+| Balancing, and how much you get | [Petrol and exhaust](../exercises/docs/level-1/3_petrol_and_exhaust/petrol_and_exhaust.md), [Baking soda balloon](../exercises/docs/level-1/4_baking_soda_balloon/baking_soda_balloon.md) | `Reaction`, `Stoichiometry` |
+| Gases | [Baking soda balloon](../exercises/docs/level-1/4_baking_soda_balloon/baking_soda_balloon.md), [Descaling the kettle](../exercises/docs/level-3/2_descaling_the_kettle/descaling_the_kettle.md) | `GasLaws` |
+| Energy in reactions | [Instant cold pack](../exercises/docs/level-2/4_instant_cold_pack/instant_cold_pack.md) | `Thermochemistry` |
+| How fast a reaction goes | [Lactose-free milk](../exercises/docs/level-2/5_lactose_free_milk/lactose_free_milk.md) | `EnzymeKinetics` |
+| Acids and bases | [Drop by drop](../exercises/docs/level-2/2_drop_by_drop/drop_by_drop.md), [Descaling the kettle](../exercises/docs/level-3/2_descaling_the_kettle/descaling_the_kettle.md) | `Solutions`, `Ph` |
+| Electrons that move: batteries and electrolysis | [The better lemon battery](../exercises/docs/level-2/1_the_better_lemon_battery/the_better_lemon_battery.md), [Breathing on Mars](../exercises/docs/level-3/1_breathing_on_mars/breathing_on_mars.md) | `Electrochemistry` |
+| **Not yet** | Bonds between atoms, the shape of molecules, chemical equilibrium, weak acids, entropy, organic chemistry |  |
 
 ## Choose an exercise
 
@@ -67,12 +84,8 @@
 
 ## Solutions and tests
 
-The complete programs are on a separate branch on GitHub, with the name `solutions`. Students who download the project don't have them.
+The complete programs are on the branch `solutions`: [see the solutions](https://github.com/jquanta/jquanta-chemistry/tree/solutions/exercises/src/main/java/jquanta/chemistry/exercises), in a folder for each level, [see their tests](https://github.com/jquanta/jquanta-chemistry/tree/solutions/exercises/src/test/java/jquanta/chemistry/exercises), or [download everything](https://github.com/jquanta/jquanta-chemistry/archive/refs/heads/solutions.zip) to run them yourself.
 
-- [See the solutions](https://github.com/jquanta/jquanta-chemistry/tree/solutions/exercises/src/main/java/jquanta/chemistry/exercises), in a folder for each level
-- [See their tests](https://github.com/jquanta/jquanta-chemistry/tree/solutions/exercises/src/test/java/jquanta/chemistry/exercises): on that branch, all tests are switched on
-- [Download everything with the solutions](https://github.com/jquanta/jquanta-chemistry/archive/refs/heads/solutions.zip), to run them yourself
-
-The starter tests of the first exercises are switched off, so students can switch them on themselves.
+**Tests for students:** What are you made of? and Search the periodic table come with tests that students switch on themselves.
 
 [What it cannot do](https://github.com/jquanta/jquanta-chemistry#what-it-cannot-do) lists the most important limits of the formulas.
