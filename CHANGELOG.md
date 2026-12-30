@@ -23,6 +23,10 @@ Ten of the eleven exercises are new inside: more to discover, clearer words, and
 - Descaling the kettle: where limescale comes from, how often to clean in Amsterdam and London, and vinegar against citric acid.
 - Tests for students in all four exercises of level 1.
 
+### The website
+
+- The page Thanks and sources is gone. The website [thanks the makers of the libraries](https://jquanta.dev/docs/about.html#acknowledgments) for all subjects together, and lists [the libraries with their licenses](https://jquanta.dev/docs/development.html#libraries). Every exercise has its own sources.
+
 ### Uses
 
 - JQuanta Common 0.7.0: in your own programs, you can fly through molecules and crystals, and watch an electron jump between its levels.

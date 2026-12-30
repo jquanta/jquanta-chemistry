@@ -168,7 +168,9 @@ There is a solution for every exercise. To make cheating a bit less easy, they a
 
 Made as a sibling of JQuanta Physics, in the same spirit: chemistry for everybody, in a language that a computer can check.
 
-JQuanta Chemistry is built on [DJUnits](https://djunits.org/manual/) by Alexander Verbraeck, Peter Knoppers and Wouter Schakel, and draws its charts with [JFreeChart](https://www.jfree.org/jfreechart/). [Thanks and sources](./docs/credits.md) has the licenses and the origin of the numbers.
+JQuanta Chemistry is built on [DJUnits](https://djunits.org/manual/) by Alexander Verbraeck, Peter Knoppers and Wouter Schakel, and draws its charts with [JFreeChart](https://www.jfree.org/jfreechart/). The website [thanks the people who made them](https://jquanta.dev/docs/about.html#acknowledgments), and has [all libraries with their licenses](https://jquanta.dev/docs/development.html#libraries).
+
+The sources of our numbers are at the bottom of every exercise page, and in the comments of the library.
 
 ## License
 
