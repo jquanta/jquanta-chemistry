@@ -36,10 +36,8 @@ JFreeChart draws all our charts. `SimpleChart` is only a small layer on top.
 - **Electronegativity:** the Pauling scale.
 - **Electrode potentials:** standard reduction potentials at 25 °C, as in school tables.
 - **Half-lives:** commonly cited values for school isotopes, such as 5730 years for carbon-14.
-- **Body composition:** rounded mass fractions used in school biology: about 65% oxygen, 18% carbon and 10% hydrogen.
-- **Cold pack:** the enthalpy of solution of ammonium nitrate, about +25.7 kJ/mol.
 - **Lactose-free milk:** milk density and lactose content, and the limits for lactose-free and lactose-reduced, from the Tetra Pak Dairy Processing Handbook; the molar mass of lactose from the NIST Chemistry WebBook; Km of lactase from Dickson, Dickson and Markin (1979, J. Bacteriol. 137); the doses and temperatures of a real dairy from Knudsen and others (2024, International Dairy Journal 154).
-- **Mars breathing:** about 0.84 kg of oxygen per person per day, a rounded resting value.
+- **The other exercises:** each page has its own sources at the bottom, under *Where the numbers come from*.
 
 ## Jacobus van 't Hoff
 
@@ -47,4 +45,4 @@ Jacobus Henricus van 't Hoff (1852-1911) received the first Nobel Prize in Chemi
 
 ## Siblings
 
-This library has three siblings, [JQuanta Physics](https://jquanta.dev/physics/), [JQuanta Biology](https://jquanta.dev/biology/) and [JQuanta Maths](https://jquanta.dev/maths/). All of them use Java 25, and have the same way of teaching: questions first. They also share `SimpleChart`, which was first made for JQuanta Physics.
+This library is one of the subjects of [JQuanta](https://jquanta.dev/). All of them use Java 25, and have the same way of teaching: questions first. They also share `SimpleChart`, which was first made for JQuanta Physics.

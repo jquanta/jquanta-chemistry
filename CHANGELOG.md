@@ -6,6 +6,23 @@ Every version of JQuanta Chemistry, newest first. The version on top, with "Not 
 
 Not released yet.
 
+Ten of the eleven exercises are new inside: more to discover, clearer words, and sources on every page.
+
+### The exercises
+
+- Every exercise starts with a guess, and ends with how sure the answer is, answers to the extra challenges, and where the numbers come from.
+- What are you made of?: a new step takes the water out of your body, and then another element wins.
+- Search the periodic table: repaired a mistake. Rubidium and cesium don't float on water, they sink.
+- Petrol and exhaust: you count the atoms yourself, and find out where the extra weight comes from.
+- Baking soda balloon: you find out what happens with more and more baking soda, and you try it for real.
+- The better lemon battery: how much energy is in a gram of metal, and what the lemon does.
+- Drop by drop: you draw your own line first, and then find out why the pH jumps.
+- Mystery white powder: eight powders and five jars. Two powders can't be told apart, and one jar is a trap.
+- Instant cold pack: you compare six salts. One of them makes the pack hot.
+- Breathing on Mars: you choose your own solar cells and oxygen tank for a dust storm.
+- Descaling the kettle: where limescale comes from, how often to clean in Amsterdam and London, and vinegar against citric acid.
+- Tests for students in all four exercises of level 1.
+
 ## 0.2.0 (29 December 2026)
 
 A new exercise about lactose-free milk, and formulas for how fast an enzyme works.

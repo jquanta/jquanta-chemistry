@@ -1,7 +1,7 @@
 package jquanta.chemistry.exercises.level3;
 
 /**
- * Exercise: how much water must a Mars habitat split each day to keep four astronauts breathing, and how much energy is that?
+ * Exercise: how do you keep four astronauts breathing on Mars, also in a dust storm?
  *
  * The assignment is in exercises/docs/level-3/1_breathing_on_mars.
  */

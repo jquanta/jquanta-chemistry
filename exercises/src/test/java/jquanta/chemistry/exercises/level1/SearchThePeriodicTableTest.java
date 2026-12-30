@@ -5,30 +5,40 @@ import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
-/**
- * Checks your methods in SearchThePeriodicTable. The tests are switched off: remove the line with @Disabled to switch one on.
- */
+import java.util.List;
 
+/**
+ * Checks your methods in SearchThePeriodicTable. The tests are switched off: remove the line with @Disabled to switch one
+ * on. They don't give away the answers.
+ */
 public class SearchThePeriodicTableTest {
 
     @Disabled("Step 1: remove this line")
     @Test
     public void testLiquids() {
-        Assertions.assertTrue(SearchThePeriodicTable.liquidsAtRoomTemperature().contains(Element.Hg));
-        Assertions.assertTrue(SearchThePeriodicTable.liquidsAtRoomTemperature().contains(Element.Br));
+        List<Element> hot = SearchThePeriodicTable.liquidsAt(SearchThePeriodicTable.celsius(700));
+        Assertions.assertTrue(hot.contains(Element.Al), "Aluminum is liquid at 700 degrees");
+        Assertions.assertFalse(hot.contains(Element.Fe), "Iron is still solid at 700 degrees");
+        Assertions.assertFalse(hot.contains(Element.O), "Oxygen is a gas at 700 degrees");
     }
 
     @Disabled("Step 2: remove this line")
     @Test
     public void testDensestMetal() {
-        Assertions.assertEquals(Element.Os, SearchThePeriodicTable.densestMetal());
+        Element densest = SearchThePeriodicTable.densestMetal();
+        Assertions.assertNotNull(densest, "densestMetal still returns null");
+        Assertions.assertTrue(densest.isMetal());
+        Assertions.assertTrue(densest.density().gt(Element.Au.density()), "There is a metal that is even denser than gold");
     }
 
     @Disabled("Step 3: remove this line")
     @Test
     public void testMetalsThatFloat() {
-        Assertions.assertTrue(SearchThePeriodicTable.metalsThatFloatOnWater().contains(Element.Li));
-        Assertions.assertTrue(SearchThePeriodicTable.metalsThatFloatOnWater().contains(Element.K));
-        Assertions.assertFalse(SearchThePeriodicTable.metalsThatFloatOnWater().contains(Element.Fe));
+        List<Element> floating = SearchThePeriodicTable.metalsThatFloatOnWater();
+        Assertions.assertFalse(floating.isEmpty(), "Some metals do float");
+        for (Element metal : floating) {
+            Assertions.assertTrue(metal.isMetal(), metal + " is not a metal");
+            Assertions.assertTrue(metal.density().lt(SearchThePeriodicTable.WATER), metal + " sinks");
+        }
     }
 }

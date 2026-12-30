@@ -9,7 +9,7 @@
   <path d="M168.0 284.0L168.0 316.0" fill="none" stroke="#3a86c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M154.1 292.0L181.9 308.0" fill="none" stroke="#3a86c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M154.1 308.0L181.9 292.0" fill="none" stroke="#3a86c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M372.0 286.0L372.0 326.0" fill="none" stroke="#3a86c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M354.7 296.0L389.3 316.0" fill="none" stroke="#3a86c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M354.7 316.0L389.3 296.0" fill="none" stroke="#3a86c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="270" y="236" text-anchor="middle" font-size="34" fill="#1d3557" font-weight="bold">250 mL</text>
-  <text x="270" y="268" text-anchor="middle" font-size="20" fill="#1d3557">of water, and salt</text>
+  <text x="270" y="268" text-anchor="middle" font-size="20" fill="#1d3557">of water, and which salt?</text>
   <rect x="560" y="84" width="36" height="266" rx="18" fill="#fff" stroke="#1d3557" stroke-width="4"/>
   <circle cx="578" cy="346" r="34" fill="#c8452f" stroke="#1d3557" stroke-width="4"/>
   <rect x="570" y="285" width="16" height="60" rx="0" fill="#c8452f"/>
@@ -20,5 +20,5 @@
   <path d="M688 265L700 285L712 265Z" fill="#3a86c8"/>
   <text x="716" y="224.5" text-anchor="start" font-size="20" fill="#3a86c8" font-weight="bold">15 °C</text>
   </g>
-  <text x="400" y="46" text-anchor="middle" font-size="24" fill="#222" font-weight="bold">How much salt makes it 15 °C colder?</text>
+  <text x="400" y="46" text-anchor="middle" font-size="24" fill="#222" font-weight="bold">Which salt makes the best cold pack?</text>
 </svg>

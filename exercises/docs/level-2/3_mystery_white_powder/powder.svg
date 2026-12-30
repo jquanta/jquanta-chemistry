@@ -1,32 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Four jars of white powder that look the same">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Five jars of white powder, with the letters A to E, that look the same">
   <rect width="800" height="420" rx="12" fill="#f4f7fb"/>
   <clipPath id="card"><rect width="800" height="420" rx="12"/></clipPath>
   <g clip-path="url(#card)">
-  <rect x="0" y="340" width="800" height="80" rx="0" fill="#e4e7ec"/>
-  <rect x="70" y="140" width="135" height="200" rx="18" fill="#fff" stroke="#1d3557" stroke-width="4"/>
-  <path d="M75 322V250Q106 226 138 236Q170 226 200 250V322Q200 335 186 335H89Q75 335 75 322Z" fill="#e3e0d8"/>
-  <rect x="82" y="112" width="111" height="32" rx="7" fill="#6fa8dc" stroke="#1d3557" stroke-width="4"/>
-  <circle cx="137.5" cy="284" r="28" fill="#fff" stroke="#b9bec6" stroke-width="2"/>
-  <text x="137.5" y="295" text-anchor="middle" font-size="32" fill="#c8452f" font-weight="bold">?</text>
-  <text x="137.5" y="376" text-anchor="middle" font-size="20" fill="#222">salt?</text>
-  <rect x="245" y="140" width="135" height="200" rx="18" fill="#fff" stroke="#1d3557" stroke-width="4"/>
-  <path d="M250 322V250Q281 232 313 231Q345 230 375 250V322Q375 335 361 335H264Q250 335 250 322Z" fill="#e3e0d8"/>
-  <rect x="257" y="112" width="111" height="32" rx="7" fill="#6fa8dc" stroke="#1d3557" stroke-width="4"/>
-  <circle cx="312.5" cy="284" r="28" fill="#fff" stroke="#b9bec6" stroke-width="2"/>
-  <text x="312.5" y="295" text-anchor="middle" font-size="32" fill="#c8452f" font-weight="bold">?</text>
-  <text x="312.5" y="376" text-anchor="middle" font-size="20" fill="#222">sugar?</text>
-  <rect x="420" y="140" width="135" height="200" rx="18" fill="#fff" stroke="#1d3557" stroke-width="4"/>
-  <path d="M425 322V250Q456 226 488 226Q520 234 550 250V322Q550 335 536 335H439Q425 335 425 322Z" fill="#e3e0d8"/>
-  <rect x="432" y="112" width="111" height="32" rx="7" fill="#6fa8dc" stroke="#1d3557" stroke-width="4"/>
-  <circle cx="487.5" cy="284" r="28" fill="#fff" stroke="#b9bec6" stroke-width="2"/>
-  <text x="487.5" y="295" text-anchor="middle" font-size="32" fill="#c8452f" font-weight="bold">?</text>
-  <text x="487.5" y="376" text-anchor="middle" font-size="20" fill="#222">baking soda?</text>
-  <rect x="595" y="140" width="135" height="200" rx="18" fill="#fff" stroke="#1d3557" stroke-width="4"/>
-  <path d="M600 322V250Q631 232 663 236Q695 238 725 250V322Q725 335 711 335H614Q600 335 600 322Z" fill="#e3e0d8"/>
-  <rect x="607" y="112" width="111" height="32" rx="7" fill="#6fa8dc" stroke="#1d3557" stroke-width="4"/>
-  <circle cx="662.5" cy="284" r="28" fill="#fff" stroke="#b9bec6" stroke-width="2"/>
-  <text x="662.5" y="295" text-anchor="middle" font-size="32" fill="#c8452f" font-weight="bold">?</text>
-  <text x="662.5" y="376" text-anchor="middle" font-size="20" fill="#222">chalk?</text>
+  <rect x="0" y="330" width="800" height="90" fill="#e4e7ec"/>
+  <rect x="48" y="118" width="128" height="222" rx="10" fill="#fff" stroke="#1d3557" stroke-width="4"/>
+  <path d="M53 326V236Q82 216 112 224Q142 214 171 238V326Q171 335 162 335H62Q53 335 53 326Z" fill="#e3e0d8"/>
+  <rect x="44" y="110" width="136" height="22" rx="6" fill="#6fa8dc" stroke="#1d3557" stroke-width="4"/>
+  <circle cx="112" cy="282" r="30" fill="#fff" stroke="#b9bec6" stroke-width="2"/>
+  <text x="112" y="294" text-anchor="middle" font-size="34" fill="#c8452f" font-weight="bold">A</text>
+  <text x="112" y="384" text-anchor="middle" font-size="26" fill="#222" font-weight="bold">?</text>
+  <rect x="192" y="118" width="128" height="222" rx="10" fill="#fff" stroke="#1d3557" stroke-width="4"/>
+  <path d="M197 326V244Q226 224 256 216Q286 206 315 230V326Q315 335 306 335H206Q197 335 197 326Z" fill="#e3e0d8"/>
+  <rect x="188" y="110" width="136" height="22" rx="6" fill="#6fa8dc" stroke="#1d3557" stroke-width="4"/>
+  <circle cx="256" cy="282" r="30" fill="#fff" stroke="#b9bec6" stroke-width="2"/>
+  <text x="256" y="294" text-anchor="middle" font-size="34" fill="#c8452f" font-weight="bold">B</text>
+  <text x="256" y="384" text-anchor="middle" font-size="26" fill="#222" font-weight="bold">?</text>
+  <rect x="336" y="118" width="128" height="222" rx="10" fill="#fff" stroke="#1d3557" stroke-width="4"/>
+  <path d="M341 326V230Q370 210 400 230Q430 220 459 244V326Q459 335 450 335H350Q341 335 341 326Z" fill="#e3e0d8"/>
+  <rect x="332" y="110" width="136" height="22" rx="6" fill="#6fa8dc" stroke="#1d3557" stroke-width="4"/>
+  <circle cx="400" cy="282" r="30" fill="#fff" stroke="#b9bec6" stroke-width="2"/>
+  <text x="400" y="294" text-anchor="middle" font-size="34" fill="#c8452f" font-weight="bold">C</text>
+  <text x="400" y="384" text-anchor="middle" font-size="26" fill="#222" font-weight="bold">?</text>
+  <rect x="480" y="118" width="128" height="222" rx="10" fill="#fff" stroke="#1d3557" stroke-width="4"/>
+  <path d="M485 326V240Q514 220 544 220Q574 210 603 234V326Q603 335 594 335H494Q485 335 485 326Z" fill="#e3e0d8"/>
+  <rect x="476" y="110" width="136" height="22" rx="6" fill="#6fa8dc" stroke="#1d3557" stroke-width="4"/>
+  <circle cx="544" cy="282" r="30" fill="#fff" stroke="#b9bec6" stroke-width="2"/>
+  <text x="544" y="294" text-anchor="middle" font-size="34" fill="#c8452f" font-weight="bold">D</text>
+  <text x="544" y="384" text-anchor="middle" font-size="26" fill="#222" font-weight="bold">?</text>
+  <rect x="624" y="118" width="128" height="222" rx="10" fill="#fff" stroke="#1d3557" stroke-width="4"/>
+  <path d="M629 326V233Q658 213 688 227Q718 217 747 241V326Q747 335 738 335H638Q629 335 629 326Z" fill="#e3e0d8"/>
+  <rect x="620" y="110" width="136" height="22" rx="6" fill="#6fa8dc" stroke="#1d3557" stroke-width="4"/>
+  <circle cx="688" cy="282" r="30" fill="#fff" stroke="#b9bec6" stroke-width="2"/>
+  <text x="688" y="294" text-anchor="middle" font-size="34" fill="#c8452f" font-weight="bold">E</text>
+  <text x="688" y="384" text-anchor="middle" font-size="26" fill="#222" font-weight="bold">?</text>
   </g>
-  <text x="400" y="46" text-anchor="middle" font-size="24" fill="#222" font-weight="bold">Four white powders. Which one is this?</text>
+  <text x="400" y="46" text-anchor="middle" font-size="24" fill="#222" font-weight="bold">Five white powders. What is in each jar?</text>
 </svg>

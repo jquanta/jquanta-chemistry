@@ -4,33 +4,47 @@ import jquanta.chemistry.elements.Element;
 import org.djunits.quantity.Mass;
 
 /**
- * Exercise: given your body weight, how many kilograms of carbon, oxygen and hydrogen are you, and how many atoms is that?
+ * Exercise: which kind of atom do you have the most of?
  *
  * The assignment is in exercises/docs/level-1/1_what_are_you_made_of. Every method below that says TODO is yours to finish.
  */
 public class WhatAreYouMadeOf {
 
-    /** A typical adult body is about 65% oxygen, 18% carbon and 10% hydrogen, by mass. */
-    public static final double OXYGEN_FRACTION = 0.65;
-    public static final double CARBON_FRACTION = 0.18;
-    public static final double HYDROGEN_FRACTION = 0.10;
+    /** Which part of your weight is oxygen, carbon and hydrogen. The rest is nitrogen, calcium and a little of many others. */
+    static final double OXYGEN = 0.65;
+    static final double CARBON = 0.18;
+    static final double HYDROGEN = 0.10;
+    /** Which part of your weight is water. */
+    static final double WATER = 0.60;
 
     public static void main(String[] args) {
         Mass you = new Mass(50, Mass.Unit.kg);
 
-        System.out.println("You contain " + massOf(you, OXYGEN_FRACTION) + " of oxygen");
-        System.out.println("You contain " + massOf(you, CARBON_FRACTION) + " of carbon");
-        System.out.println("You contain " + massOf(you, HYDROGEN_FRACTION) + " of hydrogen");
-        System.out.println("That is " + atomsIn(massOf(you, CARBON_FRACTION), Element.C) + " carbon atoms");
+        System.out.println("Oxygen: " + massOf(you, OXYGEN));
+        System.out.println("Carbon: " + massOf(you, CARBON));
+        System.out.println("Hydrogen: " + massOf(you, HYDROGEN));
+
+        System.out.println("Oxygen atoms: " + atomsIn(massOf(you, OXYGEN), Element.O));
+        System.out.println("Carbon atoms: " + atomsIn(massOf(you, CARBON), Element.C));
+        System.out.println("Hydrogen atoms: " + atomsIn(massOf(you, HYDROGEN), Element.H));
+
+        System.out.println("Oxygen without the water: " + withoutWater(you, OXYGEN, Element.O));
+        System.out.println("Carbon without the water: " + withoutWater(you, CARBON, Element.C));
+        System.out.println("Hydrogen without the water: " + withoutWater(you, HYDROGEN, Element.H));
     }
 
-    /** Step 1: the mass of one element in your body. */
-    public static Mass massOf(Mass body, double fraction) {
+    /** Step 1: how heavy one part of your body is. */
+    static Mass massOf(Mass body, double part) {
         return null; // TODO
     }
 
-    /** Step 2: how many atoms of this element sit in this mass. */
-    public static double atomsIn(Mass mass, Element element) {
+    /** Step 2: how many atoms of this element there are in this mass. */
+    static double atomsIn(Mass mass, Element element) {
         return 0; // TODO
+    }
+
+    /** Step 3: how much of this element is left in your body, if you take out all the water. */
+    static Mass withoutWater(Mass body, double part, Element element) {
+        return null; // TODO
     }
 }

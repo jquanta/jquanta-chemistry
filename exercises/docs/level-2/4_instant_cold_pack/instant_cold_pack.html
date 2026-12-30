@@ -93,53 +93,344 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 <body>
 <nav><a class="home" href="../../../../index.html">← JQuanta Chemistry</a></nav>
 <h1 id="instant-cold-pack">Instant cold pack</h1>
-<p><strong>How many grams of salt does it take to chill a 250 mL sports
-pack by 15 °C?</strong></p>
-<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBIGNvbGQgcGFjayB3aXRoIDI1MCBtaWxsaWxpdGVycyBvZiB3YXRlciwgYW5kIGEgdGhlcm1vbWV0ZXIgdGhhdCBnb2VzIGRvd24gYnkgMTUgZGVncmVlcyBDZWxzaXVzIj4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgcng9IjEyIiBmaWxsPSIjZjRmN2ZiIi8+CiAgPGNsaXBQYXRoIGlkPSJjYXJkIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgcng9IjEyIi8+PC9jbGlwUGF0aD4KICA8ZyBjbGlwLXBhdGg9InVybCgjY2FyZCkiPgogIDxwYXRoIGQ9Ik05MCAxMzBRMjcwIDExMiA0NTAgMTMwUTQ2NiAyNDAgNDUwIDM0MFEyNzAgMzU4IDkwIDM0MFE3NCAyNDAgOTAgMTMwWiIgZmlsbD0iI2NmZTVmNyIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0xMTIgMTQ2VjMyNE00MjggMTQ2VjMyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGZiNmQ2IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMyA5Ii8+CiAgPHBhdGggZD0iTTE3MC4wIDE2OC4wTDE3MC4wIDIxMi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE1MC45IDE3OS4wTDE4OS4xIDIwMS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE1MC45IDIwMS4wTDE4OS4xIDE3OS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTM3Mi4wIDE2OC4wTDM3Mi4wIDIwNC4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTM1Ni40IDE3Ny4wTDM4Ny42IDE5NS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTM1Ni40IDE5NS4wTDM4Ny42IDE3Ny4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTE2OC4wIDI4NC4wTDE2OC4wIDMxNi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE1NC4xIDI5Mi4wTDE4MS45IDMwOC4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE1NC4xIDMwOC4wTDE4MS45IDI5Mi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTM3Mi4wIDI4Ni4wTDM3Mi4wIDMyNi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTM1NC43IDI5Ni4wTDM4OS4zIDMxNi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTM1NC43IDMxNi4wTDM4OS4zIDI5Ni4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHRleHQgeD0iMjcwIiB5PSIyMzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMzQiIGZpbGw9IiMxZDM1NTciIGZvbnQtd2VpZ2h0PSJib2xkIj4yNTAgbUw8L3RleHQ+CiAgPHRleHQgeD0iMjcwIiB5PSIyNjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiMxZDM1NTciPm9mIHdhdGVyLCBhbmQgc2FsdDwvdGV4dD4KICA8cmVjdCB4PSI1NjAiIHk9Ijg0IiB3aWR0aD0iMzYiIGhlaWdodD0iMjY2IiByeD0iMTgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFkMzU1NyIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgPGNpcmNsZSBjeD0iNTc4IiBjeT0iMzQ2IiByPSIzNCIgZmlsbD0iI2M4NDUyZiIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjQiLz4KICA8cmVjdCB4PSI1NzAiIHk9IjI4NSIgd2lkdGg9IjE2IiBoZWlnaHQ9IjYwIiByeD0iMCIgZmlsbD0iI2M4NDUyZiIvPgogIDxyZWN0IHg9IjU3MCIgeT0iMTUwIiB3aWR0aD0iMTYiIGhlaWdodD0iMTM1IiByeD0iMCIgZmlsbD0iI2M4NDUyZiIgb3BhY2l0eT0iLjI4Ii8+CiAgPHRleHQgeD0iNjE2IiB5PSIxNTciIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzIyMiI+YmVmb3JlPC90ZXh0PgogIDx0ZXh0IHg9IjYxNiIgeT0iMjkyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiMyMjIiPmFmdGVyPC90ZXh0PgogIDxwYXRoIGQ9Ik03MDAgMTUwVjI3MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2E4NmM4IiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik02ODggMjY1TDcwMCAyODVMNzEyIDI2NVoiIGZpbGw9IiMzYTg2YzgiLz4KICA8dGV4dCB4PSI3MTYiIHk9IjIyNC41IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiMzYTg2YzgiIGZvbnQtd2VpZ2h0PSJib2xkIj4xNSDCsEM8L3RleHQ+CiAgPC9nPgogIDx0ZXh0IHg9IjQwMCIgeT0iNDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiMyMjIiIGZvbnQtd2VpZ2h0PSJib2xkIj5Ib3cgbXVjaCBzYWx0IG1ha2VzIGl0IDE1IMKwQyBjb2xkZXI/PC90ZXh0Pgo8L3N2Zz4K" alt="A cold pack with a thermometer going down" /></p>
-<p>A sports cold pack stays at room temperature until you squeeze it.
-Then a bag of water breaks, a salt dissolves, and the pack gets cold.
-How much salt do you need?</p>
+<p><strong>Which salt makes the best cold pack?</strong></p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBIGNvbGQgcGFjayB3aXRoIDI1MCBtaWxsaWxpdGVycyBvZiB3YXRlciwgYW5kIGEgdGhlcm1vbWV0ZXIgdGhhdCBnb2VzIGRvd24gYnkgMTUgZGVncmVlcyBDZWxzaXVzIj4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgcng9IjEyIiBmaWxsPSIjZjRmN2ZiIi8+CiAgPGNsaXBQYXRoIGlkPSJjYXJkIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgcng9IjEyIi8+PC9jbGlwUGF0aD4KICA8ZyBjbGlwLXBhdGg9InVybCgjY2FyZCkiPgogIDxwYXRoIGQ9Ik05MCAxMzBRMjcwIDExMiA0NTAgMTMwUTQ2NiAyNDAgNDUwIDM0MFEyNzAgMzU4IDkwIDM0MFE3NCAyNDAgOTAgMTMwWiIgZmlsbD0iI2NmZTVmNyIgc3Ryb2tlPSIjMWQzNTU3IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0xMTIgMTQ2VjMyNE00MjggMTQ2VjMyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGZiNmQ2IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMyA5Ii8+CiAgPHBhdGggZD0iTTE3MC4wIDE2OC4wTDE3MC4wIDIxMi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE1MC45IDE3OS4wTDE4OS4xIDIwMS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE1MC45IDIwMS4wTDE4OS4xIDE3OS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTM3Mi4wIDE2OC4wTDM3Mi4wIDIwNC4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTM1Ni40IDE3Ny4wTDM4Ny42IDE5NS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTM1Ni40IDE5NS4wTDM4Ny42IDE3Ny4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTE2OC4wIDI4NC4wTDE2OC4wIDMxNi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE1NC4xIDI5Mi4wTDE4MS45IDMwOC4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE1NC4xIDMwOC4wTDE4MS45IDI5Mi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTM3Mi4wIDI4Ni4wTDM3Mi4wIDMyNi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTM1NC43IDI5Ni4wTDM4OS4zIDMxNi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTM1NC43IDMxNi4wTDM4OS4zIDI5Ni4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYTg2YzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHRleHQgeD0iMjcwIiB5PSIyMzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMzQiIGZpbGw9IiMxZDM1NTciIGZvbnQtd2VpZ2h0PSJib2xkIj4yNTAgbUw8L3RleHQ+CiAgPHRleHQgeD0iMjcwIiB5PSIyNjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiMxZDM1NTciPm9mIHdhdGVyLCBhbmQgd2hpY2ggc2FsdD88L3RleHQ+CiAgPHJlY3QgeD0iNTYwIiB5PSI4NCIgd2lkdGg9IjM2IiBoZWlnaHQ9IjI2NiIgcng9IjE4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZDM1NTciIHN0cm9rZS13aWR0aD0iNCIvPgogIDxjaXJjbGUgY3g9IjU3OCIgY3k9IjM0NiIgcj0iMzQiIGZpbGw9IiNjODQ1MmYiIHN0cm9rZT0iIzFkMzU1NyIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgPHJlY3QgeD0iNTcwIiB5PSIyODUiIHdpZHRoPSIxNiIgaGVpZ2h0PSI2MCIgcng9IjAiIGZpbGw9IiNjODQ1MmYiLz4KICA8cmVjdCB4PSI1NzAiIHk9IjE1MCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjEzNSIgcng9IjAiIGZpbGw9IiNjODQ1MmYiIG9wYWNpdHk9Ii4yOCIvPgogIDx0ZXh0IHg9IjYxNiIgeT0iMTU3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiMyMjIiPmJlZm9yZTwvdGV4dD4KICA8dGV4dCB4PSI2MTYiIHk9IjI5MiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjIyIj5hZnRlcjwvdGV4dD4KICA8cGF0aCBkPSJNNzAwIDE1MFYyNzEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNhODZjOCIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNNjg4IDI2NUw3MDAgMjg1TDcxMiAyNjVaIiBmaWxsPSIjM2E4NmM4Ii8+CiAgPHRleHQgeD0iNzE2IiB5PSIyMjQuNSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjIwIiBmaWxsPSIjM2E4NmM4IiBmb250LXdlaWdodD0iYm9sZCI+MTUgwrBDPC90ZXh0PgogIDwvZz4KICA8dGV4dCB4PSI0MDAiIHk9IjQ2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjI0IiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+V2hpY2ggc2FsdCBtYWtlcyB0aGUgYmVzdCBjb2xkIHBhY2s/PC90ZXh0Pgo8L3N2Zz4K" alt="A cold pack: a bag of water and a bag of salt, with a thermometer" /></p>
+<p>You twist your ankle on the football field. The trainer takes a bag,
+squeezes it, and in seconds it is ice-cold. There was no ice in it, and
+no fridge near. Inside was a bag of water in a bag of white grains. When
+they mix, the grains dissolve, and the water gets cold.</p>
+<p>But which grains? Table salt also dissolves in water. Does that
+work?</p>
 <ul>
 <li><strong>Level:</strong> 2, from about 15 years old</li>
-<li><strong>Chemistry:</strong> enthalpy of solution, heat capacity</li>
-<li><strong>Java:</strong> combining formulas</li>
-<li><strong>You get:</strong> an empty file.</li>
+<li><strong>Chemistry:</strong> heat of solution, heat capacity,
+solubility</li>
+<li><strong>Java:</strong> an <code>enum</code>, and methods that use
+each other</li>
+<li><strong>You get:</strong> six salts with their numbers. You write
+the methods yourself.</li>
 </ul>
-<p><strong>Take care:</strong> ammonium nitrate is an oxidizer. Use a
-school cold pack, or a teacher demonstration, not a large amount at
-home.</p>
+<p><strong>Guess first:</strong> choose one of the six salts in the
+table below. Which one would you put in the pack?</p>
 <h2 id="the-chemistry">The chemistry</h2>
-<p>A cold pack is water and a salt that takes heat when it dissolves. We
-use ammonium nitrate, NH4NO3, which takes 25.7 kJ per mole.</p>
-<p>The water has to lose heat to get colder:</p>
-<p><strong>q = m × c × ΔT</strong></p>
-<p><code>Thermochemistry.heatOfWater</code> does that. Then
-<code>Thermochemistry.massForHeat</code> finds the mass of salt that
-takes that heat.</p>
-<p>We model the pack as 250 mL of water, with a density of 1 kg/L, so
-250 grams.</p>
+<p>In a grain of salt, the ions hold on to each other. Pulling them
+apart takes energy. Then the water comes around them, and that gives
+energy back. The difference is the <em>heat of solution</em>:</p>
+<ul>
+<li>Is it above zero? Then the salt takes heat from the water.</li>
+<li>Is it below zero? Then it gives heat to the water.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Salt</th>
+<th>Formula</th>
+<th>Heat of solution</th>
+<th>In 100 g of water of 0 °C</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ammonium nitrate</td>
+<td>NH4NO3</td>
+<td>25.69 kJ/mol</td>
+<td>118 g</td>
+</tr>
+<tr>
+<td>urea</td>
+<td>CO(NH2)2</td>
+<td>15.33 kJ/mol</td>
+<td>66.7 g</td>
+</tr>
+<tr>
+<td>ammonium chloride</td>
+<td>NH4Cl</td>
+<td>14.78 kJ/mol</td>
+<td>29.4 g</td>
+</tr>
+<tr>
+<td>potassium chloride</td>
+<td>KCl</td>
+<td>17.22 kJ/mol</td>
+<td>28 g</td>
+</tr>
+<tr>
+<td>table salt</td>
+<td>NaCl</td>
+<td>3.88 kJ/mol</td>
+<td>35.7 g</td>
+</tr>
+<tr>
+<td>calcium chloride</td>
+<td>CaCl2</td>
+<td>−81.3 kJ/mol</td>
+<td>59.5 g</td>
+</tr>
+</tbody>
+</table>
+<p>The last column tells you how much can dissolve. (Urea isn&#39;t really a
+salt, but it does the same job.)</p>
 <h2 id="step-1-how-much-heat">Step 1: how much heat?</h2>
-<p>How much energy must 250 g of water lose to cool by 15 °C? Water
-needs 4186 J to warm 1 kg by 1 degree, so 0.250 kg by 15 degrees is
-about 15,700 J.</p>
-<h2 id="step-2-how-much-salt">Step 2: how much salt?</h2>
-<p>One mole of ammonium nitrate takes 25,700 J. How many moles is 15,700
-J, and how many grams is that?</p>
+<p>Our pack has 250 g of water, and it has to get 15 degrees colder. How
+much heat must go out of the water? Water needs 4.19 joules for each
+gram and each degree. First calculate it by hand, and then with the
+library.</p>
+<p>Open
+<code>exercises/src/main/java/jquanta/chemistry/exercises/level2/InstantColdPack.java</code>.
+The table is in it.</p>
+<details>
+<summary>Hint</summary>
+
+<p><code>Thermochemistry.heatOfWater(water, colder)</code></p>
+</details>
+
 <details>
 <summary>The answer</summary>
 
-<p>About 49 g. That is a handful of salt in a small pack.</p>
+<p>250 × 15 × 4.19 = 15,700 joules, or 15.7 kJ.</p>
 </details>
 
+<h2 id="step-2-how-much-salt">Step 2: how much salt?</h2>
+<p>How many grams of each salt take that much heat? Print it for all
+six.</p>
+<details>
+<summary>Hint</summary>
+
+<p><code>Thermochemistry.massForHeat(heat, formula, heatOfSolution)</code>
+does it for one salt. <code>Salt.values()</code> gives you all six.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<table>
+<thead>
+<tr>
+<th>Salt</th>
+<th>You need</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>calcium chloride</td>
+<td>21 g</td>
+</tr>
+<tr>
+<td>ammonium nitrate</td>
+<td>49 g</td>
+</tr>
+<tr>
+<td>ammonium chloride</td>
+<td>57 g</td>
+</tr>
+<tr>
+<td>urea</td>
+<td>62 g</td>
+</tr>
+<tr>
+<td>potassium chloride</td>
+<td>68 g</td>
+</tr>
+<tr>
+<td>table salt</td>
+<td>236 g</td>
+</tr>
+</tbody>
+</table>
+<p>Calcium chloride looks like the winner. You need only 21 grams! But
+wait with your order, and do step 3 first.</p>
+</details>
+
+<h2 id="step-3-test-your-pack">Step 3: test your pack</h2>
+<p>A good engineer doesn&#39;t trust one number. Turn the question around:
+put 50 g of each salt in the water. How many degrees does the
+temperature go up or down?</p>
+<details>
+<summary>Hint</summary>
+
+<ol type="1">
+<li>How many moles is 50 g?</li>
+<li>How much heat do they take? Multiply by the heat of solution, and
+keep the sign.</li>
+<li>How much heat does the water need for 1 degree? Divide.</li>
+</ol>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<table>
+<thead>
+<tr>
+<th>Salt</th>
+<th>With 50 g</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ammonium nitrate</td>
+<td>15.3 degrees colder</td>
+</tr>
+<tr>
+<td>ammonium chloride</td>
+<td>13.2 degrees colder</td>
+</tr>
+<tr>
+<td>urea</td>
+<td>12.2 degrees colder</td>
+</tr>
+<tr>
+<td>potassium chloride</td>
+<td>11.0 degrees colder</td>
+</tr>
+<tr>
+<td>table salt</td>
+<td>3.2 degrees colder</td>
+</tr>
+<tr>
+<td><strong>calcium chloride</strong></td>
+<td><strong>35.0 degrees hotter</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Look at the minus sign in the first table. Calcium chloride
+<em>gives</em> heat. On your ankle, that would be a nasty surprise.</p>
+<p>In step 2, <code>massForHeat</code> only looked at how much heat, and
+not at which way it goes. The program was not wrong. The question
+was.</p>
+<p>There are hot packs with calcium chloride, for cold hands.</p>
+</details>
+
+<h2 id="step-4-does-it-dissolve">Step 4: does it dissolve?</h2>
+<p>Salt that stays on the bottom doesn&#39;t cool. Compare how much you need
+with how much can dissolve in 250 g of cold water. Which salts are
+left?</p>
+<details>
+<summary>The answer</summary>
+
+<table>
+<thead>
+<tr>
+<th>Salt</th>
+<th>You need</th>
+<th>Can dissolve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ammonium nitrate</td>
+<td>49 g</td>
+<td>295 g</td>
+</tr>
+<tr>
+<td>urea</td>
+<td>62 g</td>
+<td>167 g</td>
+</tr>
+<tr>
+<td>ammonium chloride</td>
+<td>57 g</td>
+<td>74 g</td>
+</tr>
+<tr>
+<td>potassium chloride</td>
+<td>68 g</td>
+<td>70 g</td>
+</tr>
+<tr>
+<td>table salt</td>
+<td>236 g</td>
+<td>89 g ✗</td>
+</tr>
+</tbody>
+</table>
+<p>Table salt can&#39;t do it. Even if you put in all the salt that
+dissolves, the water gets only 5.7 degrees colder.</p>
+<p>Ammonium nitrate is the best: the least salt, and a lot of room to go
+colder. Real cold packs used it for years. But it makes a fire worse,
+and it can even explode. So now many packs have urea. Urea is number
+three or four in every table, but it is a lot safer. The best number
+doesn&#39;t always win.</p>
+</details>
+
+<h2 id="step-5-compare-with-a-real-pack">Step 5: compare with a real
+pack</h2>
+<p>A chemistry book gives two real packs, both with 100 mL of water:</p>
+<ul>
+<li>a cold pack with 30 g of ammonium nitrate goes down to about 0
+°C</li>
+<li>a hot pack with 40 g of calcium chloride goes up to about 90 °C</li>
+</ul>
+<p>Calculate both. The water starts at about 20 °C. Does your program
+agree?</p>
+<details>
+<summary>The answer</summary>
+
+<p>23 degrees colder, so −3 °C. And 70 degrees hotter, so 90 °C. That is
+close to the book.</p>
+</details>
+
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> the heats of solution, how much
+salt dissolves, and the two real packs.</p>
+<p><strong>Our choice:</strong> 250 g of water, 15 degrees and 50 g of
+salt.</p>
+<p><strong>Left out:</strong></p>
+<ul>
+<li>We only cool the water. In a real pack the salt, the bag and your
+ankle have to get colder too. So it gets less cold than we say.</li>
+<li>The heats were measured with only a little salt in a lot of water.
+With a lot of salt they are different.</li>
+<li>A salt dissolves more slowly in cold water.</li>
+</ul>
+<p><strong>Take care:</strong> do you want to try this? Take table salt
+or potassium chloride (sold as low-sodium salt), a glass of water and a
+thermometer. Ammonium nitrate is only for a closed cold pack from the
+shop, or for a teacher.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
-<li>How many grams do you need to cool the same pack by 20 °C?</li>
-<li>A larger pack of 500 mL, cooled by 15 °C: twice as much water, so
-twice as much salt?</li>
+<li>Potassium chloride only just dissolves. How cold can you make the
+water with each salt, if you use all that can dissolve? Does the result
+make sense?</li>
+<li>Design a <em>hot</em> pack: 200 g of water, from 10 °C to 45 °C. How
+much calcium chloride do you need?</li>
+<li>Ice takes 334 joules per gram to melt. How much ice takes the same
+heat as 49 g of ammonium nitrate? So why do people still use cold
+packs?</li>
 </ul>
+<details>
+<summary>Some answers</summary>
+
+<ul>
+<li>For ammonium nitrate you get 90 degrees colder, which is impossible:
+the water would freeze long before. A formula doesn&#39;t know when it has
+to stop.</li>
+<li>40 g.</li>
+<li>47 g of ice, so about the same. But ice needs a freezer, and a cold
+pack can wait for years in a bag.</li>
+</ul>
+</details>
+
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-chemistry#for-parents-and-teachers">this
 is where they find it</a>.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li>Heats of solution of the salts: V. B. Parker, US National Bureau of
+Standards (1965), <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds2.pdf">Thermal
+properties of aqueous uni-univalent electrolytes</a>, table 21.</li>
+<li>Calcium chloride, and the two real packs: LibreTexts, <a href="https://chem.libretexts.org/Courses/Howard_University/General_Chemistry%3A_An_Atoms_First_Approach/Unit_4%3A__Thermochemistry/09%3A_Thermochemistry/Chapter_9.05%3A_Enthalpies_of_Solution">Enthalpies
+of solution</a>.</li>
+<li>Urea: Kustov and Smirnova, Journal of Chemical &amp; Engineering
+Data (2010), <a href="https://trc.nist.gov/ThermoML/10.1021/je9010689.html">data at
+NIST</a>.</li>
+<li>The dangers of ammonium nitrate: Wikipedia, <a href="https://en.wikipedia.org/wiki/Ammonium_nitrate">Ammonium
+nitrate</a>.</li>
+<li>How much dissolves: Wikipedia, <a href="https://en.wikipedia.org/wiki/Solubility_table">Solubility
+table</a>.</li>
+<li>Why urea takes the place of ammonium nitrate: Vernier, <a href="https://www.vernier.com/experiment/chem-i-3_an-investigation-of-urea-containing-cold-packs">An
+investigation of urea-containing cold packs</a>.</li>
+</ul>
 <p><strong>Next:</strong> <a href="../5_lactose_free_milk/lactose_free_milk.html">Lactose-free
 milk</a>.</p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Chemistry</a></nav>
