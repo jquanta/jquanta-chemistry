@@ -23,6 +23,10 @@ Ten of the eleven exercises are new inside: more to discover, clearer words, and
 - Descaling the kettle: where limescale comes from, how often to clean in Amsterdam and London, and vinegar against citric acid.
 - Tests for students in all four exercises of level 1.
 
+### Uses
+
+- JQuanta Common 0.7.0: in your own programs, you can fly through molecules and crystals, and watch an electron jump between its levels.
+
 ## 0.2.0 (29 December 2026)
 
 A new exercise about lactose-free milk, and formulas for how fast an enzyme works.
