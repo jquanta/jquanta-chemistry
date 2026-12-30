@@ -123,27 +123,27 @@ From easy to difficult. In the first one, only the calculations are missing. In 
 
 You need to know what a mole is, or somebody who can help you start. The age is only a hint: if you are curious, just try.
 
-1. [What are you made of?](./exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.md) - How many kilograms of carbon, oxygen and hydrogen are you, and how many atoms is that?
-2. [Search the periodic table](./exercises/docs/level-1/2_search_the_periodic_table/search_the_periodic_table.md) - Which elements are liquid at room temperature, which metal is densest, and which metals float on water?
-3. [A tank of petrol vs. its exhaust](./exercises/docs/level-1/3_petrol_and_exhaust/petrol_and_exhaust.md) - 50 liters of petrol weighs 37 kg. How can burning it make more than 110 kg of carbon dioxide?
-4. [Inflate a balloon with baking soda](./exercises/docs/level-1/4_baking_soda_balloon/baking_soda_balloon.md) - How much baking soda and vinegar fill a 1-liter balloon?
+1. [What are you made of?](./exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.md) - Which kind of atom do you have the most of, and how many of them are there?
+2. [Search the periodic table](./exercises/docs/level-1/2_search_the_periodic_table/search_the_periodic_table.md) - There are 118 elements. How many of them are liquid in your room?
+3. [Petrol and exhaust](./exercises/docs/level-1/3_petrol_and_exhaust/petrol_and_exhaust.md) - A car burns 37 kg of petrol. How heavy is what comes out of the exhaust?
+4. [Inflate a balloon with baking soda](./exercises/docs/level-1/4_baking_soda_balloon/baking_soda_balloon.md) - You use twice as much baking soda. Do you get twice as much gas?
 
 ### Level 2: from about 15 years old
 
 You combine several formulas, write your own tests, and get fewer hints.
 
-1. [The better lemon battery](./exercises/docs/level-2/1_the_better_lemon_battery/the_better_lemon_battery.md) - Which pair of metals gives the highest voltage, and why do modern batteries use lithium?
-2. [Drop by drop](./exercises/docs/level-2/2_drop_by_drop/drop_by_drop.md) - Add base to acid 1 mL at a time and plot pH. Why does it suddenly cliff-jump?
-3. [The mystery white powder](./exercises/docs/level-2/3_mystery_white_powder/mystery_white_powder.md) - Is the powder salt, sugar, baking soda or chalk?
-4. [Instant cold pack](./exercises/docs/level-2/4_instant_cold_pack/instant_cold_pack.md) - How many grams of salt chill a 250 mL pack by 15 °C?
+1. [The better lemon battery](./exercises/docs/level-2/1_the_better_lemon_battery/the_better_lemon_battery.md) - Which metals make the best battery, and where does its energy come from?
+2. [Drop by drop](./exercises/docs/level-2/2_drop_by_drop/drop_by_drop.md) - You add a base to an acid, drop by drop. How does the pH change?
+3. [The mystery white powder](./exercises/docs/level-2/3_mystery_white_powder/mystery_white_powder.md) - A lab tells you which elements are in a white powder. Can you always say what it is?
+4. [Instant cold pack](./exercises/docs/level-2/4_instant_cold_pack/instant_cold_pack.md) - Which salt makes the best cold pack?
 5. [Lactose-free milk](./exercises/docs/level-2/5_lactose_free_milk/lactose_free_milk.md) - How much lactase makes a liter of milk lactose-free, and why is the last bit so slow?
 
 ### Level 3: from about 17 years old
 
 No single formula gives the answer, so you design the whole program yourself.
 
-1. [Breathing on Mars](./exercises/docs/level-3/1_breathing_on_mars/breathing_on_mars.md) - How much water must a habitat split each day, and how much energy does that take?
-2. [Descaling the kettle](./exercises/docs/level-3/2_descaling_the_kettle/descaling_the_kettle.md) - How much vinegar dissolves the limescale, and how much carbon dioxide bubbles out?
+1. [Breathing on Mars](./exercises/docs/level-3/1_breathing_on_mars/breathing_on_mars.md) - How many solar cells and how big a tank do four astronauts need, also in a dust storm?
+2. [Descaling the kettle](./exercises/docs/level-3/2_descaling_the_kettle/descaling_the_kettle.md) - How often must you clean your kettle, and what is the best way to do it?
 
 ### Good to know
 

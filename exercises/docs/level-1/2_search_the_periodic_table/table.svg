@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="The periodic table with all 118 elements. Mercury and bromine are marked: they are liquid at room temperature">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="The periodic table with all 118 elements, and the question which ones are liquid">
   <rect width="800" height="420" rx="12" fill="#f4f7fb"/>
   <clipPath id="card"><rect width="800" height="420" rx="12"/></clipPath>
   <g clip-path="url(#card)">
@@ -36,7 +36,7 @@
   <rect x="539" y="175" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="555" y="196" text-anchor="middle" font-size="14" fill="#222">Ge</text>
   <rect x="574" y="175" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="590" y="196" text-anchor="middle" font-size="14" fill="#222">As</text>
   <rect x="609" y="175" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="625" y="196" text-anchor="middle" font-size="14" fill="#222">Se</text>
-  <rect x="644" y="175" width="32" height="32" rx="4" fill="#c8452f" stroke="#c8452f" stroke-width="1.5"/><text x="660" y="196" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">Br</text>
+  <rect x="644" y="175" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="660" y="196" text-anchor="middle" font-size="14" fill="#222">Br</text>
   <rect x="679" y="175" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="695" y="196" text-anchor="middle" font-size="14" fill="#222">Kr</text>
   <rect x="84" y="210" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="100" y="231" text-anchor="middle" font-size="14" fill="#222">Rb</text>
   <rect x="119" y="210" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="135" y="231" text-anchor="middle" font-size="14" fill="#222">Sr</text>
@@ -66,7 +66,7 @@
   <rect x="364" y="245" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="380" y="266" text-anchor="middle" font-size="14" fill="#222">Ir</text>
   <rect x="399" y="245" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="415" y="266" text-anchor="middle" font-size="14" fill="#222">Pt</text>
   <rect x="434" y="245" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="450" y="266" text-anchor="middle" font-size="14" fill="#222">Au</text>
-  <rect x="469" y="245" width="32" height="32" rx="4" fill="#c8452f" stroke="#c8452f" stroke-width="1.5"/><text x="485" y="266" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">Hg</text>
+  <rect x="469" y="245" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="485" y="266" text-anchor="middle" font-size="14" fill="#222">Hg</text>
   <rect x="504" y="245" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="520" y="266" text-anchor="middle" font-size="14" fill="#222">Tl</text>
   <rect x="539" y="245" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="555" y="266" text-anchor="middle" font-size="14" fill="#222">Pb</text>
   <rect x="574" y="245" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="590" y="266" text-anchor="middle" font-size="14" fill="#222">Bi</text>
@@ -120,8 +120,7 @@
   <rect x="574" y="362" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="590" y="383" text-anchor="middle" font-size="14" fill="#222">Md</text>
   <rect x="609" y="362" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="625" y="383" text-anchor="middle" font-size="14" fill="#222">No</text>
   <rect x="644" y="362" width="32" height="32" rx="4" fill="#fff" stroke="#8a97a8" stroke-width="1.5"/><text x="660" y="383" text-anchor="middle" font-size="14" fill="#222">Lr</text>
-  <rect x="250" y="92" width="22" height="22" rx="4" fill="#c8452f"/>
-  <text x="284" y="110" text-anchor="start" font-size="18" fill="#222">liquid at room temperature</text>
+  <text x="327" y="112" text-anchor="middle" font-size="20" fill="#c8452f" font-weight="bold">Which ones are liquid?</text>
   </g>
   <text x="400" y="46" text-anchor="middle" font-size="24" fill="#222" font-weight="bold">Search 118 elements with one program</text>
 </svg>
