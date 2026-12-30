@@ -8,7 +8,7 @@ import org.djunits.util.Constants;
 /// carbon, but carbon-14 is radioactive.
 ///
 /// A stable isotope has a half-life of infinity. The half-life of a radioactive one is a [Duration], so Java keeps it
-/// apart from a mass or a temperature.
+/// apart from a mass or a temperature. The half-lives below are the commonly cited values.
 public record Isotope(Element element, int massNumber, Duration halfLife) {
 
     private static final double YEAR_SECONDS = 365.25 * 24 * 3600;
